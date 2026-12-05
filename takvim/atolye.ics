@@ -1,0 +1,1024 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Atölye
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bi:71346:202612051000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T070000Z
+DTEND:20261205T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-kisin-renkleri@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T080000Z
+DTEND:20261205T090000Z
+SUMMARY:Müzede Öğreniyorum: Kışın Renkleri
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş\, ebeveyn katılımlı.
+  · https://arkassanat.com/product/muzede-ogreniyorum-kisin-renkleri/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-kisin-renkleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5CT86@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261231
+SUMMARY:Çocuk Çikolata Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT86/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT86/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612051200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T090000Z
+DTEND:20261205T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5CT87@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261231
+SUMMARY:Yetişkin Çikolata Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT87/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT87/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:48339:202612051200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T090000Z
+DTEND:20261205T110000Z
+SUMMARY:Çarpana Dokuma Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/carpana-dokuma-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/carpana-dokuma-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. Ü
+ cretsizdir. · https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES76@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yeni Yıl Temalı Sabit Eser - Resim Workshop
+LOCATION:People’s Social\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES76/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES76/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612051400@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T110000Z
+DTEND:20261205T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES77@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yeni Yıl Temalı Mum Workshop
+LOCATION:Buckin Coffee\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES77/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES77/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-manzaranin-icinde@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T113000Z
+DTEND:20261205T133000Z
+SUMMARY:Bir Manzaranın İçinde
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 8-12 yaş grubuna yöneliktir. · 
+ https://arkassanat.com/product/bir-manzaranin-icinde/
+URL:https://arkassanat.com/product/bir-manzaranin-icinde/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:ahsapta-desen-cizgi-ritim-yuzey@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T120000Z
+DTEND:20261205T133000Z
+SUMMARY:Ahşapta Desen: Çizgi\, Ritim\, Yüzey
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 850 ₺ · ℹ️ Yetişkin grubuna yöneliktir. · 
+ https://arkassanat.com/product/ahsapta-desen-cizgi-ritim-yuzey/
+URL:https://arkassanat.com/product/ahsapta-desen-cizgi-ritim-yuzey/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi-2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T120000Z
+DTEND:20261205T133000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. ·
+  https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-2/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-2/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53343@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Resim - Geceye Karşı
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53343/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53343/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612061000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T070000Z
+DTEND:20261206T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612061200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T090000Z
+DTEND:20261206T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612061430@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T113000Z
+DTEND:20261206T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi-3@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T120000Z
+DTEND:20261206T133000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. ·
+  https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-3/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-3/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES75@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261228
+SUMMARY:Kapı Süsü Yapımı
+LOCATION:Rene Lokal\, Bornova\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES75/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES75/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53352@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T143000Z
+DTEND:20261206T163000Z
+SUMMARY:Heykel - Groot
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53352/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53352/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5CT85@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261229
+SUMMARY:Kahve Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT85/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT85/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612081000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-kelebek-ile-bir-gun-2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261208T080000Z
+DTEND:20261208T090000Z
+SUMMARY:Müzede Öğreniyorum: Kelebek ile Bir Gün
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş\, ebeveyn katılımlıd
+ ır. · https://arkassanat.com/product/muzede-ogreniyorum-kelebek-ile-bir-
+ gun-2/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-kelebek-ile-bir-gun-2
+ /
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612101000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T070000Z
+DTEND:20261210T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:kent-kolajlari@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T140000Z
+DTEND:20261210T153000Z
+SUMMARY:Kent Kolajları
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 2.500 ₺ · ℹ️ Yetişkin katılımlıdır. 10\,
+  17 ve 24 Aralık Perşembe 2026. · https://arkassanat.com/product/kent-k
+ olajlari/
+URL:https://arkassanat.com/product/kent-kolajlari/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53353@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T160000Z
+DTEND:20261210T180000Z
+SUMMARY:Heykel - Antik
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53353/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53353/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612111900@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261211T160000Z
+DTEND:20261211T180000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53354@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261211T160000Z
+DTEND:20261211T180000Z
+SUMMARY:Heykel - Küçük Prens ve Tilki
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53354/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53354/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53344@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261211T160000Z
+DTEND:20261211T180000Z
+SUMMARY:Resim - Moonlight
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53344/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53344/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71346:202612121000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T070000Z
+DTEND:20261212T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-kitap-bir-atolye-mis-gibi@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T080000Z
+DTEND:20261212T093000Z
+SUMMARY:Bir Kitap Bir Atölye: “Mış gibi”
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 4-6 Yaş Grubuna Yöneliktir. · h
+ ttps://arkassanat.com/product/bir-kitap-bir-atolye-mis-gibi/
+URL:https://arkassanat.com/product/bir-kitap-bir-atolye-mis-gibi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:merak-et-sor-dusun-hayal-et@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T080000Z
+DTEND:20261212T093000Z
+SUMMARY:Merak Et\, Sor\, Düşün\, Hayal Et!
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 2.500 ₺ · ℹ️ 7-9 yaş grubuna yöneliktir. 12
+ \, 19 ve 26 Aralık Cumartesi günleri. · https://arkassanat.com/product/
+ merak-et-sor-dusun-hayal-et/
+URL:https://arkassanat.com/product/merak-et-sor-dusun-hayal-et/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612121200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T090000Z
+DTEND:20261212T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:kandinsky-ile-muzigin-resmi@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T110000Z
+DTEND:20261212T123000Z
+SUMMARY:Kandinsky ile Müziğin Resmi
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 6–9 yaş grubuna yöneliktir. ·
+  https://arkassanat.com/product/kandinsky-ile-muzigin-resmi/
+URL:https://arkassanat.com/product/kandinsky-ile-muzigin-resmi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612121400@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T110000Z
+DTEND:20261212T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:mini-dikis-atolyesi@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T120000Z
+DTEND:20261212T130000Z
+SUMMARY:Mini Dikiş Atölyesi
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 6-9 yaş grubuna yöneliktir. · h
+ ttps://arkassanat.com/product/mini-dikis-atolyesi/
+URL:https://arkassanat.com/product/mini-dikis-atolyesi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53345@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Resim - Horse Klimt
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53345/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53345/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612131000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612131200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T090000Z
+DTEND:20261213T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612131430@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES78@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Kapı Süsü Yapımı
+LOCATION:Moxy Izmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES78/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES78/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53355@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T143000Z
+DTEND:20261213T163000Z
+SUMMARY:Heykel - Tatlı Pati
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53355/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53355/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612151000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261215T070000Z
+DTEND:20261215T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-sapka-bir-kis@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261216T080000Z
+DTEND:20261216T090000Z
+SUMMARY:Bir Şapka Bir Kış
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş\, ebeveyn katılımlı.
+  · https://arkassanat.com/product/bir-sapka-bir-kis/
+URL:https://arkassanat.com/product/bir-sapka-bir-kis/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612171000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261217T070000Z
+DTEND:20261217T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53356@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261217T160000Z
+DTEND:20261217T180000Z
+SUMMARY:Heykel - Hedwig
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53356/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53356/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612181900@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53357@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Heykel - Süveterli Kediler
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53357/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53357/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53346@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Resim - Avuçlarımda Kış
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53346/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53346/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71346:202612191000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T070000Z
+DTEND:20261219T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:gorsel-sanatlar-duyular-ve-yaratici-yazarlik@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T080000Z
+DTEND:20261219T100000Z
+SUMMARY:Görsel Sanatlar\, Duyular ve Yaratıcı Yazarlık
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ Yetişkin katılımcılara yöne
+ liktir. · https://arkassanat.com/product/gorsel-sanatlar-duyular-ve-yarat
+ ici-yazarlik/
+URL:https://arkassanat.com/product/gorsel-sanatlar-duyular-ve-yaratici-yaza
+ rlik/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-bir-sovalye@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T080000Z
+DTEND:20261219T093000Z
+SUMMARY:Müzede Bir Şövalye
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ 7 –12 yaş yöneliktir. · htt
+ ps://arkassanat.com/product/muzede-bir-sovalye/
+URL:https://arkassanat.com/product/muzede-bir-sovalye/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:renk-renk-yeni-yil@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T080000Z
+DTEND:20261219T093000Z
+SUMMARY:Renk Renk Yeni Yıl
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 2–3 yaş\, ebeveyn katılıml
+ ıdır. · https://arkassanat.com/product/renk-renk-yeni-yil/
+URL:https://arkassanat.com/product/renk-renk-yeni-yil/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612191200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:birlikte-seramik@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:Birlikte Seramik
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 2.000 ₺ · ℹ️ 5 yaş ve üzeri\, ebeveyn katı
+ lımlıdır. · https://arkassanat.com/product/birlikte-seramik/
+URL:https://arkassanat.com/product/birlikte-seramik/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612191400@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53347@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Resim - Dolunaya Yürürken Winter Edition
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53347/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53347/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612201000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612201200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:68791:202612201400@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261220T110000Z
+DTEND:20261220T130000Z
+SUMMARY:Çocuklar Filozof Olabilir mi? Küçük Filozoflar – P4C (Çocukl
+ arla Felsefe) Atölyesi
+LOCATION:İstinyeArt Pervasız Sahne\, Balçova\, İzmir
+DESCRIPTION:Atölye · en az 1.200 ₺ · https://biletinial.com/tr-tr/egit
+ im/cocuklar-filozof-olabilir-mi-kucuk-filozoflar-p4c-cocuklarla-felsefe-at
+ olyesi
+URL:https://biletinial.com/tr-tr/egitim/cocuklar-filozof-olabilir-mi-kucuk-
+ filozoflar-p4c-cocuklarla-felsefe-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612201430@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53358@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Heykel - Tilki Mumluk
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53358/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53358/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612221000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261222T070000Z
+DTEND:20261222T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-yeni-yil@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261222T110000Z
+DTEND:20261222T120000Z
+SUMMARY:Müzede Öğreniyorum: Yeni Yıl
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/muzede-ogreniyor
+ um-yeni-yil/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-yeni-yil/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612241000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261224T070000Z
+DTEND:20261224T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53359@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261224T160000Z
+DTEND:20261224T180000Z
+SUMMARY:Heykel - Tontişler
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53359/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53359/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612251900@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53360@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Heykel - Kardan Adam Mumluk
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53360/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53360/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53348@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Resim - Çifte Kumrular
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53348/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53348/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71346:202612261000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T070000Z
+DTEND:20261226T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:renk-ve-isikla-yeni-yil-evleri@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T080000Z
+DTEND:20261226T093000Z
+SUMMARY:Renk ve Işıkla Yeni Yıl Evleri
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 8–12 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/renk-ve-isikla-yeni-yil-evleri/
+URL:https://arkassanat.com/product/renk-ve-isikla-yeni-yil-evleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeni-yil-agacim@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Yeni Yıl Ağacım
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 4-6 Yaş yöneliktir. · https://a
+ rkassanat.com/product/yeni-yil-agacim/
+URL:https://arkassanat.com/product/yeni-yil-agacim/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612261200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T090000Z
+DTEND:20261226T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612261400@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T110000Z
+DTEND:20261226T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:koskun-renkli-pencereleri@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T113000Z
+DTEND:20261226T130000Z
+SUMMARY:Köşkün Renkli Pencereleri
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 7-10 Yaş yöneliktir. · https://
+ arkassanat.com/product/koskun-renkli-pencereleri/
+URL:https://arkassanat.com/product/koskun-renkli-pencereleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeni-yilin-dokusu@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T120000Z
+DTEND:20261226T130000Z
+SUMMARY:Yeni Yılın Dokusu
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 850 ₺ · ℹ️ Yetişkinlere yöneliktir. · http
+ s://arkassanat.com/product/yeni-yilin-dokusu/
+URL:https://arkassanat.com/product/yeni-yilin-dokusu/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53349@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Resim - Starry Christmas
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53349/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53349/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612271000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261227T070000Z
+DTEND:20261227T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612271200@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261227T090000Z
+DTEND:20261227T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612271430@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53361@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261227T143000Z
+DTEND:20261227T163000Z
+SUMMARY:Heykel - Huzurlu Boynuzlar
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53361/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53361/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612291000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261229T070000Z
+DTEND:20261229T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612311000@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261231T070000Z
+DTEND:20261231T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+END:VCALENDAR

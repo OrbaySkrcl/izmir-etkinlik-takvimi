@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Festival
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ks:4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T113000Z
+DTEND:20261205T193000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/izmir-yeni-yl-festivali/4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b5618f8f-4991-4628-b20c-989ee106f7ba@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20270117T205900Z
+DTEND:20270117T225900Z
+SUMMARY:2027 İZMİR ULUSLARARASI ÇOKSESLİ KOROLAR FESTİVALİ (ücretsiz
+ )
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/2027-izmir-uluslararasi-coksesli-korolar-festivali/b5618f8f-4991-
+ 4628-b20c-989ee106f7ba
+URL:https://kultursanat.izmir.bel.tr/event/session/2027-izmir-uluslararasi-
+ coksesli-korolar-festivali/b5618f8f-4991-4628-b20c-989ee106f7ba
+CATEGORIES:Festival
+END:VEVENT
+END:VCALENDAR

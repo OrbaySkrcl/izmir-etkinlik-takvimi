@@ -1,0 +1,394 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · ücretsiz
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. Ü
+ cretsizdir. · https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T113000Z
+DTEND:20261205T193000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/izmir-yeni-yl-festivali/4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 4a1e5dc2-e7ef-4fcd-a6e7-c915097a71fd
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi-2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T120000Z
+DTEND:20261205T133000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. ·
+  https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-2/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-2/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:3b1df2e2-b36f-4691-84da-732e4a22178b@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261205T170000Z
+DTEND:20261205T183000Z
+SUMMARY:İzBB Aliağa Türk Halk Müziği Koro Konseri (ücretsiz)
+LOCATION:Aliağa Tüpraş Halk Eğitim Merkezi Konser Salonu\, Aliağa\, İ
+ zmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izbb-aliaga-turk-halk-muzigi-koro-konseri/3b1df2e2-b36f-4691-84da-7
+ 32e4a22178b
+URL:https://kultursanat.izmir.bel.tr/event/session/izbb-aliaga-turk-halk-mu
+ zigi-koro-konseri/3b1df2e2-b36f-4691-84da-732e4a22178b
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuk-ve-mimarlik-atolyesi-3@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261206T120000Z
+DTEND:20261206T133000Z
+SUMMARY:Çocuk ve Mimarlık Atölyesi (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ 4 yaş ve üzeri\, ebeveynli. ·
+  https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-3/
+URL:https://arkassanat.com/product/cocuk-ve-mimarlik-atolyesi-3/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:326c14b2-f473-4df6-adc8-a72b0a95bd4c@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261207T170000Z
+DTEND:20261207T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/326c14b2-f473-4df6-adc8-a72b0a95bd4c
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/326c14b2-f473-4df6-adc8-a72b0a95bd4c
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:bb9769f5-55d9-4b64-9557-66aa106ee451@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261207T170000Z
+DTEND:20261207T183000Z
+SUMMARY:İzmir Oda Orkestrası Konseri (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Küçük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izmir-oda-orkestras-konseri/bb9769f5-55d9-4b64-9557-66aa106ee451
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-oda-orkestras-kons
+ eri/bb9769f5-55d9-4b64-9557-66aa106ee451
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:51a59dec-6a5f-4147-85d4-f60f2079264d@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T150000Z
+DTEND:20261210T160000Z
+SUMMARY:Yeniden Sinematek / Panel - Elhamra: Bir Asırlık Seyir Kültürü
+  (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/yeniden-sinematek-panel-elhamra-bir-asrlk-seyir-kulturu/5
+ 1a59dec-6a5f-4147-85d4-f60f2079264d
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-panel-
+ elhamra-bir-asrlk-seyir-kulturu/51a59dec-6a5f-4147-85d4-f60f2079264d
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:80e69577-4780-4258-a0c6-666f02cc38ee@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T163000Z
+DTEND:20261210T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / A
+ şk Resmi Geçidi - The Love Parade (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-ask-resmi-ge
+ cidi-the-love-parade/80e69577-4780-4258-a0c6-666f02cc38ee
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-ask-resmi-gecidi-the-love-parade/80e69577-4
+ 780-4258-a0c6-666f02cc38ee
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:64cf8a23-7723-4b2f-95a1-101a3ecd6f9a@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T163000Z
+DTEND:20261210T183000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / K
+ onser (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-konser/64cf8
+ a23-7723-4b2f-95a1-101a3ecd6f9a
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-konser/64cf8a23-7723-4b2f-95a1-101a3ecd6f9a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:752e21f6-1e33-4499-a605-cce98a08553f@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T170000Z
+DTEND:20261210T190000Z
+SUMMARY:33.TBD-Halıcı Bilgisayarla Beste Yarışması (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/33tbd-halc-bilgisayarla-beste-yarsmas/752e21f6-1e33-4499-a605-cce98
+ a08553f
+URL:https://kultursanat.izmir.bel.tr/event/session/33tbd-halc-bilgisayarla-
+ beste-yarsmas/752e21f6-1e33-4499-a605-cce98a08553f
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-oryantiring-2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T080000Z
+DTEND:20261212T093000Z
+SUMMARY:Aileyle Oryantiring (ücretsiz)
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 7 yaş ve üzeri çocuk
+ lara yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/prod
+ uct/aileyle-oryantiring-2/
+URL:https://arkassanat.com/product/aileyle-oryantiring-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuklar-icin-rehberli-sergi-turu-6@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261212T080000Z
+DTEND:20261212T090000Z
+SUMMARY:Çocuklar İçin Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Deniz Tarihi Merkezi\, Bornova\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 8-12 yaş grubuna yöne
+ liktir. · https://arkassanat.com/product/cocuklar-icin-rehberli-sergi-tur
+ u-6/
+URL:https://arkassanat.com/product/cocuklar-icin-rehberli-sergi-turu-6/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-fovizm-2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T110000Z
+DTEND:20261213T120000Z
+SUMMARY:Aileyle Keşif: Fovizm (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5+ yaş ve üzeri gruba
+  yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/product/
+ aileyle-kesif-fovizm-2/
+URL:https://arkassanat.com/product/aileyle-kesif-fovizm-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c4f3ad14-2b35-465a-a337-a88dc436c1c2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 
+ Çöl Aslanı - The Searchers (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-col-aslan-th
+ e-searchers/c4f3ad14-2b35-465a-a337-a88dc436c1c2
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-col-aslan-the-searchers/c4f3ad14-2b35-465a-
+ a337-a88dc436c1c2
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:4f6bba28-dd3c-4564-8eb6-3b6157be9b1b@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/4f6bba28-dd3c-4564-8eb6-3b6157be9b1b
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/4f6bba28-dd3c-4564-8eb6-3b6157be9b1b
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:a5812f87-8dc7-4679-a873-d867afbf4935@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261216T170000Z
+DTEND:20261216T183000Z
+SUMMARY:Yedi İklim Yedi Dans İzBB Türk Müziği Korosu (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yedi-iklim-yedi-dans-izbb-turk-muzigi-korosu/a5812f87-8dc7-4679-a87
+ 3-d867afbf4935
+URL:https://kultursanat.izmir.bel.tr/event/session/yedi-iklim-yedi-dans-izb
+ b-turk-muzigi-korosu/a5812f87-8dc7-4679-a873-d867afbf4935
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f49676d3-413a-4953-8152-1e7f5b92ec1b@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261217T163000Z
+DTEND:20261217T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / M
+ avi Bar - The Blue Gardenia (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-mavi-bar-the
+ -blue-gardenia/f49676d3-413a-4953-8152-1e7f5b92ec1b
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-mavi-bar-the-blue-gardenia/f49676d3-413a-49
+ 53-8152-1e7f5b92ec1b
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:5a6189db-4e31-4bf1-a0f3-75be9b1afa68@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:“MAZOWSZE” POLONYA DEVLET HALK ŞARKILARI VE DANSLARI TOPLULUĞ
+ U (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/mazowsze-polonya-devlet-halk-sarkilari-ve-danslari-toplulugu/5a6189
+ db-4e31-4bf1-a0f3-75be9b1afa68
+URL:https://kultursanat.izmir.bel.tr/event/session/mazowsze-polonya-devlet-
+ halk-sarkilari-ve-danslari-toplulugu/5a6189db-4e31-4bf1-a0f3-75be9b1afa68
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b56b7753-f22e-4127-812e-f0f80aad3c78@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261218T170000Z
+DTEND:20261218T183000Z
+SUMMARY:Mum Işığında Barok Masallar Barok Aryalardan Günümüz Müziğ
+ ine Şekillenen Bir Mum Işığı Konseri (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/mum-isgnda-barok-masallar-barok-aryalardan-gunumuz-muzigine-sekille
+ nen-bir-mum-isg-konseri/b56b7753-f22e-4127-812e-f0f80aad3c78
+URL:https://kultursanat.izmir.bel.tr/event/session/mum-isgnda-barok-masalla
+ r-barok-aryalardan-gunumuz-muzigine-sekillenen-bir-mum-isg-konseri/b56b775
+ 3-f22e-4127-812e-f0f80aad3c78
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:350dd6fd-cf69-4d08-82f9-a5dd63b2df38@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261221T170000Z
+DTEND:20261221T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/350dd6fd-cf69-4d08-82f9-a5dd63b2df38
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/350dd6fd-cf69-4d08-82f9-a5dd63b2df38
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c2face65-9d11-4752-87a3-e32d6ae1a5c0@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261222T170000Z
+DTEND:20261222T183000Z
+SUMMARY:Aziz Vukolos'ta Akustik Türk Müziği Konserleri (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-turk-muzigi-konserleri/c2face65-9d11-4752-87
+ a3-e32d6ae1a5c0
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-t
+ urk-muzigi-konserleri/c2face65-9d11-4752-87a3-e32d6ae1a5c0
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-mitlerin-dili-sanatin-izleri@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261223T140000Z
+DTEND:20261223T150000Z
+SUMMARY:Rehberli Sergi Turu: Mitlerin Dili\, Sanatın İzleri (ücretsiz)
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkinlere yönelikt
+ ir. · https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sa
+ natin-izleri/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sanati
+ n-izleri/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:992f8792-46e7-4708-945e-2e6d31c7a841@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261224T163000Z
+DTEND:20261224T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 2
+ 7 Numaralı Casus - Dishonored (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-27-numaral-c
+ asus-dishonored/992f8792-46e7-4708-945e-2e6d31c7a841
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-27-numaral-casus-dishonored/992f8792-46e7-4
+ 708-945e-2e6d31c7a841
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f41d1978-35cb-4e65-9dcd-6b130a56f258@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b5618f8f-4991-4628-b20c-989ee106f7ba@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20270117T205900Z
+DTEND:20270117T225900Z
+SUMMARY:2027 İZMİR ULUSLARARASI ÇOKSESLİ KOROLAR FESTİVALİ (ücretsiz
+ )
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/2027-izmir-uluslararasi-coksesli-korolar-festivali/b5618f8f-4991-
+ 4628-b20c-989ee106f7ba
+URL:https://kultursanat.izmir.bel.tr/event/session/2027-izmir-uluslararasi-
+ coksesli-korolar-festivali/b5618f8f-4991-4628-b20c-989ee106f7ba
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ee6aec83-da89-4e58-9e58-1a1d8a87b7e8@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20270206T120000Z
+DTEND:20270206T183000Z
+SUMMARY:Ulusal Genç Solist Yarışması 2027 (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/ulusal-genc-solist-yarsmas-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e
+ 8
+URL:https://kultursanat.izmir.bel.tr/event/session/ulusal-genc-solist-yarsm
+ as-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e8
+CATEGORIES:Diğer
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Sinema
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ks:80e69577-4780-4258-a0c6-666f02cc38ee@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261210T163000Z
+DTEND:20261210T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / A
+ şk Resmi Geçidi - The Love Parade (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-ask-resmi-ge
+ cidi-the-love-parade/80e69577-4780-4258-a0c6-666f02cc38ee
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-ask-resmi-gecidi-the-love-parade/80e69577-4
+ 780-4258-a0c6-666f02cc38ee
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c4f3ad14-2b35-465a-a337-a88dc436c1c2@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 
+ Çöl Aslanı - The Searchers (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-col-aslan-th
+ e-searchers/c4f3ad14-2b35-465a-a337-a88dc436c1c2
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-col-aslan-the-searchers/c4f3ad14-2b35-465a-
+ a337-a88dc436c1c2
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f49676d3-413a-4953-8152-1e7f5b92ec1b@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261217T163000Z
+DTEND:20261217T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / M
+ avi Bar - The Blue Gardenia (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-mavi-bar-the
+ -blue-gardenia/f49676d3-413a-4953-8152-1e7f5b92ec1b
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-mavi-bar-the-blue-gardenia/f49676d3-413a-49
+ 53-8152-1e7f5b92ec1b
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:992f8792-46e7-4708-945e-2e6d31c7a841@izmir-etkinlik
+DTSTAMP:20261205T073027Z
+DTSTART:20261224T163000Z
+DTEND:20261224T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 2
+ 7 Numaralı Casus - Dishonored (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-27-numaral-c
+ asus-dishonored/992f8792-46e7-4708-945e-2e6d31c7a841
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-27-numaral-casus-dishonored/992f8792-46e7-4
+ 708-945e-2e6d31c7a841
+CATEGORIES:Sinema
+END:VEVENT
+END:VCALENDAR
