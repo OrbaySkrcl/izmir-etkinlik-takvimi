@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İzmir Etkinlik Takvimi</title>
+<meta name="description" content="İzmir'deki konser, tiyatro, sergi, atölye ve diğer etkinlikler — ücretli ve ücretsiz, tek takvimde.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f0e7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1520">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%229%22 fill=%22%23b8441f%22/%3E%3Cpath d=%22M9 19a7 7 0 0 1 14 0z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M5 23c2.7 0 2.7-1.6 5.5-1.6s2.7 1.6 5.5 1.6 2.7-1.6 5.5-1.6 2.7 1.6 5.5 1.6%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%221.8%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap">
+<script>try { const t = localStorage.getItem("izmir-takvim-tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+<!-- Ziyaretçi sayacı (GoatCounter): çerez yok, kişisel veri tutulmaz; bilgisayarda yerel açılışları saymaz.
+     Sayaç yüklenmeden gelen olaylar (Telegram bağlantısı etkinliği hemen açar) gcq'da bekler. -->
+<script>window.gcq = [];</script>
+<script data-goatcounter="https://izmir-takvim.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="for (const v of gcq.splice(0)) goatcounter.count(v)"></script>
+<style>
+/* Kimlik: "Körfez akşamı" — sıcak kâğıt zemin, lacivert mürekkep, gün batımı mercanı. Koyu tema: gece körfezi.
+   Kategori renkleri ve harita ölçeği renk doğrulayıcısından geçti (iki tema; harita ölçeği --ordinal). */
+:root {
+  --bg: #f6f0e7; --glow: rgb(226 118 70 / .18); --glow-2: rgb(48 128 160 / .10);
+  --surface: #fffcf7; --surface-2: #f3ebdf; --surface-3: #eadfce;
+  --ink: #15233a; --ink-2: #33415a; --muted: #5d6674; --line: #e7ddcf; --line-2: #d6c8b4;
+  --accent: #b8441f; --accent-soft: #f8e2d4; --on-accent: #ffffff;
+  --free: #17694a; --free-bg: #dcefe4; --paid: #7a5810; --paid-bg: #f4e8cc;
+  --shadow-sm: 0 1px 2px rgb(21 35 58 / .06), 0 2px 8px -4px rgb(21 35 58 / .10);
+  --shadow: 0 2px 4px rgb(21 35 58 / .06), 0 18px 36px -18px rgb(21 35 58 / .28);
+  --c-konser: #e16c10; --c-sahne: #b6285b; --c-sinema: #722daa; --c-sergi: #288dd4;
+  --c-atolye: #598c00; --c-soylesi: #008b9e; --c-festival: #d69c03; --c-diger: #738292;
+  /* etkinlik haritası: deniz, komşu kara, il sınırı; sıcak tek tonlu 5 sınıf (açıktan koyuya) */
+  --sea: #d4e3e9; --land: #ece5da; --land-edge: #b9a891; --zero: #e2d4bf;
+  --seq-1: #eea173; --seq-2: #e17c4c; --seq-3: #cd5630; --seq-4: #a93929; --seq-5: #7a2421;
+  --f-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --f-text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --r: 16px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0b1520; --glow: rgb(255 138 92 / .11); --glow-2: rgb(60 150 190 / .08);
+  --surface: #122030; --surface-2: #182a3c; --surface-3: #203449;
+  --ink: #f3ede3; --ink-2: #d6cfc3; --muted: #9eacba; --line: #213447; --line-2: #2f465c;
+  --accent: #ff8a5c; --accent-soft: #3a2419; --on-accent: #1d0e06;
+  --free: #74d3a0; --free-bg: #143627; --paid: #f1bd62; --paid-bg: #3a2c12;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / .3); --shadow: 0 2px 4px rgb(0 0 0 / .3), 0 18px 36px -18px rgb(0 0 0 / .6);
+  --c-konser: #e57c20; --c-sahne: #c93f76; --c-sinema: #8e51c7; --c-sergi: #4ba4de;
+  --c-atolye: #73a434; --c-soylesi: #25aabe; --c-festival: #c69612; --c-diger: #7f8e9e;
+  --sea: #0c2131; --land: #18242f; --land-edge: #3a5268; --zero: #2a3b4d;
+  --seq-1: #8a372c; --seq-2: #b84d32; --seq-3: #d96b3e; --seq-4: #f09866; --seq-5: #fbc9a4;
+  color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #0b1520; --glow: rgb(255 138 92 / .11); --glow-2: rgb(60 150 190 / .08);
+  --surface: #122030; --surface-2: #182a3c; --surface-3: #203449;
+  --ink: #f3ede3; --ink-2: #d6cfc3; --muted: #9eacba; --line: #213447; --line-2: #2f465c;
+  --accent: #ff8a5c; --accent-soft: #3a2419; --on-accent: #1d0e06;
+  --free: #74d3a0; --free-bg: #143627; --paid: #f1bd62; --paid-bg: #3a2c12;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / .3); --shadow: 0 2px 4px rgb(0 0 0 / .3), 0 18px 36px -18px rgb(0 0 0 / .6);
+  --c-konser: #e57c20; --c-sahne: #c93f76; --c-sinema: #8e51c7; --c-sergi: #4ba4de;
+  --c-atolye: #73a434; --c-soylesi: #25aabe; --c-festival: #c69612; --c-diger: #7f8e9e;
+  --sea: #0c2131; --land: #18242f; --land-edge: #3a5268; --zero: #2a3b4d;
+  --seq-1: #8a372c; --seq-2: #b84d32; --seq-3: #d96b3e; --seq-4: #f09866; --seq-5: #fbc9a4;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+[hidden] { display: none !important; }
+img { max-width: 100%; }
+body { margin: 0; min-height: 100vh; color: var(--ink); font: 15px/1.55 var(--f-text); background-color: var(--bg);
+  background-image: radial-gradient(1100px 520px at 92% -160px, var(--glow), transparent 70%),
+                    radial-gradient(900px 460px at -12% -220px, var(--glow-2), transparent 70%);
+  background-repeat: no-repeat; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 0 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+/* ızgara öğeleri içeriklerine göre genişlemesin (yatay kayan kart şeridi sayfayı taşırmasın) */
+.wrap > *, #app > *, .spot > *, .program > *, .mast > *, .filters > * { min-width: 0; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; font-optical-sizing: auto; }
+p { margin: 0; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kicker { font: 600 11.5px/1.2 var(--f-text); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.empty { color: var(--muted); font-size: 14px; }
+.count { color: var(--muted); font-size: 13px; }
+.warn { color: var(--paid); }
+.linkbtn { border: 0; background: none; color: var(--accent); font-size: 13.5px; font-weight: 500; padding: 4px 2px;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* üst şerit */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: max(14px, env(safe-area-inset-top, 0px)); }
+.brand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; font: 600 1.05rem/1.1 var(--f-display); letter-spacing: -.005em; }
+.brand svg { width: 34px; height: 34px; flex: none; }
+.topnav { display: flex; align-items: center; gap: 6px; }
+.topnav .linkbtn { text-decoration: none; color: var(--ink-2); padding: 8px 10px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; border-radius: 99px;
+  border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+.btn:hover { background: var(--surface-2); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.primary:hover { background: color-mix(in oklab, var(--accent) 88%, var(--ink)); }
+.btn.small { padding: 5px 11px; font-size: 13px; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.iconbtn { width: 38px; height: 38px; display: inline-grid; place-items: center; border-radius: 50%; border: 1px solid var(--line-2);
+  background: var(--surface); color: var(--ink); padding: 0; flex: none; }
+.iconbtn:hover { background: var(--surface-2); }
+.iconbtn svg { width: 18px; height: 18px; }
+
+/* manşet */
+.mast { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 28px 56px; padding-top: 18px; }
+.mast h1 { font-weight: 560; font-size: clamp(2.35rem, 6.2vw, 4.7rem); line-height: 1.02; letter-spacing: -.028em; margin: 8px 0 16px; max-width: 13.5ch; }
+.mast h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
+.lede { font-size: 1.06rem; color: var(--ink-2); max-width: 54ch; }
+.meta { color: var(--muted); font-size: 13px; margin-top: 12px; }
+.stats { display: grid; grid-template-columns: repeat(3, auto); border-top: 1px solid var(--line-2); }
+.stat { padding: 14px 22px 0 0; display: grid; gap: 4px; }
+.stat + .stat { border-left: 1px solid var(--line-2); padding-left: 22px; }
+.stat b { font: 560 clamp(1.9rem, 3.4vw, 2.7rem)/1 var(--f-display); letter-spacing: -.02em; font-variant-numeric: lining-nums tabular-nums; }
+.stat span { font-size: 12.5px; color: var(--muted); line-height: 1.35; white-space: nowrap; }
+.loading { color: var(--muted); padding: 32px 0; }
+
+/* bölüm başlıkları ve sekmeler */
+.sechead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 20px; }
+.sechead h2 { font-weight: 600; font-size: clamp(1.45rem, 2.6vw, 1.95rem); line-height: 1.1; letter-spacing: -.018em; }
+.sechead .kicker { display: block; margin-bottom: 6px; }
+.tabs { display: inline-flex; gap: 3px; padding: 4px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); }
+.tabs button { border: 0; background: transparent; padding: 7px 15px; border-radius: 99px; font-size: 14px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+.tabs.big button { padding: 9px 20px; font-size: 15px; }
+
+/* sıradakiler: bilet kartları */
+.spot { display: grid; gap: 16px; }
+.spotbar { display: flex; align-items: center; gap: 8px; }
+.cards { display: grid; grid-auto-flow: column; grid-auto-columns: 252px; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; padding: 4px 2px 16px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+.card { scroll-snap-align: start; display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid var(--line);
+  border-radius: var(--r); background: var(--surface); box-shadow: var(--shadow-sm); min-width: 0; color: inherit; }
+.cover { height: 164px; border-radius: calc(var(--r) - 1px) calc(var(--r) - 1px) 0 0; overflow: hidden; position: relative; display: flex;
+  flex-direction: column; justify-content: flex-end; padding: 14px 16px;
+  background: radial-gradient(120% 95% at 100% 0%, color-mix(in oklab, var(--cat) 36%, transparent), transparent 62%),
+              repeating-linear-gradient(135deg, color-mix(in oklab, var(--cat) 10%, transparent) 0 2px, transparent 2px 11px),
+              color-mix(in oklab, var(--cat) 13%, var(--surface)); }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover .ctag { position: absolute; left: 10px; bottom: 10px; background: var(--surface); color: var(--ink); border-radius: 99px;
+  padding: 3px 10px; font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-sm); font-variant-numeric: tabular-nums; }
+.cday { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+.ctime { font: 560 2.7rem/1 var(--f-display); letter-spacing: -.02em; font-variant-numeric: lining-nums; margin-top: 2px; }
+.cbody { display: grid; gap: 5px; align-content: start; flex: 1; padding: 14px 16px 16px; border-top: 2px dashed var(--line-2); }
+.ckick { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.ckick::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cat); flex: none; }
+.ctitle { font: 600 1.1rem/1.22 var(--f-display); letter-spacing: -.005em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cmeta { font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card .badges { margin-top: 4px; }
+.card.more { justify-content: center; align-items: center; gap: 6px; background: var(--surface-2); border-style: dashed; text-align: center; padding: 20px; }
+.card.more b { font: 560 1.8rem/1 var(--f-display); }
+.card.more span { color: var(--accent); font-weight: 600; }
+.spotempty { padding: 28px 0; }
+
+/* bütün program: süzgeçler */
+.program { display: grid; gap: 16px; scroll-margin-top: 12px; }
+.filters { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 12px; box-shadow: var(--shadow-sm); }
+.frow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line-2);
+  background: var(--surface); font-size: 13.5px; font-weight: 500; white-space: nowrap; }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--cat); flex: none; }
+.chip .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; font-weight: 400; }
+.chip[aria-pressed="true"] { background: color-mix(in oklab, var(--cat) 13%, var(--surface)); border-color: color-mix(in oklab, var(--cat) 50%, var(--line-2)); }
+.chip[aria-pressed="false"] { color: var(--muted); }
+.chip[aria-pressed="false"] .dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--cat); }
+.seg { display: inline-flex; gap: 2px; padding: 3px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); }
+.seg button { border: 0; background: transparent; padding: 5px 13px; border-radius: 99px; font-size: 13.5px; font-weight: 500; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+select, input[type="search"] { border: 1px solid var(--line-2); background: var(--surface-2); border-radius: 99px; padding: 7px 14px; font-size: 13.5px; }
+input[type="search"] { flex: 1 1 220px; min-width: 0; }
+input[type="search"]::placeholder { color: var(--muted); }
+.sep { width: 1px; height: 24px; background: var(--line-2); margin-inline: 4px; }
+
+/* takvim */
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.monthnav { display: flex; align-items: center; gap: 8px; }
+.monthnav h3 { font-size: 1.35rem; font-weight: 600; letter-spacing: -.01em; min-width: 11.5em; text-align: center; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 18px; align-items: start; margin-top: 12px; }
+.cal { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow-sm); }
+.dow, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.dow div { padding: 11px 10px 9px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); }
+.dow div:nth-child(n+6) { color: var(--accent); }
+.day { min-height: 120px; border: 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 7px; display: flex;
+  flex-direction: column; gap: 3px; background: var(--surface); text-align: left; min-width: 0; color: inherit; }
+.days .day:nth-child(7n) { border-right: 0; }
+.days .day:nth-last-child(-n+7) { border-bottom: 0; }
+.day.we { background: color-mix(in oklab, var(--surface-2) 55%, var(--surface)); }
+.day.past { color: var(--muted); }
+.day.past .pill { opacity: .5; }
+.day:hover { background: var(--surface-2); }
+.day.sel { box-shadow: inset 0 0 0 2px var(--ink); }
+.day .head { display: flex; align-items: center; gap: 4px; margin-bottom: 2px; }
+.day .num { font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; }
+.day.today .num { background: var(--accent); color: var(--on-accent); }
+.day .mon { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.pill { display: flex; gap: 5px; align-items: baseline; font-size: 12px; line-height: 1.3; min-width: 0; padding: 2px 6px;
+  border-left: 3px solid var(--cat); border-radius: 3px 6px 6px 3px; background: color-mix(in oklab, var(--cat) 10%, var(--surface)); }
+.pill .tm { font-variant-numeric: tabular-nums; color: var(--muted); flex: none; }
+.pill .tt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.pill.free::after { content: "₺0"; margin-left: auto; flex: none; font-size: 10.5px; font-weight: 700; color: var(--free); }
+.more { font-size: 11.5px; font-weight: 600; color: var(--accent); padding-left: 4px; }
+.dots { display: none; gap: 3px; flex-wrap: wrap; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--cat); display: block; }
+
+aside.side { display: grid; gap: 14px; position: sticky; top: 12px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 6px; min-width: 0; box-shadow: var(--shadow-sm); }
+.panel h3 { font-size: 1.2rem; font-weight: 600; letter-spacing: -.01em; margin-bottom: 4px; }
+.panel h3 .count { font-family: var(--f-text); font-weight: 400; }
+
+/* etkinlik satırı */
+.ev { display: grid; grid-template-columns: 50px minmax(0, 1fr) auto; gap: 12px; align-items: start; width: 100%; text-align: left;
+  border: 0; background: none; padding: 11px 8px 11px 14px; border-radius: 10px; position: relative; color: inherit; }
+.ev::before { content: ""; position: absolute; left: 2px; top: 13px; bottom: 13px; width: 3px; border-radius: 2px; background: var(--cat); }
+.ev + .ev { box-shadow: 0 -1px 0 var(--line); border-top-left-radius: 0; border-top-right-radius: 0; }
+.ev:hover { background: var(--surface-2); }
+.ev .when { font-weight: 600; font-size: 14.5px; line-height: 1.3; font-variant-numeric: tabular-nums; padding-top: 1px; }
+.ev .when small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: .02em; }
+.ev .tt { display: block; font-weight: 600; line-height: 1.32; }
+.ev .sub { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ev .thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 9px; background: var(--surface-2); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 99px; line-height: 1.5; }
+.badge.free { background: var(--free-bg); color: var(--free); }
+.badge.paid { background: var(--paid-bg); color: var(--paid); }
+.badge.cat { background: var(--surface-2); color: var(--ink-2); }
+.badge.cat::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--cat); }
+.badge.kid { background: var(--surface-2); color: var(--muted); }
+
+/* liste */
+.list { display: grid; gap: 18px; margin-top: 12px; }
+.dayhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: baseline; gap: 10px; padding: 10px 4px 8px;
+  background: color-mix(in oklab, var(--bg) 90%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); scroll-margin-top: 8px; }
+.dayhead .dnum { font: 560 2.1rem/1 var(--f-display); letter-spacing: -.02em; font-variant-numeric: lining-nums; }
+.dayhead .dtxt { font-weight: 600; font-size: 15px; }
+.dayhead .dtxt span { color: var(--muted); font-weight: 400; margin-left: 4px; }
+.dayhead small { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft);
+  padding: 2px 8px; border-radius: 99px; align-self: center; }
+.list .panel { gap: 0; padding: 6px; }
+.loadmore { justify-self: center; }
+.loadmore .count { margin-left: 2px; }
+.exmore { justify-self: start; margin: 6px 0 0 12px; }
+
+/* etkinlik penceresi */
+dialog { border: 0; border-radius: 22px; padding: 0; width: min(600px, calc(100vw - 24px)); max-height: calc(100dvh - 32px);
+  background: var(--surface); color: var(--ink); box-shadow: 0 40px 90px -24px rgb(0 0 0 / .5); }
+dialog::backdrop { background: rgb(8 16 26 / .55); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.dlg { padding: 24px; display: grid; gap: 14px; position: relative; }
+.dlg .poster { margin: -24px -24px 0; background: var(--surface-2); display: grid; place-items: center; overflow: hidden; border-radius: 22px 22px 0 0; }
+.dlg .poster img { width: 100%; max-height: 360px; object-fit: contain; display: block; }
+.dlg .dcover { margin: -24px -24px 0; height: 128px; border-radius: 22px 22px 0 0; padding: 0;
+  background: radial-gradient(110% 120% at 100% 0%, color-mix(in oklab, var(--cat) 40%, transparent), transparent 62%),
+              repeating-linear-gradient(135deg, color-mix(in oklab, var(--cat) 11%, transparent) 0 2px, transparent 2px 11px),
+              color-mix(in oklab, var(--cat) 14%, var(--surface)); }
+.dlg .dkick { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.dlg .dkick::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--cat); }
+.dlg h2 { font-size: clamp(1.5rem, 4vw, 1.9rem); font-weight: 600; line-height: 1.15; letter-spacing: -.015em; }
+.dlg .dwhen { font: 560 1.15rem/1.3 var(--f-display); color: var(--accent); }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 16px; font-size: 14px; margin: 0;
+  padding: 14px 0; border-block: 1px solid var(--line); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.close { position: absolute; top: 12px; right: 12px; z-index: 1; box-shadow: var(--shadow-sm); }
+.feeds { display: grid; }
+.feed { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding-block: 10px; border-top: 1px solid var(--line); }
+.feed:first-child { border-top: 0; }
+.feed strong { flex: 1 1 160px; font-weight: 600; }
+
+/* etkinlik haritası */
+.mapwrap { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 18px; align-items: start; margin-top: 12px; }
+.mapcard { padding: 0; gap: 0; overflow: hidden; }
+.mapbox { position: relative; }
+.mapsvg { display: block; width: 100%; height: auto; touch-action: manipulation; background: var(--sea); }
+.sea { fill: var(--sea); }
+.ctx { fill: var(--land); stroke: var(--land); stroke-width: .8; vector-effect: non-scaling-stroke; pointer-events: none; }
+.edge { fill: none; stroke: var(--land-edge); stroke-width: 3; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+.dist { fill: var(--fill, var(--zero)); stroke: var(--surface); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; cursor: pointer; }
+.dist.zero { fill: var(--zero); }
+.dist:hover, .dist:focus-visible { stroke: var(--ink); stroke-width: 1.8; outline: none; }
+.dist.sel { stroke: var(--ink); stroke-width: 2.6; }
+.lbl { fill: var(--ink); stroke: var(--surface); stroke-width: 2.6px; paint-order: stroke; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; font-family: var(--f-text); font-weight: 600; text-anchor: middle; pointer-events: none; letter-spacing: .01em; }
+.lbl .n { font-weight: 700; font-variant-numeric: tabular-nums; }
+.lbl.on-dark { fill: var(--surface); stroke: var(--ink); }
+.sealbl { fill: color-mix(in oklab, var(--ink) 38%, var(--sea)); font-family: var(--f-display); font-style: italic; letter-spacing: .12em; text-anchor: middle; pointer-events: none; }
+.metrobox { fill: none; stroke: var(--ink); stroke-dasharray: 5 4; stroke-width: 1.2; vector-effect: non-scaling-stroke; cursor: zoom-in; pointer-events: stroke; }
+.metrotag { fill: var(--ink); stroke: var(--surface); stroke-width: 3px; paint-order: stroke; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; font-family: var(--f-text); font-weight: 600; text-anchor: end; cursor: zoom-in; }
+.maptip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  padding: 7px 11px; font-size: 13px; box-shadow: var(--shadow); white-space: nowrap; transform: translate(-50%, calc(-100% - 12px)); z-index: 2; }
+.maptip b { font: 600 17px/1.1 var(--f-display); font-variant-numeric: lining-nums tabular-nums; }
+.maptip span { color: var(--muted); }
+.mapfoot { padding: 16px; display: grid; gap: 10px; border-top: 1px solid var(--line); }
+.maplegend { display: grid; gap: 6px; font-size: 12px; color: var(--muted); }
+.maplegend .lgt { font-weight: 600; color: var(--ink-2); font-size: 12.5px; }
+.steps { display: grid; grid-template-columns: repeat(6, minmax(0, 72px)); gap: 2px; }
+.steps span { display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
+.steps i { height: 10px; background: var(--sw); display: block; }
+.steps span:first-child i { border-radius: 5px 0 0 5px; }
+.steps span:last-child i { border-radius: 0 5px 5px 0; }
+.mapnote, .mapattr { font-size: 12.5px; color: var(--muted); }
+.mapattr { font-size: 11.5px; }
+.dname { font-size: 1.8rem !important; letter-spacing: -.02em; }
+.dbig { font-size: 15px; }
+.dbig b { font: 560 2.4rem/1 var(--f-display); letter-spacing: -.02em; margin-right: 6px; font-variant-numeric: lining-nums; }
+.dfree { color: var(--free); font-weight: 600; font-size: 14px; }
+.catbars { display: grid; gap: 7px; margin: 8px 0 6px; }
+.cb { display: grid; grid-template-columns: 8.5em minmax(0, 1fr) 2.6em; align-items: center; gap: 10px; font-size: 13px; }
+.cb .track { height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.cb .track i { display: block; height: 100%; background: var(--cat); border-radius: 0 4px 4px 0; }
+.cb b { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.rank { display: grid; gap: 2px; }
+.rankrow { display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3em; align-items: center; gap: 10px; font-size: 13.5px; border: 0;
+  background: none; padding: 5px 6px; border-radius: 8px; text-align: left; color: inherit; }
+.rankrow:hover { background: var(--surface-2); }
+.rankrow .bar { height: 8px; border-radius: 0 4px 4px 0; background: var(--seq-3); }
+.rankrow .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.rankrow[aria-pressed="true"] { font-weight: 700; background: var(--surface-2); }
+
+/* altbilgi */
+footer { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 18px 56px; padding-top: 30px; margin-top: 8px;
+  border-top: 1px solid var(--line-2); color: var(--muted); font-size: 13.5px; }
+footer h2 { font-size: 1.5rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; letter-spacing: -.015em; }
+footer .col { display: grid; gap: 10px; align-content: start; }
+
+@media (max-width: 980px) {
+  .main, .mapwrap { grid-template-columns: minmax(0, 1fr); }
+  aside.side { position: static; }
+  .mast { grid-template-columns: minmax(0, 1fr); }
+  .stats { justify-self: start; }
+}
+@media (max-width: 640px) {
+  .wrap { gap: 24px; }
+  .topnav .hide-s { display: none; }
+  .mast h1 { margin-top: 10px; }
+  .stat { padding-right: 14px; }
+  .stat + .stat { padding-left: 14px; }
+  .cards { grid-auto-columns: 236px; gap: 12px; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .spotnav { display: none; }
+  .chips { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 2px 16px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .filters { padding: 12px 16px; border-radius: 14px; }
+  .sep { display: none; }
+  .tabs.big { display: flex; width: 100%; }
+  .tabs.big button { flex: 1; padding: 8px 10px; }
+  .day { min-height: 60px; padding: 4px; }
+  .pill, .more { display: none; }
+  .dots { display: flex; }
+  .monthnav h3 { min-width: 0; font-size: 1.1rem; }
+  .maptip { display: none; }
+  .dlg { padding: 20px; }
+  .dlg .poster, .dlg .dcover { margin: -20px -20px 0; }
+  footer { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card, .chip, .tabs button, .seg button, .day, .ev, .btn, .rankrow { transition: background-color .15s, box-shadow .2s, transform .2s, color .15s; }
+  .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .view-enter { animation: rise .32s ease-out both; }
+  dialog[open] { animation: pop .22s ease-out; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--accent)"/><path d="M9 19a7 7 0 0 1 14 0z" fill="var(--on-accent)"/><path d="M5 23c2.7 0 2.7-1.6 5.5-1.6s2.7 1.6 5.5 1.6 2.7-1.6 5.5-1.6 2.7 1.6 5.5 1.6" fill="none" stroke="var(--on-accent)" stroke-width="1.8" stroke-linecap="round"/><path d="M8 27c2.2 0 2.2-1.3 4.4-1.3s2.2 1.3 4.4 1.3 2.2-1.3 4.4-1.3 2.2 1.3 4.4 1.3" fill="none" stroke="var(--on-accent)" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>İzmir Etkinlik Takvimi</span>
+    </a>
+    <nav class="topnav" aria-label="Sayfa">
+      <a class="linkbtn hide-s" href="#hakkinda">Hakkında</a>
+      <button type="button" class="iconbtn" id="theme" aria-label="Temayı değiştir"></button>
+      <button type="button" class="btn primary" id="subscribe" aria-label="Telefon takvimime ekle" data-ev="Takvim aboneliği"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span class="hide-s">Telefon takvimime ekle</span></button>
+    </nav>
+  </header>
+
+  <section class="mast" aria-labelledby="headline">
+    <div>
+      <h1 id="headline">İzmir'in bütün etkinlikleri tek takvimde.</h1>
+      <p class="lede">Konser, tiyatro, sergi, atölye; ücretli ve ücretsiz, hepsi tek yerde.</p>
+      <div class="meta" id="meta"></div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <p class="loading" id="loading">Etkinlikler yükleniyor…</p>
+  <div id="app" hidden style="display:grid;gap:40px">
+
+  <section class="spot" aria-labelledby="spot-h">
+    <div class="sechead">
+      <div><span class="kicker">Sıradakiler</span><h2 id="spot-h">Kaçırmadan yetiş</h2></div>
+      <div class="spotbar">
+        <div class="tabs" role="group" aria-label="Ne zaman" id="spottabs">
+          <button type="button" data-t="bugun" aria-pressed="true">Bugün</button>
+          <button type="button" data-t="yarin" aria-pressed="false">Yarın</button>
+          <button type="button" data-t="haftasonu" aria-pressed="false">Hafta sonu</button>
+        </div>
+        <button type="button" class="iconbtn spotnav" id="spotprev" aria-label="Geri kaydır"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="iconbtn spotnav" id="spotnext" aria-label="İleri kaydır"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="program" id="program" aria-labelledby="program-h">
+    <div class="sechead">
+      <div><span class="kicker">Bütün program</span><h2 id="program-h">Takvim, liste ya da harita</h2></div>
+      <div class="tabs big" role="group" aria-label="Görünüm">
+        <button type="button" id="v-ay" aria-pressed="true">Takvim</button>
+        <button type="button" id="v-liste" aria-pressed="false">Liste</button>
+        <button type="button" id="v-harita" aria-pressed="false">Harita</button>
+      </div>
+    </div>
+
+    <section class="filters" aria-label="Süzgeçler">
+      <div class="frow"><div class="chips" id="cats"></div>
+        <button type="button" class="linkbtn" id="cats-all">Hepsi</button><button type="button" class="linkbtn" id="cats-none">Hiçbiri</button></div>
+      <div class="frow">
+        <div class="seg" role="group" aria-label="Ücret" id="price">
+          <button type="button" data-v="all" aria-pressed="true">Hepsi</button>
+          <button type="button" data-v="free" aria-pressed="false">Ücretsiz</button>
+          <button type="button" data-v="paid" aria-pressed="false">Ücretli</button>
+        </div>
+        <button type="button" class="chip" id="kids" aria-pressed="false" style="--cat: var(--c-festival)"><span class="dot"></span>Çocuk ve aile</button>
+        <span class="sep" aria-hidden="true"></span>
+        <select id="district" aria-label="İlçe"><option value="">Bütün ilçeler</option></select>
+        <input type="search" id="q" placeholder="Ara: sanatçı, mekân, etkinlik…" aria-label="Ara">
+      </div>
+    </section>
+
+    <div id="view-ay">
+      <div class="toolbar">
+        <div class="monthnav">
+          <button type="button" class="iconbtn" id="prev" aria-label="Önceki 4 hafta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <h3 id="mtitle"></h3>
+          <button type="button" class="iconbtn" id="next" aria-label="Sonraki 4 hafta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button type="button" class="linkbtn" id="today">Bugün</button>
+        </div>
+        <span class="count" id="count"></span>
+      </div>
+      <div class="main">
+        <div class="cal">
+          <div class="dow"><div>Pzt</div><div>Sal</div><div>Çar</div><div>Per</div><div>Cum</div><div>Cmt</div><div>Paz</div></div>
+          <div class="days" id="days"></div>
+        </div>
+        <aside class="side">
+          <div class="panel" id="daypanel"></div>
+          <div class="panel" id="expanel"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="view-liste" hidden>
+      <div class="toolbar"><span class="count" id="count2"></span></div>
+      <div class="list" id="list"></div>
+    </div>
+
+    <div id="view-harita" hidden>
+      <div class="toolbar">
+        <div><h3 style="font-size:1.35rem;font-weight:600">Etkinlik haritası</h3><span class="count" id="mapsub"></span></div>
+        <div class="seg" role="group" aria-label="Harita görünümü" id="mapzoom">
+          <button type="button" data-z="il" aria-pressed="true">Tüm il</button>
+          <button type="button" data-z="merkez" aria-pressed="false">Merkez ilçeler</button>
+        </div>
+      </div>
+      <div class="mapwrap">
+        <div class="panel mapcard">
+          <div class="mapbox" id="mapbox">
+            <svg class="mapsvg" id="mapsvg" role="group" aria-label="İzmir ilçelerine göre etkinlik sayısı"></svg>
+            <div class="maptip" id="maptip" hidden></div>
+          </div>
+          <div class="mapfoot">
+            <div class="maplegend" id="maplegend"></div>
+            <p class="mapnote" id="mapnote"></p>
+            <p class="mapattr" id="mapattr"></p>
+          </div>
+        </div>
+        <aside class="side">
+          <div class="panel" id="mapdetail"></div>
+          <div class="panel" id="maprank"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer id="hakkinda">
+    <div class="col">
+      <h2>Hakkında</h2>
+      <p>İzmir Etkinlik Takvimi, şehirdeki konser, tiyatro, sergi ve atölyeleri tek takvimde toplayan kişisel ve ticari olmayan bir projedir. İzmir Büyükşehir Belediyesi'nin, Arkas Sanat'ın ya da bilet sitelerinin resmî ürünü değildir.</p>
+      <p>Etkinlik bilgileri kaynak sitelerden alınır ve her etkinlik kendi sayfasına bağlanır; içeriklerin hakları sahiplerine aittir. Tarih, saat ve bilet bilgisini gitmeden önce etkinlik sayfasından doğrulayın.</p>
+      <p id="contact"></p>
+    </div>
+    <div class="col">
+      <p id="sources"></p>
+      <p>İzmir Büyükşehir Belediyesi etkinlik verileri <a href="https://acikveri.bizizmir.com/tr/dataset/kultur-sanat-etkinlikleri" target="_blank" rel="noopener">İzmir Büyükşehir Belediyesi Açık Veri Portalı</a>'ndan, <a href="https://acikveri.bizizmir.com/tr/license" target="_blank" rel="noopener">İzmir Büyükşehir Belediyesi Açık Veri Lisansı (CC BY 4.0)</a> kapsamında kullanılmaktadır.</p>
+    </div>
+  </footer>
+  </div>
+</div>
+
+<dialog id="dlg"><div class="dlg" id="dlgbody"></div></dialog>
+<dialog id="subdlg"><div class="dlg" id="subbody"></div></dialog>
+
+<script>
+// Tema düğmesi (veri gelmeden de çalışır)
+(() => {
+  const btn = document.getElementById("theme");
+  const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>';
+  const eff = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const paint = () => { const dark = eff() === "dark"; btn.innerHTML = dark ? SUN : MOON; btn.setAttribute("aria-label", dark ? "Açık temaya geç" : "Koyu temaya geç"); };
+  btn.onclick = () => {
+    const t = eff() === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+    try { localStorage.setItem("izmir-takvim-tema", t); } catch {}
+    paint();
+  };
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", paint);
+  paint();
+})();
+
+Promise.all([
+  fetch("events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+  fetch("ilceler.json").then(r => (r.ok ? r.json() : null)).catch(() => null),
+]).then(([data, geo]) => start(data, geo)).catch(err => {
+  document.getElementById("loading").textContent = "Etkinlikler yüklenemedi. Sayfayı yenileyin; sorun sürerse birkaç dakika sonra tekrar deneyin.";
+  console.error(err);
+});
+function start(DATA, GEO) {
+  document.getElementById("loading").hidden = true;
+  document.getElementById("app").hidden = false;
+  const CATS = DATA.categories;
+  const CATNAME = Object.fromEntries(CATS);
+  const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+  const GUNLER = ["Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi","Pazar"];
+  const TZ = "Europe/Istanbul";
+  const fmtDay = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
+  const fmtTime = new Intl.DateTimeFormat("tr-TR", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+  const fmtHour = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", hourCycle: "h23" });
+  const dayKey = d => fmtDay.format(d);
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const fold = s => String(s ?? "").toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
+  const pad = n => String(n).padStart(2, "0");
+  const keyOf = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
+  const addDays = (k, n) => { const [y, m, d] = k.split("-").map(Number); const t = new Date(Date.UTC(y, m - 1, d + n)); return keyOf(t.getUTCFullYear(), t.getUTCMonth() + 1, t.getUTCDate()); };
+  const weekdayOf = k => { const [y, m, d] = k.split("-").map(Number); return (new Date(Date.UTC(y, m - 1, d)).getUTCDay() + 6) % 7; };
+  const longDay = k => { const [, m, d] = k.split("-").map(Number); return `${d} ${AYLAR[m - 1]} ${GUNLER[weekdayOf(k)]}`; };
+  const shortDate = k => { const [, m, d] = k.split("-").map(Number); return `${d} ${AYLAR[m - 1]}`; };
+
+  const events = DATA.events.map(e => ({ ...e, S: new Date(e.s), E: e.e ? new Date(e.e) : null }))
+    .map(e => ({ ...e, ks: dayKey(e.S), ke: e.E ? dayKey(e.E) : dayKey(e.S),
+                 hay: fold([e.t, e.v, e.d, e.n, CATNAME[e.c]].join(" ")) }));
+  const now = new Date();
+  const todayKey = dayKey(now);
+  const tomorrowKey = addDays(todayKey, 1);
+  // Başlamamış ya da yarım saattir süren seanslar "sıradaki" sayılır
+  const soon = e => !e.r && e.S.getTime() >= now.getTime() - 30 * 60e3;
+  // Aynı etkinliğin seansları bir kez sayılır (başlık + mekân)
+  const distinct = list => new Set(list.map(e => `${e.t}|${e.v}`)).size;
+
+  // --- durum (tarayıcıda hatırlanır) ---
+  const KEY = "izmir-takvim-v1";
+  const defaults = { cats: CATS.map(c => c[0]), price: "all", kids: false, district: "", view: innerWidth < 640 ? "liste" : "ay" };
+  let st = { ...defaults };
+  try { st = { ...defaults, ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ cats: st.cats, price: st.price, kids: st.kids, district: st.district, view: st.view })); } catch {} };
+  const mondayOf = k => { const [y, m, d] = k.split("-").map(Number); const t = new Date(Date.UTC(y, m - 1, d)); t.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7); return t; };
+  let anchor = mondayOf(todayKey);  // gösterilen 5 haftanın ilk pazartesisi
+  let listDays = 7;  // liste görünümünde gösterilen gün sayısı ("sonraki 7 gün" ile büyür)
+  let exOpen = false;  // açık sergilerin hepsi mi, ilk EX_MAX'ı mı
+  const EX_MAX = 6;
+  let selected = todayKey;
+  let q = "";
+
+  const matchBase = e => st.cats.includes(e.c)
+    && (st.price === "all" || (st.price === "free") === e.f)
+    && (!st.kids || e.k)
+    && (!q || e.hay.includes(q));
+  const match = e => matchBase(e) && (!st.district || e.d === st.district);
+
+  // --- manşet: canlı başlık ve sayılar (süzgeçten bağımsız) ---
+  {
+    const hour = Number(fmtHour.format(now));
+    const todayLeft = events.filter(e => e.ks === todayKey && soon(e));
+    const tomorrow = events.filter(e => !e.r && e.ks === tomorrowKey);
+    const [when, n] = todayLeft.length ? [hour >= 17 ? "Bu akşam" : "Bugün", distinct(todayLeft)] : ["Yarın", distinct(tomorrow)];
+    if (n) document.getElementById("headline").innerHTML = `${when} İzmir'de <em>${n}</em> etkinlik var.`;
+    const weekEnd = addDays(todayKey, 6);
+    const week = events.filter(e => !e.r && e.ks >= todayKey && e.ks <= weekEnd && soon(e));
+    const openEx = events.filter(e => e.r && e.ks <= todayKey && e.ke >= todayKey);
+    const stat = (v, t) => `<div class="stat"><b>${v}</b><span>${t}</span></div>`;
+    document.getElementById("stats").innerHTML = stat(distinct(week), "etkinlik<br>önümüzdeki 7 gün") +
+      stat(distinct(week.filter(e => e.f)), "ücretsiz etkinlik<br>önümüzdeki 7 gün") + stat(openEx.length, "sergi<br>şu an açık");
+  }
+
+  // --- süzgeç arayüzü ---
+  const catsEl = document.getElementById("cats");
+  function drawChips() {
+    const counts = {};
+    for (const e of events) if ((st.price === "all" || (st.price === "free") === e.f) && (!st.kids || e.k) && (!st.district || e.d === st.district)) counts[e.c] = (counts[e.c] || 0) + 1;
+    catsEl.innerHTML = CATS.map(([k, n]) => `<button type="button" class="chip" data-k="${k}" style="--cat: var(--c-${k})" aria-pressed="${st.cats.includes(k)}"><span class="dot"></span>${n}<span class="n">${counts[k] || 0}</span></button>`).join("");
+  }
+  catsEl.addEventListener("click", ev => {
+    const b = ev.target.closest(".chip"); if (!b) return;
+    const k = b.dataset.k;
+    st.cats = st.cats.includes(k) ? st.cats.filter(x => x !== k) : [...st.cats, k];
+    render();
+  });
+  document.getElementById("cats-all").onclick = () => { st.cats = CATS.map(c => c[0]); render(); };
+  document.getElementById("cats-none").onclick = () => { st.cats = []; render(); };
+  const priceEl = document.getElementById("price");
+  priceEl.addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { st.price = b.dataset.v; render(); } });
+  const kidsEl = document.getElementById("kids");
+  kidsEl.onclick = () => { st.kids = !st.kids; render(); };
+  const distEl = document.getElementById("district");
+  [...new Set(events.map(e => e.d).filter(Boolean))].sort((a, b) => a.localeCompare(b, "tr"))
+    .forEach(d => distEl.insertAdjacentHTML("beforeend", `<option value="${esc(d)}">${esc(d)}</option>`));
+  distEl.onchange = () => { st.district = distEl.value; render(); };
+  document.getElementById("q").addEventListener("input", ev => { q = fold(ev.target.value.trim()); render(); });
+
+  // --- görünüm ---
+  const vAy = document.getElementById("v-ay"), vListe = document.getElementById("v-liste"), vHarita = document.getElementById("v-harita");
+  const setView = v => { if (st.view !== v) { st.view = v; render(true); } };
+  vAy.onclick = () => setView("ay");
+  vListe.onclick = () => setView("liste");
+  vHarita.onclick = () => setView("harita");
+  const shift = days => { anchor = new Date(anchor.getTime() + days * 864e5); };
+  document.getElementById("prev").onclick = () => { shift(-28); render(); };
+  document.getElementById("next").onclick = () => { shift(28); render(); };
+  document.getElementById("today").onclick = () => { anchor = mondayOf(todayKey); selected = todayKey; render(); };
+
+  const venueLine = e => e.v + (e.d && !e.v.includes(e.d) ? ", " + e.d : "");
+  function priceBadge(e) {
+    if (e.f) return `<span class="badge free">Ücretsiz</span>`;
+    const p = e.p && !e.p.startsWith("fiyat") ? e.p : "Ücretli";
+    return `<span class="badge paid">${esc(p)}</span>`;
+  }
+  const kidBadge = e => (e.k ? '<span class="badge kid">Çocuk ve aile</span>' : "");
+  const exRows = list => list.slice(0, exOpen ? list.length : EX_MAX).map(e => evRow(e)).join("") +
+    (!exOpen && list.length > EX_MAX ? `<button type="button" class="linkbtn exmore">+${list.length - EX_MAX} sergi daha</button>` : "");
+  function evRow(e, showTime = true) {
+    const when = e.r ? `<small>son gün</small>${esc(shortDate(e.ke).replace(/ (\S{3})\S*$/, " $1"))}` : (showTime ? fmtTime.format(e.S) : "");
+    return `<button type="button" class="ev" data-id="${esc(e.id)}" style="--cat: var(--c-${e.c})"><span class="when">${when}</span><span>
+      <span class="tt">${esc(e.t)}</span>
+      <span class="sub">${esc(venueLine(e))}</span>
+      <span class="badges">${priceBadge(e)}<span class="badge cat">${CATNAME[e.c]}</span>${kidBadge(e)}</span>
+    </span>${e.i ? `<img class="thumb" src="${esc(e.i)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</button>`;
+  }
+
+  // --- sıradakiler: bugün / yarın / hafta sonu ---
+  const cardsEl = document.getElementById("cards");
+  const spotTabsEl = document.getElementById("spottabs");
+  const weekendKeys = () => {
+    const w = weekdayOf(todayKey);
+    if (w === 6) return [todayKey];
+    const sat = w === 5 ? todayKey : addDays(todayKey, 5 - w);
+    return [sat, addDays(sat, 1)];
+  };
+  const SPOT = { bugun: () => [todayKey], yarin: () => [tomorrowKey], haftasonu: weekendKeys };
+  const spotList = tab => { const keys = SPOT[tab](); return events.filter(e => keys.includes(e.ks) && soon(e) && match(e)).sort((a, b) => a.S - b.S); };
+  let spotTab = null;
+  const SPOT_MAX = 16;
+  function card(e) {
+    const day = e.ks === todayKey ? "Bugün" : e.ks === tomorrowKey ? "Yarın" : GUNLER[weekdayOf(e.ks)];
+    const t = fmtTime.format(e.S);
+    const cover = e.i
+      ? `<span class="cover"><img src="${esc(e.i)}" alt="" loading="lazy" onerror="this.remove()"><span class="ctag">${day} · ${t}</span></span>`
+      : `<span class="cover"><span class="cday">${day}</span><span class="ctime">${t}</span></span>`;
+    return `<button type="button" class="card" data-id="${esc(e.id)}" style="--cat: var(--c-${e.c})">${cover}<span class="cbody">
+      <span class="ckick">${CATNAME[e.c]}</span><span class="ctitle">${esc(e.t)}</span><span class="cmeta">${esc(venueLine(e))}</span>
+      <span class="badges">${priceBadge(e)}${kidBadge(e)}</span></span></button>`;
+  }
+  function drawSpot() {
+    if (!spotTab) spotTab = spotList("bugun").length ? "bugun" : "yarin";
+    for (const b of spotTabsEl.querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.t === spotTab);
+    const list = spotList(spotTab);
+    const label = { bugun: "Bugün", yarin: "Yarın", haftasonu: "Bu hafta sonu" }[spotTab];
+    cardsEl.innerHTML = list.length
+      ? list.slice(0, SPOT_MAX).map(card).join("") + (list.length > SPOT_MAX ? `<button type="button" class="card more" data-more="1"><b>+${list.length - SPOT_MAX}</b>etkinlik daha<span>Listede gör →</span></button>` : "")
+      : `<p class="empty spotempty">${label} için uygun etkinlik yok.</p>`;
+  }
+  spotTabsEl.addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { spotTab = b.dataset.t; drawSpot(); cardsEl.scrollLeft = 0; } });
+  const scrollCards = dir => cardsEl.scrollBy({ left: dir * cardsEl.clientWidth * 0.8, behavior: "smooth" });
+  document.getElementById("spotprev").onclick = () => scrollCards(-1);
+  document.getElementById("spotnext").onclick = () => scrollCards(1);
+  cardsEl.addEventListener("click", ev => {
+    if (!ev.target.closest("[data-more]")) return;
+    const first = SPOT[spotTab]().find(k => k >= todayKey) || todayKey;
+    st.view = "liste"; render(true);
+    const h = document.getElementById("g-" + first);
+    (h || document.getElementById("program")).scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  function render(viewChanged = false) {
+    save();
+    for (const b of catsEl.querySelectorAll(".chip")) b.setAttribute("aria-pressed", st.cats.includes(b.dataset.k));
+    for (const b of priceEl.querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.v === st.price);
+    kidsEl.setAttribute("aria-pressed", st.kids);
+    distEl.value = st.district;
+    drawChips();
+    drawSpot();
+    vAy.setAttribute("aria-pressed", st.view === "ay"); vListe.setAttribute("aria-pressed", st.view === "liste");
+    vHarita.setAttribute("aria-pressed", st.view === "harita");
+    for (const [v, id] of [["ay", "view-ay"], ["liste", "view-liste"], ["harita", "view-harita"]]) {
+      const el = document.getElementById(id);
+      el.hidden = st.view !== v;
+      if (viewChanged && st.view === v) { el.classList.remove("view-enter"); void el.offsetWidth; el.classList.add("view-enter"); }
+    }
+    if (st.view === "harita") { drawMap(); return; }
+    const shown = events.filter(match);
+    const dated = shown.filter(e => !e.r);
+    const ranges = shown.filter(e => e.r && e.ke >= todayKey);
+    st.view === "ay" ? drawMonth(dated, ranges) : drawList(dated, ranges);
+  }
+
+  function drawMonth(dated, ranges) {
+    const WEEKS = 5;
+    const kOf = d => keyOf(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate());
+    const last = new Date(anchor.getTime() + (WEEKS * 7 - 1) * 864e5);
+    const yr = last.getUTCFullYear() !== new Date().getFullYear() ? " " + last.getUTCFullYear() : "";
+    document.getElementById("mtitle").textContent = `${shortDate(kOf(anchor))} – ${shortDate(kOf(last))}${yr}`;
+    const byDay = {};
+    for (const e of dated) (byDay[e.ks] ||= []).push(e);
+    let html = "", inView = 0;
+    for (let i = 0; i < WEEKS * 7; i++) {
+      const d = new Date(anchor.getTime() + i * 864e5);
+      const k = kOf(d);
+      const list = (byDay[k] || []).sort((a, b) => a.S - b.S);
+      inView += list.length;
+      const past = k < todayKey;
+      const pills = list.slice(0, 3).map(e => `<span class="pill${e.f ? " free" : ""}" style="--cat: var(--c-${e.c})"><span class="tm">${fmtTime.format(e.S)}</span><span class="tt">${esc(e.t)}</span></span>`).join("");
+      const more = list.length > 3 ? `<span class="more">+${list.length - 3} daha</span>` : "";
+      const dots = `<span class="dots">${list.slice(0, 12).map(e => `<i style="--cat: var(--c-${e.c})"></i>`).join("")}</span>`;
+      const mon = d.getUTCDate() === 1 || i === 0 ? `<span class="mon">${AYLAR[d.getUTCMonth()].slice(0, 3)}</span>` : "";
+      html += `<button type="button" class="day${i % 7 >= 5 ? " we" : ""}${past ? " past" : ""}${k === todayKey ? " today" : ""}${k === selected ? " sel" : ""}" data-k="${k}" aria-label="${longDay(k)}: ${list.length} etkinlik"><span class="head"><span class="num">${d.getUTCDate()}</span>${mon}</span>${pills}${more}${dots}</button>`;
+    }
+    document.getElementById("days").innerHTML = html;
+    document.getElementById("count").textContent = `${inView} etkinlik · ${ranges.length} açık sergi`;
+    const dayList = (byDay[selected] || []).sort((a, b) => a.S - b.S);
+    const openEx = ranges.filter(e => e.ks <= selected && e.ke >= selected);
+    document.getElementById("daypanel").innerHTML = `<h3>${longDay(selected)}</h3>` +
+      (dayList.length ? dayList.map(e => evRow(e)).join("") : `<p class="empty">Bu gün etkinlik yok.</p>`);
+    document.getElementById("expanel").innerHTML = `<h3>O gün açık sergiler <span class="count">(${openEx.length})</span></h3>` +
+      (openEx.length ? exRows(openEx.sort((a, b) => a.E - b.E)) : `<p class="empty">Açık sergi yok.</p>`);
+  }
+
+  // --- etkinlik haritası: gerçek ilçe sınırları (OpenStreetMap / geoBoundaries, sadeleştirilmiş) ---
+  const METRO = new Set(["Konak", "Karşıyaka", "Bayraklı", "Bornova", "Buca", "Karabağlar", "Balçova", "Narlıdere", "Çiğli", "Gaziemir", "Güzelbahçe"]);
+  const SVGNS = "http://www.w3.org/2000/svg";
+  const BINS = [[1, 2], [3, 9], [10, 29], [30, 99], [100, Infinity]];
+  const binOf = n => (n <= 0 ? 0 : BINS.findIndex(([a, b]) => n >= a && n <= b) + 1);
+  const MAP_DAYS = 30;
+  let mapSel = null;
+  let mapStats = {};
+  let mapZoom = (() => { try { return localStorage.getItem(KEY + "-zoom") || "il"; } catch { return "il"; } })();
+  const svg = document.getElementById("mapsvg");
+  const tip = document.getElementById("maptip");
+  const el_ = (tag, attrs) => { const n = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
+
+  function buildMap() {
+    if (!GEO) { document.getElementById("mapbox").innerHTML = `<p class="empty" style="padding:16px">Harita yüklenemedi; ilçe sıralaması yanda.</p>`; return; }
+    svg.setAttribute("viewBox", GEO.viewBox.join(" "));
+    // katmanlar: deniz → komşu kara → il sınırı (kalın, altta) → ilçeler → deniz adı → etiketler → yakınlaştırma kutusu
+    const sea = el_("rect", { x: -3000, y: -3000, width: 7000, height: 7000, class: "sea" });
+    const ctx = el_("path", { d: GEO.context || "", class: "ctx" });
+    const edge = el_("g", {}), g = el_("g", {}), labels = el_("g", {});
+    for (const dct of GEO.districts) {
+      edge.appendChild(el_("path", { d: dct.d, class: "edge" }));
+      const p = el_("path", { d: dct.d, class: "dist", tabindex: "0", role: "button" });
+      p.dataset.d = dct.name; g.appendChild(p);
+      const t = el_("text", { x: dct.x, y: dct.y, class: "lbl" });
+      t.dataset.d = dct.name; t.dataset.metro = METRO.has(dct.name) ? "1" : "0"; labels.appendChild(t);
+    }
+    const seaLbl = el_("text", { x: 150, y: 820, class: "sealbl", id: "sealbl" }); seaLbl.textContent = "EGE DENİZİ";
+    const [mx, my, mw, mh] = GEO.metro;
+    const box = el_("rect", { x: mx, y: my, width: mw, height: mh, class: "metrobox", rx: 6 });
+    // Yazı kutunun içinde sağ altta: orada il görünümünde başka etiket yok
+    const tag = el_("text", { x: mx + mw - 5, y: my + mh - 6, class: "metrotag" }); tag.textContent = "Merkez ilçeler ⤢";
+    const zoomIn = el_("g", { id: "zoomin" }); zoomIn.append(box, tag);
+    zoomIn.addEventListener("click", () => setZoom("merkez"));
+    svg.append(sea, ctx, edge, g, seaLbl, labels, zoomIn);
+    document.getElementById("mapattr").textContent = GEO.attribution;
+  }
+
+  function setZoom(z) {
+    mapZoom = z;
+    try { localStorage.setItem(KEY + "-zoom", z); } catch {}
+    drawMap();
+  }
+  document.getElementById("mapzoom").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) setZoom(b.dataset.z); });
+
+  function mapPool() {
+    const end = addDays(todayKey, MAP_DAYS);
+    return events.filter(e => matchBase(e) && (e.r ? e.ke >= todayKey && e.ks <= end : e.ks >= todayKey && e.ks <= end));
+  }
+
+  function drawMap() {
+    const pool = mapPool();
+    const stats = {};
+    for (const e of pool) {
+      if (!e.d) continue;
+      const s = (stats[e.d] ||= { n: 0, free: 0, cats: {} });
+      s.n += 1; if (e.f) s.free += 1; s.cats[e.c] = (s.cats[e.c] || 0) + 1;
+    }
+    mapStats = stats;
+    const known = pool.filter(e => e.d).length, unknown = pool.length - known;
+    if (!mapSel || !stats[mapSel]) mapSel = Object.keys(stats).sort((a, b) => stats[b].n - stats[a].n)[0] || null;
+    document.getElementById("mapsub").textContent =
+      `Önümüzdeki ${MAP_DAYS} gün · ${pool.length} etkinlik`;
+    if (GEO) {
+      const metro = mapZoom === "merkez";
+      svg.setAttribute("viewBox", (metro ? GEO.metro : GEO.viewBox).join(" "));
+      svg.classList.toggle("metro", metro);
+      for (const b of document.querySelectorAll("#mapzoom button")) b.setAttribute("aria-pressed", b.dataset.z === mapZoom);
+      document.getElementById("zoomin").style.display = metro ? "none" : "";
+      // Etiketler ekranda aynı boyda görünsün: SVG birimini ekran pikseline çevir
+      const px = svg.clientWidth || 800;
+      const unitsPerPx = (metro ? GEO.metro[2] : GEO.viewBox[2]) / px;
+      const labelPx = px < 520 ? 9.5 : 12;
+      for (const p of svg.querySelectorAll(".dist")) {
+        const name = p.dataset.d, n = stats[name]?.n || 0, b = binOf(n);
+        p.style.setProperty("--fill", b ? `var(--seq-${b})` : "var(--zero)");
+        p.classList.toggle("zero", !b);
+        p.classList.toggle("sel", name === mapSel);
+        p.setAttribute("aria-label", `${name}: ${n} etkinlik ve seans${n ? `, ${stats[name].free} ücretsiz` : ""}`);
+      }
+      const sel = svg.querySelector(".dist.sel"); if (sel) sel.parentNode.appendChild(sel);  // seçili sınır üstte
+      svg.querySelector(".metrotag").style.fontSize = `${labelPx * unitsPerPx}px`;
+      const seaLbl = document.getElementById("sealbl");
+      seaLbl.style.display = metro ? "none" : "";
+      seaLbl.style.fontSize = `${(px < 520 ? 9 : 12) * unitsPerPx}px`;
+      for (const t of svg.querySelectorAll(".lbl")) {
+        const name = t.dataset.d, n = stats[name]?.n || 0, b = binOf(n);
+        const show = metro ? t.dataset.metro === "1" : t.dataset.metro === "0";
+        t.style.display = show ? "" : "none";
+        t.style.fontSize = `${labelPx * unitsPerPx}px`;
+        t.classList.toggle("on-dark", b >= 3);
+        t.textContent = "";
+        const a = document.createElementNS(SVGNS, "tspan"); a.textContent = name; t.appendChild(a);
+        if (n) {
+          const c = document.createElementNS(SVGNS, "tspan");
+          c.setAttribute("x", t.getAttribute("x")); c.setAttribute("dy", "1.15em"); c.setAttribute("class", "n"); c.textContent = n;
+          t.appendChild(c);
+        }
+      }
+      declutter(metro, unitsPerPx);
+    }
+    const steps = [["0", "var(--zero)"], ...BINS.map(([a, b], i) => [b === Infinity ? `${a}+` : a === b ? `${a}` : `${a}–${b}`, `var(--seq-${i + 1})`])];
+    document.getElementById("maplegend").innerHTML = `<span class="lgt">Etkinlik sayısı</span>` +
+      `<div class="steps">${steps.map(([t, c]) => `<span><i style="--sw:${c}"></i>${t}</span>`).join("")}</div>`;
+    const pct = pool.length ? Math.round((100 * unknown) / pool.length) : 0;
+    document.getElementById("mapnote").textContent = unknown ? `İlçesi bilinmeyen ${unknown} kayıt (%${pct}) haritada yok.` : "";
+    drawMapDetail(mapSel);
+    const ranked = Object.entries(stats).sort((a, b) => b[1].n - a[1].n);
+    const max = ranked.length ? ranked[0][1].n : 1;
+    const all = GEO ? GEO.districts.map(x => x.name) : Object.keys(stats);
+    const empty = all.filter(n => !stats[n]).sort((a, b) => a.localeCompare(b, "tr"));
+    document.getElementById("maprank").innerHTML = `<h3>İlçeler</h3><div class="rank">` +
+      ranked.map(([name, s]) => `<button type="button" class="rankrow" data-d="${esc(name)}" aria-pressed="${name === mapSel}">
+        <span>${esc(name)}</span><span class="bar" style="width:${Math.max(4, (100 * s.n) / max)}%"></span><span class="n">${s.n}</span></button>`).join("") +
+      `</div>` + (empty.length ? `<p class="mapnote" style="margin-top:8px">Etkinlik yok: ${empty.map(esc).join(", ")}</p>` : "");
+  }
+
+  // Üst üste binen etiketlerden önemsizi gizlenir. Öncelik: büyütme yazısı, seçili ilçe, etkinlik sayısı, ilçe alanı.
+  // (Gizlenen ilçenin sayısı dokununca/üzerine gelince ve yandaki listede görünür.)
+  function declutter(metro, unitsPerPx) {
+    const area = Object.fromEntries(GEO.districts.map(x => [x.name, x.a]));
+    const items = [...svg.querySelectorAll(".lbl")].filter(t => t.style.display !== "none").map(t => {
+      const n = mapStats[t.dataset.d]?.n || 0;
+      return { el: t, rank: (t.dataset.d === mapSel ? 1e13 : 0) + (n ? 1e10 + n * 1e6 : 0) + (area[t.dataset.d] || 0) };
+    });
+    if (!metro) items.push({ el: svg.querySelector(".metrotag"), rank: 1e14 });
+    const seaLbl = document.getElementById("sealbl");
+    if (!metro) items.push({ el: seaLbl, rank: -1 });
+    items.sort((a, b) => b.rank - a.rank);
+    const pad = 1.5 * unitsPerPx, placed = [];
+    for (const { el } of items) {
+      const b = el.getBBox();
+      const r = { x: b.x - pad, y: b.y - pad, x2: b.x + b.width + pad, y2: b.y + b.height + pad };
+      if (placed.some(o => r.x < o.x2 && o.x < r.x2 && r.y < o.y2 && o.y < r.y2)) { el.style.display = "none"; continue; }
+      placed.push(r);
+    }
+  }
+
+  function drawMapDetail(name) {
+    const el = document.getElementById("mapdetail");
+    if (!name) { el.innerHTML = `<h3>İlçe</h3><p class="empty">Etkinlik yok.</p>`; return; }
+    const s = mapStats[name] || { n: 0, free: 0, cats: {} };
+    const rows = Object.entries(s.cats).sort((a, b) => b[1] - a[1]);
+    const top = rows.length ? rows[0][1] : 1;
+    const bars = rows.map(([c, n]) => `<div class="cb" style="--cat: var(--c-${c})"><span>${CATNAME[c]}</span><span class="track"><i style="width:${(100 * n) / top}%"></i></span><b>${n}</b></div>`).join("");
+    el.innerHTML = `<span class="kicker">İlçe</span><h3 class="dname">${esc(name)}</h3>
+      <div class="dbig"><b>${s.n}</b>etkinlik</div>
+      ${s.n ? `<div class="dfree">${s.free} ücretsiz</div>` : ""}
+      ${bars ? `<div class="catbars">${bars}</div>` : ""}
+      ${s.n ? `<div><button type="button" class="btn primary" id="maplist">Bu ilçenin etkinliklerini listele</button></div>` : ""}`;
+    const btn = document.getElementById("maplist");
+    if (btn) btn.onclick = () => { st.district = name; st.view = "liste"; render(true); document.getElementById("program").scrollIntoView({ behavior: "smooth" }); };
+  }
+
+  const mapEl = document.getElementById("view-harita");
+  mapEl.addEventListener("click", ev => {
+    const t = ev.target.closest("[data-d]"); if (!t) return;
+    mapSel = t.dataset.d; drawMap();
+  });
+  // Üzerine gelince / odaklanınca: ipucu kutusu (değer önde) + ayrıntı paneli; çıkınca seçili ilçeye döner
+  function showTip(name, x, y) {
+    const st_ = mapStats[name] || { n: 0, free: 0 };
+    tip.innerHTML = `<b>${st_.n}</b> etkinlik · ${st_.free} ücretsiz<br><span>${esc(name)}</span>`;
+    tip.style.left = `${x}px`; tip.style.top = `${y}px`; tip.hidden = false;
+  }
+  svg.addEventListener("pointermove", ev => {
+    const p = ev.target.closest(".dist");
+    if (!p) { tip.hidden = true; return; }
+    const r = document.getElementById("mapbox").getBoundingClientRect();
+    showTip(p.dataset.d, ev.clientX - r.left, ev.clientY - r.top);
+    drawMapDetail(p.dataset.d);
+  });
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; drawMapDetail(mapSel); });
+  svg.addEventListener("focusin", ev => {
+    const p = ev.target.closest(".dist"); if (!p) return;
+    const box = p.getBBox(), m = p.getScreenCTM(), r = document.getElementById("mapbox").getBoundingClientRect();
+    if (m) showTip(p.dataset.d, m.a * (box.x + box.width / 2) + m.e - r.left, m.d * box.y + m.f - r.top);
+    drawMapDetail(p.dataset.d);
+  });
+  svg.addEventListener("focusout", () => { tip.hidden = true; drawMapDetail(mapSel); });
+  svg.addEventListener("keydown", ev => {
+    const p = ev.target.closest(".dist");
+    if (p && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); mapSel = p.dataset.d; drawMap(); }
+  });
+  buildMap();
+  let resizeTimer;
+  addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (st.view === "harita") drawMap(); }, 150); });
+
+  function drawList(dated, ranges) {
+    const upcoming = dated.filter(e => e.ks >= todayKey).sort((a, b) => a.S - b.S);
+    document.getElementById("count2").textContent = `${upcoming.length} etkinlik · ${ranges.length} açık sergi`;
+    const lastKey = addDays(todayKey, listDays - 1);
+    const groups = {};
+    for (const e of upcoming) if (e.ks <= lastKey) (groups[e.ks] ||= []).push(e);
+    const rest = upcoming.filter(e => e.ks > lastKey).length;
+    let html = Object.entries(groups).map(([k, list]) => {
+      const [, m, d] = k.split("-").map(Number);
+      const tag = k === todayKey ? "<small>bugün</small>" : k === tomorrowKey ? "<small>yarın</small>" : "";
+      return `<section><div class="dayhead" id="g-${k}"><span class="dnum">${d}</span><span class="dtxt">${AYLAR[m - 1]}<span>${GUNLER[weekdayOf(k)]}</span></span>${tag}</div><div class="panel">${list.map(e => evRow(e)).join("")}</div></section>`;
+    }).join("");
+    if (rest) html += `<button type="button" class="btn loadmore" id="loadmore">Sonraki 7 gün</button>`;
+    if (ranges.length) html += `<section><div class="dayhead"><span class="dtxt">Açık sergiler</span></div><div class="panel">${exRows(ranges.sort((a, b) => a.E - b.E))}</div></section>`;
+    document.getElementById("list").innerHTML = html || `<p class="empty">Uygun etkinlik yok.</p>`;
+  }
+
+  // --- gün seçimi ve ayrıntı ---
+  document.getElementById("days").addEventListener("click", ev => {
+    const b = ev.target.closest(".day"); if (!b) return;
+    selected = b.dataset.k;
+    render();
+    if (innerWidth <= 980) document.getElementById("daypanel").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  const dlg = document.getElementById("dlg");
+  const gcal = e => {
+    const z = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const end = e.E && e.E > e.S ? e.E : new Date(e.S.getTime() + 2 * 3600e3);
+    const p = new URLSearchParams({ action: "TEMPLATE", text: e.t, dates: `${z(e.S)}/${z(end)}`, location: [e.v, e.d, "İzmir"].filter(Boolean).join(", "), details: e.u });
+    return `https://calendar.google.com/calendar/render?${p}`;
+  };
+  document.addEventListener("click", ev => {
+    if (ev.target.closest("#loadmore")) { listDays += 7; render(); return; }
+    if (ev.target.closest(".exmore")) { exOpen = true; render(); return; }
+    const b = ev.target.closest("[data-id]"); if (!b) return;
+    const e = events.find(x => x.id === b.dataset.id); if (e) showEvent(e);
+  });
+  // Sayaç olayları: adlar istatistik.py ile aynı (Açılan: <ad>, Bilet: <ad>, Yol tarifi, Takvime ekle, Paylaş …)
+  let current = null;
+  const track = name => {
+    const v = { path: name, title: name, event: true };
+    if (window.goatcounter && goatcounter.count) { try { goatcounter.count(v); } catch {} } else (window.gcq || []).push(v);
+  };
+  document.addEventListener("click", ev => {
+    const a = ev.target.closest("[data-ev]"); if (!a) return;
+    track(a.dataset.ev === "Bilet" && current ? "Bilet: " + current.t : a.dataset.ev);
+  });
+  function showEvent(e) {
+    current = e; track("Açılan: " + e.t);
+    const when = e.r ? `${shortDate(e.ks)} – ${shortDate(e.ke)}` : `${longDay(e.ks)} · ${fmtTime.format(e.S)}${e.E && e.ke === e.ks ? "–" + fmtTime.format(e.E) : ""}`;
+    // Yol tarifi toplu taşıma ile açılır (başlangıç: kişinin bulunduğu yer)
+    const route = "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=" + encodeURIComponent([e.v, e.d, "İzmir"].filter(Boolean).join(", "));
+    const price = e.f ? "Ücretsiz" : e.p && !e.p.startsWith("fiyat") ? e.p : "Bilet sayfasında";
+    const body = document.getElementById("dlgbody");
+    body.style.setProperty("--cat", `var(--c-${e.c})`);
+    body.innerHTML = `
+      <button type="button" class="iconbtn close" data-close aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      ${e.i ? `<figure class="poster"><img src="${esc(e.i)}" alt="" loading="lazy" onerror="this.parentNode.className='dcover';this.remove()"></figure>` : `<div class="dcover" aria-hidden="true"></div>`}
+      <div class="dkick">${CATNAME[e.c]}${e.k ? " · Çocuk ve aile" : ""}</div>
+      <h2>${esc(e.t)}</h2>
+      <div class="dwhen">${esc(when)}</div>
+      <dl class="facts"><dt>Nerede</dt><dd>${esc(e.v)}${e.d ? ", " + esc(e.d) : ""}</dd><dt>Ücret</dt><dd>${esc(price)}</dd>
+        ${e.n ? `<dt>Not</dt><dd>${esc(e.n)}</dd>` : ""}<dt>Kaynak</dt><dd>${esc(e.src)}</dd></dl>
+      <div class="actions"><a class="btn primary" href="${esc(e.u)}" target="_blank" rel="noopener" data-ev="Bilet">${e.f ? "Etkinlik sayfası" : "Bilet ve ayrıntı"}</a>
+        <a class="btn" href="${esc(route)}" target="_blank" rel="noopener" data-ev="Yol tarifi">Yol tarifi</a>
+        ${e.r ? "" : `<a class="btn" href="${esc(gcal(e))}" target="_blank" rel="noopener" data-ev="Takvime ekle">Takvimime ekle</a>`}
+        <button type="button" class="btn" data-share="${esc(e.id)}" data-ev="Paylaş">Paylaş</button></div>`;
+    dlg.showModal();
+  }
+
+  const up = new Date(DATA.updated);
+  const upText = `${fmtDay.format(up) === todayKey ? "bugün" : shortDate(fmtDay.format(up))} ${fmtTime.format(up)}`;
+  document.getElementById("meta").textContent = `Son güncelleme ${upText}`;
+  if (DATA.contact) {
+    document.getElementById("contact").innerHTML = `<strong>İletişim:</strong> Görüş, öneri ve hata bildirimleri için <a href="${esc(DATA.contact)}" target="_blank" rel="noopener">LinkedIn üzerinden</a> ulaşabilirsiniz. Kaynak sahipleri düzeltme ve kaldırma taleplerini de aynı yoldan iletebilir.`;
+  }
+  document.getElementById("sources").innerHTML = "Kaynaklar: " + DATA.sources.map(s =>
+    `${esc(s.name)}${s.ok ? "" : ' <span class="warn">(şu an okunamıyor)</span>'}`).join(" · ");
+
+  // --- telefon takvimine abonelik (.ics) ---
+  const base = new URL("takvim/", location.href);
+  const feedsList = [["tumu", "Bütün etkinlikler"], ["ucretsiz", "Yalnız ücretsizler"], ["cocuk", "Çocuk ve aile"], ...CATS];
+  document.getElementById("subscribe").onclick = () => {
+    document.getElementById("subbody").innerHTML = `
+      <button type="button" class="iconbtn close" data-close aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <span class="kicker">Abonelik</span>
+      <h2>Telefon takvimime ekle</h2>
+      <p class="meta" style="margin:0">Telefonunun takvimine eklenir, kendiliğinden güncellenir.</p>
+      <div class="feeds">${feedsList.map(([k, n]) => {
+        const https = new URL(`${k}.ics`, base).href;
+        const webcal = https.replace(/^https?:/, "webcal:");
+        const google = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
+        return `<div class="feed"><strong>${esc(n)}</strong>
+          <a class="btn small" href="${esc(webcal)}">Apple Takvim</a>
+          <a class="btn small" href="${esc(google)}" target="_blank" rel="noopener">Google Takvim</a>
+          <button type="button" class="btn small" data-copy="${esc(https)}">Bağlantıyı kopyala</button></div>`;
+      }).join("")}</div>`;
+    document.getElementById("subdlg").showModal();
+  };
+  document.addEventListener("click", ev => {
+    const c = ev.target.closest("[data-copy]");
+    if (c) {
+      const done = () => { c.textContent = "Kopyalandı"; setTimeout(() => (c.textContent = "Bağlantıyı kopyala"), 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(c.dataset.copy) : Promise.reject()).then(done, () => { prompt("Bağlantı:", c.dataset.copy); });
+    }
+    const x = ev.target.closest("[data-close]");
+    if (x) x.closest("dialog").close();
+  });
+  for (const d of document.querySelectorAll("dialog")) d.addEventListener("click", ev => { if (ev.target === d) d.close(); });
+  // Paylaş: telefonda paylaşım menüsü; yoksa bağlantı kopyalanır. Bağlantı o etkinliği açar (#e-<kimlik>).
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-share]"); if (!b) return;
+    const e = events.find(x => x.id === b.dataset.share); if (!e) return;
+    const url = location.origin + location.pathname + "?ref=paylasim#e-" + encodeURIComponent(e.id);
+    const copied = () => { b.textContent = "Bağlantı kopyalandı"; setTimeout(() => (b.textContent = "Paylaş"), 1800); };
+    if (navigator.share) navigator.share({ title: e.t, url }).catch(() => {});
+    else (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(copied, () => prompt("Bağlantı:", url));
+  });
+
+  // --- Telegram'dan gelen bağlantı: #e-<kimlik> o etkinliği açar ---
+  function openFromHash() {
+    const m = location.hash.match(/^#e-(.+)$/);
+    if (!m) return;
+    const e = events.find(x => x.id === decodeURIComponent(m[1]));
+    if (!e) return;
+    anchor = mondayOf(e.ks < todayKey ? todayKey : e.ks); selected = e.ks < todayKey ? todayKey : e.ks;
+    render(); showEvent(e);
+  }
+  addEventListener("hashchange", openFromHash);
+  render();
+  openFromHash();
+}
+</script>
+<noscript><p style="padding:16px">Takvim için JavaScript gerekir.</p></noscript>
+</body>
+</html>

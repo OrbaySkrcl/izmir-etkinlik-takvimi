@@ -1,0 +1,408 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Diğer
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bi:76356:202612121800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76834:202612121900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Winter Party
+LOCATION:The Egeria Hotel Teos\, Seferihisar\, İzmir
+DESCRIPTION:Diğer · en az 950 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/winter-party
+URL:https://biletinial.com/tr-tr/etkinlik/winter-party
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77104:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - Şarkı Sözlerini Tamamla (90'lar
+  Türkçe Pop)
+LOCATION:Pub Manje\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 1.300 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/bir-garip-adam-ile-quiz-night-sarki-sozlerini-tamamla-90lar-turkce-pop
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-sar
+ ki-sozlerini-tamamla-90lar-turkce-pop
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612122030@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76970:202612131500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T120000Z
+DTEND:20261213T140000Z
+SUMMARY:MuFest by Ox "Zumba"
+LOCATION:Çıngırock Performance Hall\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 1.000 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/mufest-by-ox-zumba
+URL:https://biletinial.com/tr-tr/etkinlik/mufest-by-ox-zumba
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:55ce16a7-83a7-424a-8184-0ddcad450182@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T150000Z
+DTEND:20261213T183000Z
+SUMMARY:Hz.Mevlana'yı Anma Etkinliği (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/hzmevlanay-anma-etkinligi/55ce16a7-83a7-424a-8184-0ddcad450182
+URL:https://kultursanat.izmir.bel.tr/event/session/hzmevlanay-anma-etkinlig
+ i/55ce16a7-83a7-424a-8184-0ddcad450182
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612131930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202612142000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T170000Z
+DTEND:20261214T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76698:202612152000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:İnteraktif Quiz Night (Harry Potter)
+LOCATION:İstinye Park Teras / İstinye Art Pervasız Sahne\, Balçova\, İ
+ zmir
+DESCRIPTION:Diğer · en az 350 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/interaktif-quiz-night-harry-potter
+URL:https://biletinial.com/tr-tr/etkinlik/interaktif-quiz-night-harry-potte
+ r
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612162000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T170000Z
+DTEND:20261216T190000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612182000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612191800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77552:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - 45'lik Nostalji Şarkılar
+LOCATION:Pub Manje\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 800 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/bir-garip-adam-ile-quiz-night-45lik-nostalji-sarkilar
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-45l
+ ik-nostalji-sarkilar
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76408:202612201230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T093000Z
+DTEND:20261220T113000Z
+SUMMARY:Kids & Pets Christmas Fest 2026
+LOCATION:İzmir Parc Ceremonie\, Güzelbahçe\, İzmir
+DESCRIPTION:Diğer · en az 300 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/kids-pets-christmas-fest
+URL:https://biletinial.com/tr-tr/etkinlik/kids-pets-christmas-fest
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612201930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74371:202612202030@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:Partnerini Ne Kadar Tanıyorsun? Quiz Night
+LOCATION:Bros Pub\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 230 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/partnerini-ne-kadar-taniyorsun-quiz-night-
+URL:https://biletinial.com/tr-tr/etkinlik/partnerini-ne-kadar-taniyorsun-qu
+ iz-night-
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202612212000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T170000Z
+DTEND:20261221T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76696:202612222000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T170000Z
+DTEND:20261222T190000Z
+SUMMARY:Gereksiz Bilgi - İnteraktif Quiz Show
+LOCATION:İstinye Park Teras / İstinye Art Pervasız Sahne\, Balçova\, İ
+ zmir
+DESCRIPTION:Diğer · en az 350 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/gereksiz-bilgi-interaktif-quiz-show
+URL:https://biletinial.com/tr-tr/etkinlik/gereksiz-bilgi-interaktif-quiz-sh
+ ow
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77462:202612222030@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T173000Z
+DTEND:20261222T193000Z
+SUMMARY:2026 Ekran Süresi Quiz Night
+LOCATION:Bros Pub\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 230 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/2026-ekran-suresi-quiz-night
+URL:https://biletinial.com/tr-tr/etkinlik/2026-ekran-suresi-quiz-night
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612232000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77104:202612232100@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - Şarkı Sözlerini Tamamla (90'lar
+  Türkçe Pop)
+LOCATION:Pub Manje\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 1.300 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/bir-garip-adam-ile-quiz-night-sarki-sozlerini-tamamla-90lar-turkce-pop
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-sar
+ ki-sozlerini-tamamla-90lar-turkce-pop
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75585:202612242100@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T180000Z
+DTEND:20261224T200000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - Kurtlar Vadisi (İlk 97 Bölüm)
+LOCATION:Old Pall Live\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 1.000 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/bir-garip-adam-ile-quiz-night-kurtlar-vadisi-ilk-97-bolum-etkinligi
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-kur
+ tlar-vadisi-ilk-97-bolum-etkinligi
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77428:202612251900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Müzede Bir Gece – Noel Yemeği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Diğer · en az 2.500 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/muzede-bir-gece-noel-yemegi
+URL:https://biletinial.com/tr-tr/etkinlik/muzede-bir-gece-noel-yemegi
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612252000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T170000Z
+DTEND:20261225T190000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612261800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77224:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Nazan'ı Bilmiyorum
+LOCATION:Sekizde Sahne\, Konak\, İzmir
+DESCRIPTION:Diğer · en az 400 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/nazani-bilmiyorum
+URL:https://biletinial.com/tr-tr/etkinlik/nazani-bilmiyorum
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612271930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202612282000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612302000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+SUMMARY:Quiz Night Etkinlik Takvimi - Sosyal Sahne\, Bornova
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202701042000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20270104T170000Z
+DTEND:20270104T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ee6aec83-da89-4e58-9e58-1a1d8a87b7e8@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20270206T120000Z
+DTEND:20270206T183000Z
+SUMMARY:Ulusal Genç Solist Yarışması 2027 (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/ulusal-genc-solist-yarsmas-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e
+ 8
+URL:https://kultursanat.izmir.bel.tr/event/session/ulusal-genc-solist-yarsm
+ as-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e8
+CATEGORIES:Diğer
+END:VEVENT
+END:VCALENDAR

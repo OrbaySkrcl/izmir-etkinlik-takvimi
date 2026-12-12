@@ -1,0 +1,510 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · ücretsiz
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ks:8fa828af-f05e-4905-a9ee-1fdb23d633c7@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T193000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark Kaskatlı Havuz\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izmir-yeni-yl-festivali/8fa828af-f05e-4905-a9ee-1fdb23d633c7
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 8fa828af-f05e-4905-a9ee-1fdb23d633c7
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-fovizm-2@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T110000Z
+DTEND:20261213T120000Z
+SUMMARY:Aileyle Keşif: Fovizm (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5+ yaş ve üzeri gruba
+  yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/product/
+ aileyle-kesif-fovizm-2/
+URL:https://arkassanat.com/product/aileyle-kesif-fovizm-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:264a6346-779a-4cdd-8a59-b313fcf65e6a@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T120000Z
+DTEND:20261213T180000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark Kaskatlı Havuz\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izmir-yeni-yl-festivali/264a6346-779a-4cdd-8a59-b313fcf65e6a
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 264a6346-779a-4cdd-8a59-b313fcf65e6a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:55ce16a7-83a7-424a-8184-0ddcad450182@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T150000Z
+DTEND:20261213T183000Z
+SUMMARY:Hz.Mevlana'yı Anma Etkinliği (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/hzmevlanay-anma-etkinligi/55ce16a7-83a7-424a-8184-0ddcad450182
+URL:https://kultursanat.izmir.bel.tr/event/session/hzmevlanay-anma-etkinlig
+ i/55ce16a7-83a7-424a-8184-0ddcad450182
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c4f3ad14-2b35-465a-a337-a88dc436c1c2@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 
+ Çöl Aslanı - The Searchers (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-col-aslan-th
+ e-searchers/c4f3ad14-2b35-465a-a337-a88dc436c1c2
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-col-aslan-the-searchers/c4f3ad14-2b35-465a-
+ a337-a88dc436c1c2
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:4f6bba28-dd3c-4564-8eb6-3b6157be9b1b@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/4f6bba28-dd3c-4564-8eb6-3b6157be9b1b
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/4f6bba28-dd3c-4564-8eb6-3b6157be9b1b
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:24ccad27-58ab-48ec-b10f-6553d02257aa@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:İzmir Tiyatro Günleri / No Man's Land (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-no-mans-land/24ccad27-58ab-48ec-b10
+ f-6553d02257aa
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-no
+ -mans-land/24ccad27-58ab-48ec-b10f-6553d02257aa
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:28490173-af13-4100-943a-b41768a3ea7c@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T170000Z
+DTEND:20261215T181000Z
+SUMMARY:İzmir Tiyatro Günleri / Lena\, Leyla ve Diğerleri (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-lena-leyla-ve-digerleri/28490173-af
+ 13-4100-943a-b41768a3ea7c
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-le
+ na-leyla-ve-digerleri/28490173-af13-4100-943a-b41768a3ea7c
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:a5812f87-8dc7-4679-a873-d867afbf4935@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T170000Z
+DTEND:20261216T183000Z
+SUMMARY:Yedi İklim Yedi Dans İzBB Türk Müziği Korosu (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yedi-iklim-yedi-dans-izbb-turk-muzigi-korosu/a5812f87-8dc7-4679-a87
+ 3-d867afbf4935
+URL:https://kultursanat.izmir.bel.tr/event/session/yedi-iklim-yedi-dans-izb
+ b-turk-muzigi-korosu/a5812f87-8dc7-4679-a873-d867afbf4935
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f49676d3-413a-4953-8152-1e7f5b92ec1b@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / M
+ avi Bar - The Blue Gardenia (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-mavi-bar-the
+ -blue-gardenia/f49676d3-413a-4953-8152-1e7f5b92ec1b
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-mavi-bar-the-blue-gardenia/f49676d3-413a-49
+ 53-8152-1e7f5b92ec1b
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:5a6189db-4e31-4bf1-a0f3-75be9b1afa68@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:“MAZOWSZE” POLONYA DEVLET HALK ŞARKILARI VE DANSLARI TOPLULUĞ
+ U (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/mazowsze-polonya-devlet-halk-sarkilari-ve-danslari-toplulugu/5a6189
+ db-4e31-4bf1-a0f3-75be9b1afa68
+URL:https://kultursanat.izmir.bel.tr/event/session/mazowsze-polonya-devlet-
+ halk-sarkilari-ve-danslari-toplulugu/5a6189db-4e31-4bf1-a0f3-75be9b1afa68
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T090000Z
+DTEND:20261218T100000Z
+SUMMARY:Sergi Turu: LUMINA’ya Yakından Bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeniden-tasarla-eski-parcalar-yeni-susler@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T123000Z
+DTEND:20261218T133000Z
+SUMMARY:Yeniden Tasarla: Eski Parçalar\, Yeni Süsler (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ Yetişkin katılımlıdır. · h
+ ttps://arkassanat.com/product/yeniden-tasarla-eski-parcalar-yeni-susler/
+URL:https://arkassanat.com/product/yeniden-tasarla-eski-parcalar-yeni-susle
+ r/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis-2@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T150000Z
+DTEND:20261218T160000Z
+SUMMARY:Sergi Turu: LUMINA’ya yakından bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-2/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b56b7753-f22e-4127-812e-f0f80aad3c78@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T170000Z
+DTEND:20261218T183000Z
+SUMMARY:Mum Işığında Barok Masallar Barok Aryalardan Günümüz Müziğ
+ ine Şekillenen Bir Mum Işığı Konseri (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/mum-isgnda-barok-masallar-barok-aryalardan-gunumuz-muzigine-sekille
+ nen-bir-mum-isg-konseri/b56b7753-f22e-4127-812e-f0f80aad3c78
+URL:https://kultursanat.izmir.bel.tr/event/session/mum-isgnda-barok-masalla
+ r-barok-aryalardan-gunumuz-muzigine-sekillenen-bir-mum-isg-konseri/b56b775
+ 3-f22e-4127-812e-f0f80aad3c78
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:2cf17770-86a2-4274-86ca-6404d53d7af6@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T170000Z
+DTEND:20261218T181000Z
+SUMMARY:İzmir Tiyatro Günleri/Dersaadet Yokuşu (ücretsiz)
+LOCATION:Karabağlar Belediyesi Yıldız Kenter Kültür ve Sanat Merkezi\,
+  Karabağlar\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleridersaadet-yokusu/2cf17770-86a2-4274-
+ 86ca-6404d53d7af6
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunlerider
+ saadet-yokusu/2cf17770-86a2-4274-86ca-6404d53d7af6
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-5@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T100000Z
+DTEND:20261219T110000Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5+ yaş ve üzeri gruba
+  yöneliktir. Ebeveyn katılımlıdır. Giriş ücretlidir. (12 yaş ve ü
+ zeri için giriş ücretlidir.). · https://arkassanat.com/product/aileyle
+ -kesif-rehberli-sergi-turu-5/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-5/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuklarla-lumina-sergi-turu@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T130000Z
+SUMMARY:Çocuklarla LUMINA Sergi Turu (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 7–12 yaş yöneliktir
+ . · https://arkassanat.com/product/cocuklarla-lumina-sergi-turu/
+URL:https://arkassanat.com/product/cocuklarla-lumina-sergi-turu/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis-3@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T140000Z
+DTEND:20261219T150000Z
+SUMMARY:Sergi Turu: LUMINA’ya yakından bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-3/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-3/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:d5571a1f-4339-420a-b828-d4f6dc8d5602@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T183000Z
+SUMMARY:İzmir Tiyatro Günleri / Üç Maymun (ücretsiz)
+LOCATION:Gaziemir Atatürk Kültür Merkezi\, Gaziemir\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-uc-maymun/d5571a1f-4339-420a-b828-d
+ 4f6dc8d5602
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-uc
+ -maymun/d5571a1f-4339-420a-b828-d4f6dc8d5602
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:1477cb81-0568-4007-a02f-de99f9ef99b6@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T170000Z
+DTEND:20261220T175000Z
+SUMMARY:İzmir Tiyatro Günleri / Aşk\, Kadınlar ve Öteki Şeyler (ücre
+ tsiz)
+LOCATION:Kültürpark İzmir Sanat\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-ask-kadnlar-ve-oteki-seyler/1477cb8
+ 1-0568-4007-a02f-de99f9ef99b6
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-as
+ k-kadnlar-ve-oteki-seyler/1477cb81-0568-4007-a02f-de99f9ef99b6
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:350dd6fd-cf69-4d08-82f9-a5dd63b2df38@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T170000Z
+DTEND:20261221T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/350dd6fd-cf69-4d08-82f9-a5dd63b2df38
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/350dd6fd-cf69-4d08-82f9-a5dd63b2df38
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:71faf919-49e9-4dca-ac28-f8304a3bacd3@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T170000Z
+DTEND:20261221T181000Z
+SUMMARY:İzmir Tiyatro Günleri / HEYKELE FISILDAYAN KADIN 'Camille Claudel
+ ' (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-heykele-fisildayan-kadin-camille-cl
+ audel/71faf919-49e9-4dca-ac28-f8304a3bacd3
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-he
+ ykele-fisildayan-kadin-camille-claudel/71faf919-49e9-4dca-ac28-f8304a3bacd
+ 3
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c2face65-9d11-4752-87a3-e32d6ae1a5c0@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T170000Z
+DTEND:20261222T183000Z
+SUMMARY:Aziz Vukolos'ta Akustik Türk Müziği Konserleri (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-turk-muzigi-konserleri/c2face65-9d11-4752-87
+ a3-e32d6ae1a5c0
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-t
+ urk-muzigi-konserleri/c2face65-9d11-4752-87a3-e32d6ae1a5c0
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:9824c484-a35c-4ef6-9e6a-0b5b5941c13a@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T170000Z
+DTEND:20261222T181500Z
+SUMMARY:İzmir Tiyatro Günleri / Jeanne d'Arc'ın Öteki Ölümü (ücrets
+ iz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-jeanne-darcn-oteki-olumu/9824c484-a
+ 35c-4ef6-9e6a-0b5b5941c13a
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-je
+ anne-darcn-oteki-olumu/9824c484-a35c-4ef6-9e6a-0b5b5941c13a
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-mitlerin-dili-sanatin-izleri@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T140000Z
+DTEND:20261223T150000Z
+SUMMARY:Rehberli Sergi Turu: Mitlerin Dili\, Sanatın İzleri (ücretsiz)
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkinlere yönelikt
+ ir. · https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sa
+ natin-izleri/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sanati
+ n-izleri/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:1ed5eab3-c909-45b5-8cc8-ed6350adbd51@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T170000Z
+DTEND:20261223T181000Z
+SUMMARY:İzmir Tiyatro Günleri / 444 (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-444/1ed5eab3-c909-45b5-8cc8-ed6350a
+ dbd51
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-44
+ 4/1ed5eab3-c909-45b5-8cc8-ed6350adbd51
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:992f8792-46e7-4708-945e-2e6d31c7a841@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T193000Z
+SUMMARY:Yeniden Sinematek "Elhamra Sineması 100 Yaşında 1926 - 2026" / 2
+ 7 Numaralı Casus - Dishonored (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-27-numaral-c
+ asus-dishonored/992f8792-46e7-4708-945e-2e6d31c7a841
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-elhamr
+ a-sinemas-100-yasnda-1926-2026-27-numaral-casus-dishonored/992f8792-46e7-4
+ 708-945e-2e6d31c7a841
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:bd667f0f-3146-458f-9318-4c3f9d502ff7@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T170000Z
+DTEND:20261224T184000Z
+SUMMARY:İzmir Tiyatro Günleri / Yönetmenin Seçimi: DÜELLO İnsan vs. Y
+ apay Zeka (ücretsiz)
+LOCATION:Tiyatrohane\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-yonetmenin-secimi-duello-insan-vs-y
+ apay-zeka/bd667f0f-3146-458f-9318-4c3f9d502ff7
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-yo
+ netmenin-secimi-duello-insan-vs-yapay-zeka/bd667f0f-3146-458f-9318-4c3f9d5
+ 02ff7
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:35dc91b4-42c9-40c0-bdbb-ae21c1f5d202@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T180000Z
+SUMMARY:İzmir Tiyatro Günleri / Şairin Kayığı (ücretsiz)
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunleri-sairin-kayg/35dc91b4-42c9-40c0-bdbb
+ -ae21c1f5d202
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunleri-sa
+ irin-kayg/35dc91b4-42c9-40c0-bdbb-ae21c1f5d202
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c7c98d38-eea7-4d72-b722-fd8ef86c5426@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T181000Z
+SUMMARY:İzmir Tiyatro Günleri/Fosforlu Mavra (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunlerifosforlu-mavra/c7c98d38-eea7-4d72-b7
+ 22-fd8ef86c5426
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunlerifos
+ forlu-mavra/c7c98d38-eea7-4d72-b722-fd8ef86c5426
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:e67c56f7-5800-4c33-b739-0af3084c4d3b@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T170000Z
+DTEND:20261227T181000Z
+SUMMARY:İzmir Tiyatro Günleri/Faldaki Cinayet (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunlerifaldaki-cinayet/e67c56f7-5800-4c33-b
+ 739-0af3084c4d3b
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunlerifal
+ daki-cinayet/e67c56f7-5800-4c33-b739-0af3084c4d3b
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f41d1978-35cb-4e65-9dcd-6b130a56f258@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b5618f8f-4991-4628-b20c-989ee106f7ba@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20270117T205900Z
+DTEND:20270117T225900Z
+SUMMARY:2027 İZMİR ULUSLARARASI ÇOKSESLİ KOROLAR FESTİVALİ (ücretsiz
+ )
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/2027-izmir-uluslararasi-coksesli-korolar-festivali/b5618f8f-4991-
+ 4628-b20c-989ee106f7ba
+URL:https://kultursanat.izmir.bel.tr/event/session/2027-izmir-uluslararasi-
+ coksesli-korolar-festivali/b5618f8f-4991-4628-b20c-989ee106f7ba
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ee6aec83-da89-4e58-9e58-1a1d8a87b7e8@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20270206T120000Z
+DTEND:20270206T183000Z
+SUMMARY:Ulusal Genç Solist Yarışması 2027 (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/ulusal-genc-solist-yarsmas-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e
+ 8
+URL:https://kultursanat.izmir.bel.tr/event/session/ulusal-genc-solist-yarsm
+ as-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e8
+CATEGORIES:Diğer
+END:VEVENT
+END:VCALENDAR

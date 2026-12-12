@@ -1,0 +1,4765 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Atölye
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bx:5CT86@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261231
+SUMMARY:Çocuk Çikolata Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT86/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT86/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5CT87@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261231
+SUMMARY:Yetişkin Çikolata Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT87/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT87/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES76@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yeni Yıl Temalı Sabit Eser - Resim Workshop
+LOCATION:People’s Social\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES76/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES76/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:kandinsky-ile-muzigin-resmi@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T110000Z
+DTEND:20261212T123000Z
+SUMMARY:Kandinsky ile Müziğin Resmi
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 6–9 yaş grubuna yöneliktir. ·
+  https://arkassanat.com/product/kandinsky-ile-muzigin-resmi/
+URL:https://arkassanat.com/product/kandinsky-ile-muzigin-resmi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES77@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yeni Yıl Temalı Mum Workshop
+LOCATION:Buckin Coffee\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES77/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES77/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612121500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:mini-dikis-atolyesi@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T130000Z
+SUMMARY:Mini Dikiş Atölyesi
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 6-9 yaş grubuna yöneliktir. · h
+ ttps://arkassanat.com/product/mini-dikis-atolyesi/
+URL:https://arkassanat.com/product/mini-dikis-atolyesi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612121500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612121500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612121500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612121530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612121530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612121530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612121530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T123000Z
+DTEND:20261212T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612121600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62290:202612121600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T130000Z
+DTEND:20261212T150000Z
+SUMMARY:Kokteyl Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.750 ₺ · https://biletinial.com/tr-tr/egit
+ im/kokteyl-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/kokteyl-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70770:202612121630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T133000Z
+DTEND:20261212T153000Z
+SUMMARY:Tufting Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Atölye Samimi\, Karşıyaka\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 2.500 ₺ · https://biletinial.com/tr-tr/egit
+ im/tufting-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tufting-workshop-sosyal-sanathane-i
+ zmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612121745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T144500Z
+DTEND:20261212T164500Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612121745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T144500Z
+DTEND:20261212T164500Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612121745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T144500Z
+DTEND:20261212T164500Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612121745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T144500Z
+DTEND:20261212T164500Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612121800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53345@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Resim - Horse Klimt
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53345/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53345/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612122000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612131000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612131200@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T090000Z
+DTEND:20261213T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612131300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T100000Z
+DTEND:20261213T120000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62292:202612131300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T100000Z
+DTEND:20261213T120000Z
+SUMMARY:Pasta Tasarım Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /pasta-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/pasta-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612131300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T100000Z
+DTEND:20261213T120000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612131400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T110000Z
+DTEND:20261213T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612131430@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES78@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Kapı Süsü Yapımı
+LOCATION:Moxy Izmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES78/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES78/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612131530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612131530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612131530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612131530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T123000Z
+DTEND:20261213T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612131600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T130000Z
+DTEND:20261213T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612131630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T133000Z
+DTEND:20261213T153000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612131630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T133000Z
+DTEND:20261213T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612131630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T133000Z
+DTEND:20261213T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53355@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T143000Z
+DTEND:20261213T163000Z
+SUMMARY:Heykel - Tatlı Pati
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53355/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53355/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612131800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612131830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612131830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612131830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612131830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612141400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T110000Z
+DTEND:20261214T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612141600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T130000Z
+DTEND:20261214T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612141630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612141630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612141630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612141630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T133000Z
+DTEND:20261214T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612141800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T150000Z
+DTEND:20261214T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5CT85@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261229
+SUMMARY:Kahve Atölyesi - Aralık
+LOCATION:Kahve Dünyası - İzmir Alsancak\, Konak\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5CT85/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5CT85/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612141930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T163000Z
+DTEND:20261214T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612141930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T163000Z
+DTEND:20261214T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612141930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T163000Z
+DTEND:20261214T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612141930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261214T163000Z
+DTEND:20261214T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612151000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T070000Z
+DTEND:20261215T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612151330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T103000Z
+DTEND:20261215T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612151330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T103000Z
+DTEND:20261215T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612151330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T103000Z
+DTEND:20261215T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612151330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T103000Z
+DTEND:20261215T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612151400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T110000Z
+DTEND:20261215T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612151600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T130000Z
+DTEND:20261215T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612151630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612151630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612151630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612151630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T133000Z
+DTEND:20261215T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612151800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612151930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T163000Z
+DTEND:20261215T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612151930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T163000Z
+DTEND:20261215T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612151930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T163000Z
+DTEND:20261215T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612151930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261215T163000Z
+DTEND:20261215T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-sapka-bir-kis@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T080000Z
+DTEND:20261216T090000Z
+SUMMARY:Bir Şapka Bir Kış
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş\, ebeveyn katılımlı.
+  · https://arkassanat.com/product/bir-sapka-bir-kis/
+URL:https://arkassanat.com/product/bir-sapka-bir-kis/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612161330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T103000Z
+DTEND:20261216T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612161330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T103000Z
+DTEND:20261216T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612161330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T103000Z
+DTEND:20261216T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612161330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T103000Z
+DTEND:20261216T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612161400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T110000Z
+DTEND:20261216T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612161600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T130000Z
+DTEND:20261216T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612161600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T130000Z
+DTEND:20261216T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612161630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T133000Z
+DTEND:20261216T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612161630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T133000Z
+DTEND:20261216T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612161630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T133000Z
+DTEND:20261216T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612161630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T133000Z
+DTEND:20261216T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612161800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T150000Z
+DTEND:20261216T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612161930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T163000Z
+DTEND:20261216T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612161930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T163000Z
+DTEND:20261216T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612161930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T163000Z
+DTEND:20261216T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612161930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T163000Z
+DTEND:20261216T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612161930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261216T163000Z
+DTEND:20261216T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612171000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T070000Z
+DTEND:20261217T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612171330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T103000Z
+DTEND:20261217T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612171330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T103000Z
+DTEND:20261217T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612171330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T103000Z
+DTEND:20261217T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612171330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T103000Z
+DTEND:20261217T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612171400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T110000Z
+DTEND:20261217T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612171600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T130000Z
+DTEND:20261217T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612171600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T130000Z
+DTEND:20261217T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612171630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T133000Z
+DTEND:20261217T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612171630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T133000Z
+DTEND:20261217T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612171630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T133000Z
+DTEND:20261217T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612171630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T133000Z
+DTEND:20261217T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612171800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T150000Z
+DTEND:20261217T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53356@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T160000Z
+DTEND:20261217T180000Z
+SUMMARY:Heykel - Hedwig
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53356/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53356/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62258:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Punch Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /punch-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/punch-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612171930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T163000Z
+DTEND:20261217T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62290:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Kokteyl Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.750 ₺ · https://biletinial.com/tr-tr/egit
+ im/kokteyl-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/kokteyl-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612172000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612181330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T103000Z
+DTEND:20261218T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612181330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T103000Z
+DTEND:20261218T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612181330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T103000Z
+DTEND:20261218T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612181330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T103000Z
+DTEND:20261218T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612181400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T110000Z
+DTEND:20261218T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-kurabiye-adam@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T110000Z
+DTEND:20261218T120000Z
+SUMMARY:Müzede Öğreniyorum: Kurabiye Adam
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/muzede-ogreniyor
+ um-kurabiye-adam/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-kurabiye-adam/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeniden-tasarla-eski-parcalar-yeni-susler@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T123000Z
+DTEND:20261218T133000Z
+SUMMARY:Yeniden Tasarla: Eski Parçalar\, Yeni Süsler (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · Ücretsiz · ℹ️ Yetişkin katılımlıdır. · h
+ ttps://arkassanat.com/product/yeniden-tasarla-eski-parcalar-yeni-susler/
+URL:https://arkassanat.com/product/yeniden-tasarla-eski-parcalar-yeni-susle
+ r/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612181600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T130000Z
+DTEND:20261218T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612181600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T130000Z
+DTEND:20261218T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612181630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612181630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612181630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612181630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T133000Z
+DTEND:20261218T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612181800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T150000Z
+DTEND:20261218T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612181900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53357@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Heykel - Süveterli Kediler
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53357/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53357/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53346@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+SUMMARY:Resim - Avuçlarımda Kış
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53346/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53346/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612181930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71346:202612191000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T070000Z
+DTEND:20261219T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:gorsel-sanatlar-duyular-ve-yaratici-yazarlik@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T080000Z
+DTEND:20261219T100000Z
+SUMMARY:Görsel Sanatlar\, Duyular ve Yaratıcı Yazarlık
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ Yetişkin katılımcılara yöne
+ liktir. · https://arkassanat.com/product/gorsel-sanatlar-duyular-ve-yarat
+ ici-yazarlik/
+URL:https://arkassanat.com/product/gorsel-sanatlar-duyular-ve-yaratici-yaza
+ rlik/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-bir-sovalye@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T080000Z
+DTEND:20261219T093000Z
+SUMMARY:Müzede Bir Şövalye
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ 7 –12 yaş yöneliktir. · htt
+ ps://arkassanat.com/product/muzede-bir-sovalye/
+URL:https://arkassanat.com/product/muzede-bir-sovalye/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:renk-renk-yeni-yil@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T080000Z
+DTEND:20261219T093000Z
+SUMMARY:Renk Renk Yeni Yıl
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 3 Yaş üzeri\, ebeveyn katılı
+ mlıdır. · https://arkassanat.com/product/renk-renk-yeni-yil/
+URL:https://arkassanat.com/product/renk-renk-yeni-yil/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeni-yil-bir-kareye-sigar-mi@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T083000Z
+DTEND:20261219T093000Z
+SUMMARY:Yeni Yıl Bir Kareye Sığar Mı?
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 850 ₺ · ℹ️ 4 yaş ve üzeri çocuklara yönel
+ iktir. Ebeveyn katılımlıdır. · https://arkassanat.com/product/yeni-yi
+ l-bir-kareye-sigar-mi/
+URL:https://arkassanat.com/product/yeni-yil-bir-kareye-sigar-mi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612191200@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612191230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T093000Z
+DTEND:20261219T113000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62292:202612191230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T093000Z
+DTEND:20261219T113000Z
+SUMMARY:Pasta Tasarım Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /pasta-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/pasta-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612191230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T093000Z
+DTEND:20261219T113000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612191300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612191400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:birlikte-seramik@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:Birlikte Seramik Atölyesi
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 2.000 ₺ · ℹ️ 5 yaş ve üzeri\, ebeveyn katı
+ lımlıdır. · https://arkassanat.com/product/birlikte-seramik/
+URL:https://arkassanat.com/product/birlikte-seramik/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612191400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612191500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612191500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612191500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612191500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612191530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612191530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612191530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612191530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612191600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70770:202612191630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T133000Z
+DTEND:20261219T153000Z
+SUMMARY:Tufting Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Atölye Samimi\, Karşıyaka\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 2.500 ₺ · https://biletinial.com/tr-tr/egit
+ im/tufting-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tufting-workshop-sosyal-sanathane-i
+ zmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612191745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T144500Z
+DTEND:20261219T164500Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612191745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T144500Z
+DTEND:20261219T164500Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612191745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T144500Z
+DTEND:20261219T164500Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612191745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T144500Z
+DTEND:20261219T164500Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612191800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:tuval-uzerinde-yeni-yilin-izleri@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T150000Z
+DTEND:20261219T160000Z
+SUMMARY:Tuval Üzerinde Yeni Yılın İzleri
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ Yetişkin katılımlıdır. · h
+ ttps://arkassanat.com/product/tuval-uzerinde-yeni-yilin-izleri/
+URL:https://arkassanat.com/product/tuval-uzerinde-yeni-yilin-izleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53347@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Resim - Dolunaya Yürürken Winter Edition
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53347/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53347/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612192000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612201000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612201200@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T090000Z
+DTEND:20261220T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612201300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62292:202612201300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:Pasta Tasarım Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /pasta-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/pasta-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612201300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612201400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T110000Z
+DTEND:20261220T130000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:68791:202612201400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T110000Z
+DTEND:20261220T130000Z
+SUMMARY:Çocuklar Filozof Olabilir mi? Küçük Filozoflar – P4C (Çocukl
+ arla Felsefe) Atölyesi
+LOCATION:İstinyeArt Pervasız Sahne\, Balçova\, İzmir
+DESCRIPTION:Atölye · en az 1.200 ₺ · https://biletinial.com/tr-tr/egit
+ im/cocuklar-filozof-olabilir-mi-kucuk-filozoflar-p4c-cocuklarla-felsefe-at
+ olyesi
+URL:https://biletinial.com/tr-tr/egitim/cocuklar-filozof-olabilir-mi-kucuk-
+ filozoflar-p4c-cocuklarla-felsefe-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612201430@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5ES75@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Kapı Süsü Yapımı
+LOCATION:Rene Lokal\, Bornova\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/5ES75/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5ES75/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612201530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612201530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612201530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612201530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612201600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612201630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T133000Z
+DTEND:20261220T153000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612201630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T133000Z
+DTEND:20261220T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612201630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T133000Z
+DTEND:20261220T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53358@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+SUMMARY:Heykel - Tilki Mumluk
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53358/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53358/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73673:202612201800@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Bento Pasta Workshop
+LOCATION:Sweet Art Academy\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /bento-pasta-workshop
+URL:https://biletinial.com/tr-tr/egitim/bento-pasta-workshop
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612201830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612201830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612201830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612201830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612211630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T133000Z
+DTEND:20261221T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612211630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T133000Z
+DTEND:20261221T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612211630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T133000Z
+DTEND:20261221T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612211630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T133000Z
+DTEND:20261221T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612211930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T163000Z
+DTEND:20261221T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612211930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T163000Z
+DTEND:20261221T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612211930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T163000Z
+DTEND:20261221T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612211930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261221T163000Z
+DTEND:20261221T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612221000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T070000Z
+DTEND:20261222T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612221330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T103000Z
+DTEND:20261222T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612221330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T103000Z
+DTEND:20261222T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612221330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T103000Z
+DTEND:20261222T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612221330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T103000Z
+DTEND:20261222T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-yeni-yil@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T110000Z
+DTEND:20261222T120000Z
+SUMMARY:Müzede Öğreniyorum: Yeni Yıl
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 2–3 yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/muzede-ogreniyor
+ um-yeni-yil/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-yeni-yil/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612221630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T133000Z
+DTEND:20261222T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612221630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T133000Z
+DTEND:20261222T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612221630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T133000Z
+DTEND:20261222T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612221630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T133000Z
+DTEND:20261222T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612221930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T163000Z
+DTEND:20261222T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612221930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T163000Z
+DTEND:20261222T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612221930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T163000Z
+DTEND:20261222T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612221930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261222T163000Z
+DTEND:20261222T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612231330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612231330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612231330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612231330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T103000Z
+DTEND:20261223T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612231600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T130000Z
+DTEND:20261223T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612231630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612231630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612231630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612231630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612231930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612231930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612231930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612231930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612231930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612241000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T070000Z
+DTEND:20261224T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612241330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T103000Z
+DTEND:20261224T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612241330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T103000Z
+DTEND:20261224T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612241330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T103000Z
+DTEND:20261224T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612241330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T103000Z
+DTEND:20261224T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612241600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T130000Z
+DTEND:20261224T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612241630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T133000Z
+DTEND:20261224T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612241630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T133000Z
+DTEND:20261224T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612241630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T133000Z
+DTEND:20261224T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612241630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T133000Z
+DTEND:20261224T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53359@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T160000Z
+DTEND:20261224T180000Z
+SUMMARY:Heykel - Tontişler
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53359/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53359/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62258:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Punch Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /punch-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/punch-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612241930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612251330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T103000Z
+DTEND:20261225T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612251330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T103000Z
+DTEND:20261225T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612251330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T103000Z
+DTEND:20261225T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612251330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T103000Z
+DTEND:20261225T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612251600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T130000Z
+DTEND:20261225T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612251630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612251630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612251630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612251630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T133000Z
+DTEND:20261225T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612251900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53360@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Heykel - Kardan Adam Mumluk
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53360/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53360/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53348@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Resim - Çifte Kumrular
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53348/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53348/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612251930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71346:202612261000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T070000Z
+DTEND:20261226T090000Z
+SUMMARY:Nina Bafikir ile Mindful Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /nina-bafikir-ile-mindful-yoga
+URL:https://biletinial.com/tr-tr/egitim/nina-bafikir-ile-mindful-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:renk-ve-isikla-yeni-yil-evleri@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T080000Z
+DTEND:20261226T093000Z
+SUMMARY:Renk ve Işıkla Yeni Yıl Evleri
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 8–12 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/renk-ve-isikla-yeni-yil-evleri/
+URL:https://arkassanat.com/product/renk-ve-isikla-yeni-yil-evleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeni-yil-agacim@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Yeni Yıl Ağacım
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 4-6 Yaş yöneliktir. · https://a
+ rkassanat.com/product/yeni-yil-agacim/
+URL:https://arkassanat.com/product/yeni-yil-agacim/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77567:202612261100@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T080000Z
+DTEND:20261226T100000Z
+SUMMARY:Çini Atölyesi - Ebeveyn & Çocuk
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 2.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/cini-atolyesi-ebeveyn-cocuk
+URL:https://biletinial.com/tr-tr/egitim/cini-atolyesi-ebeveyn-cocuk
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75563:202612261200@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T090000Z
+DTEND:20261226T110000Z
+SUMMARY:Hatice Bali ile Nefes Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /hatice-bali-ile-nefes-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/hatice-bali-ile-nefes-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612261230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T093000Z
+DTEND:20261226T113000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62292:202612261230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T093000Z
+DTEND:20261226T113000Z
+SUMMARY:Pasta Tasarım Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /pasta-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/pasta-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612261230@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T093000Z
+DTEND:20261226T113000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612261300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77571:202612261300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+SUMMARY:Yeni Bir Yıl: Güneş Etrafında Yeni Bir Tur Atölyesi 5-8 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /yeni-bir-yil-gunes-etrafinda-yeni-bir-tur-atolyesi-5-8-yas
+URL:https://biletinial.com/tr-tr/egitim/yeni-bir-yil-gunes-etrafinda-yeni-b
+ ir-tur-atolyesi-5-8-yas
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77564:202612261400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T110000Z
+DTEND:20261226T130000Z
+SUMMARY:2027: Hayallerin Tuvali – Vision Board Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 400 ₺ · https://biletinial.com/tr-tr/egitim
+ /2027-hayallerin-tuvali-vision-board-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/2027-hayallerin-tuvali-vision-board
+ -atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77139:202612261400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T110000Z
+DTEND:20261226T130000Z
+SUMMARY:Minyatür El Sanatları Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 6.000 ₺ · https://biletinial.com/tr-tr/egit
+ im/minyatur-el-sanatlari-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/minyatur-el-sanatlari-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:koskun-renkli-pencereleri@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T113000Z
+DTEND:20261226T130000Z
+SUMMARY:Köşkün Renkli Pencereleri
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 750 ₺ · ℹ️ 7-10 Yaş yöneliktir. · https://
+ arkassanat.com/product/koskun-renkli-pencereleri/
+URL:https://arkassanat.com/product/koskun-renkli-pencereleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612261500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612261500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612261500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612261500@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:yeni-yilin-dokusu@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T120000Z
+DTEND:20261226T130000Z
+SUMMARY:Yeni Yılın Dokusu
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 850 ₺ · ℹ️ Yetişkinlere yöneliktir. · http
+ s://arkassanat.com/product/yeni-yilin-dokusu/
+URL:https://arkassanat.com/product/yeni-yilin-dokusu/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612261530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612261530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612261530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612261530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77561:202612261600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:Işıklı Takımyıldızı Atölyesi | 9–11 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /isikli-takimyildizi-atolyesi-9-11-yas
+URL:https://biletinial.com/tr-tr/egitim/isikli-takimyildizi-atolyesi-9-11-y
+ as
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62290:202612261600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:Kokteyl Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.750 ₺ · https://biletinial.com/tr-tr/egit
+ im/kokteyl-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/kokteyl-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:56998:202612261600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:Müzede Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /muzede-yoga
+URL:https://biletinial.com/tr-tr/egitim/muzede-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70770:202612261630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T133000Z
+DTEND:20261226T153000Z
+SUMMARY:Tufting Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Atölye Samimi\, Karşıyaka\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 2.500 ₺ · https://biletinial.com/tr-tr/egit
+ im/tufting-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tufting-workshop-sosyal-sanathane-i
+ zmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612261745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T144500Z
+DTEND:20261226T164500Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612261745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T144500Z
+DTEND:20261226T164500Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612261745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T144500Z
+DTEND:20261226T164500Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612261745@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T144500Z
+DTEND:20261226T164500Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77566:202612261900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Ahşap Boyama Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 300 ₺ · https://biletinial.com/tr-tr/egitim
+ /ahsap-boyama-atolyesi-egitimi
+URL:https://biletinial.com/tr-tr/egitim/ahsap-boyama-atolyesi-egitimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53349@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Resim - Starry Christmas
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53349/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53349/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62275:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Parfüm Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 950 ₺ · https://biletinial.com/tr-tr/egitim
+ /parfum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/parfum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612262000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612271000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T070000Z
+DTEND:20261227T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77568:202612271100@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T080000Z
+DTEND:20261227T100000Z
+SUMMARY:Çocuk Çini Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/cocuk-cini-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/cocuk-cini-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612271200@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T090000Z
+DTEND:20261227T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62252:202612271300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Mum Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mum-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/mum-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62292:202612271300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Pasta Tasarım Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Bostanlı\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /pasta-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/pasta-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74970:202612271300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Vitray Boyama Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Bostanlı)\, Karşıyaka\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /vitray-boyama-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vitray-boyama-workshop-sosyal-sanat
+ hane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77571:202612271300@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Yeni Bir Yıl: Güneş Etrafında Yeni Bir Tur Atölyesi 5-8 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /yeni-bir-yil-gunes-etrafinda-yeni-bir-tur-atolyesi-5-8-yas
+URL:https://biletinial.com/tr-tr/egitim/yeni-bir-yil-gunes-etrafinda-yeni-b
+ ir-tur-atolyesi-5-8-yas
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77564:202612271400@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:2027: Hayallerin Tuvali – Vision Board Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 400 ₺ · https://biletinial.com/tr-tr/egitim
+ /2027-hayallerin-tuvali-vision-board-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/2027-hayallerin-tuvali-vision-board
+ -atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65607:202612271430@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:Ayşin Koruk ile Yetişkinler İçin Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-yetiskinler-icin-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-yetiskinler-icin-ci
+ ni-etkinligi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612271530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612271530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612271530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612271530@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77561:202612271600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Işıklı Takımyıldızı Atölyesi | 9–11 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /isikli-takimyildizi-atolyesi-9-11-yas
+URL:https://biletinial.com/tr-tr/egitim/isikli-takimyildizi-atolyesi-9-11-y
+ as
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:56998:202612271600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Müzede Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /muzede-yoga
+URL:https://biletinial.com/tr-tr/egitim/muzede-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77429:202612271630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T133000Z
+DTEND:20261227T153000Z
+SUMMARY:Kapı Süsü Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 1.150 ₺ · https://biletinial.com/tr-tr/egit
+ im/kapi-susu-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/kapi-susu-workshop-sosyal-sanathane
+ -izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612271630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T133000Z
+DTEND:20261227T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612271630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T133000Z
+DTEND:20261227T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:53361@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T143000Z
+DTEND:20261227T163000Z
+SUMMARY:Heykel - Huzurlu Boynuzlar
+LOCATION:Masterpiece İzmir\, İzmir
+DESCRIPTION:Atölye · fiyat bilet sayfasında · https://www.biletix.com/e
+ tkinlik/53361/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/53361/TURKIYE/tr
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612271830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612271830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612271830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612271830@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77566:202612271900@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:Ahşap Boyama Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 300 ₺ · https://biletinial.com/tr-tr/egitim
+ /ahsap-boyama-atolyesi-egitimi
+URL:https://biletinial.com/tr-tr/egitim/ahsap-boyama-atolyesi-egitimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612281630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T133000Z
+DTEND:20261228T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612281630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T133000Z
+DTEND:20261228T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612281630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T133000Z
+DTEND:20261228T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612281630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T133000Z
+DTEND:20261228T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612281930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T163000Z
+DTEND:20261228T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612281930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T163000Z
+DTEND:20261228T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612281930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T163000Z
+DTEND:20261228T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612281930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261228T163000Z
+DTEND:20261228T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612291000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T070000Z
+DTEND:20261229T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612291330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T103000Z
+DTEND:20261229T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612291330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T103000Z
+DTEND:20261229T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612291330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T103000Z
+DTEND:20261229T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612291330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T103000Z
+DTEND:20261229T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612291630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T133000Z
+DTEND:20261229T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612291630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T133000Z
+DTEND:20261229T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612291630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T133000Z
+DTEND:20261229T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612291630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T133000Z
+DTEND:20261229T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612291930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T163000Z
+DTEND:20261229T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612291930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T163000Z
+DTEND:20261229T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612291930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T163000Z
+DTEND:20261229T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612291930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261229T163000Z
+DTEND:20261229T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612301330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T103000Z
+DTEND:20261230T123000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612301330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T103000Z
+DTEND:20261230T123000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612301330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T103000Z
+DTEND:20261230T123000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612301330@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T103000Z
+DTEND:20261230T123000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612301600@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T130000Z
+DTEND:20261230T150000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612301630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T133000Z
+DTEND:20261230T153000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612301630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T133000Z
+DTEND:20261230T153000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612301630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T133000Z
+DTEND:20261230T153000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612301630@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T133000Z
+DTEND:20261230T153000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70771:202612301930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Mozaik Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 850 ₺ · https://biletinial.com/tr-tr/egitim
+ /mozaik-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/mozaik-workshop-sosyal-sanathane-iz
+ mir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62293:202612301930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Seramik Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Macik Art Studio (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 900 ₺ · https://biletinial.com/tr-tr/egitim
+ /seramik-workshop-ss-izmir
+URL:https://biletinial.com/tr-tr/egitim/seramik-workshop-ss-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72210:202612301930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Taşlı Tuval Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /tasli-tuval-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/tasli-tuval-workshop-sosyal-sanatha
+ ne-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77432:202612301930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Vision Board Workshop: Sosyal Sanathane İzmir | Etkinlik Takvimi
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · en az 750 ₺ · https://biletinial.com/tr-tr/egitim
+ /vision-board-workshop-sosyal-sanathane-izmir-etkinlik-takvimi
+URL:https://biletinial.com/tr-tr/egitim/vision-board-workshop-sosyal-sanath
+ ane-izmir-etkinlik-takvimi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34221:202612301930@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+SUMMARY:Workshop: Etkinlik Takvimi - Sosyal Sanathane İzmir
+LOCATION:Sosyal Sanathane (Alsancak)\, Konak\, İzmir
+DESCRIPTION:Atölye · en az 450 ₺ · https://biletinial.com/tr-tr/egitim
+ /workshop-etkinlik-takvimi-sosyal-sanathane-izmir
+URL:https://biletinial.com/tr-tr/egitim/workshop-etkinlik-takvimi-sosyal-sa
+ nathane-izmir
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71345:202612311000@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261231T070000Z
+DTEND:20261231T090000Z
+SUMMARY:Canan Tutal ile Hatha Yoga
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /canan-tutal-ile-hatha-yoga
+URL:https://biletinial.com/tr-tr/egitim/canan-tutal-ile-hatha-yoga
+CATEGORIES:Atölye
+END:VEVENT
+END:VCALENDAR

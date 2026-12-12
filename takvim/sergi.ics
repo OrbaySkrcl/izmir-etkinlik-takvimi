@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Sergi
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ks:6d146e20-ab19-4e26-a0b4-2e4e54748d9e@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20261214
+SUMMARY:İzmir Fotoğrafhanesi-Görsel Hafızanın İnşası (1840-1922) (
+ ücretsiz)
+LOCATION:Ahmet Piriştina Kent Arşivi ve Müzesi (APİKAM)\, Konak\, İzmi
+ r
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/izmir-fotografhanesi-gorsel-hafzann-insas-1840-1922/6d146e20-ab19-4e
+ 26-a0b4-2e4e54748d9e
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-fotografhanesi-gor
+ sel-hafzann-insas-1840-1922/6d146e20-ab19-4e26-a0b4-2e4e54748d9e
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:63e719a4-6aab-44b0-95da-93b8a2e00a89@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20270101
+SUMMARY:İzmir Mutfak Müzesi Açılışa Doğru Sergisi (ücretsiz)
+LOCATION:Kültürpark Eski Göl Gazinosu\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/izmir-mutfak-muzesi-aclsa-dogru-sergisi/63e719a4-6aab-44b0-95da-93b8
+ a2e00a89
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-mutfak-muzesi-acls
+ a-dogru-sergisi/63e719a4-6aab-44b0-95da-93b8a2e00a89
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:claire-arkas-seeing-comes-before-words@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20270104
+SUMMARY:Claire Arkas: “Seeing Comes Before Words”
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Sergi · müze bileti · https://arkassanat.com/product/claire-
+ arkas-seeing-comes-before-words/
+URL:https://arkassanat.com/product/claire-arkas-seeing-comes-before-words/
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:bef2f9af-1d88-428b-9b4d-e5304cc5fee5@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20270101
+SUMMARY:İki Akıntı Arasında (ücretsiz)
+LOCATION:Karşıyaka İskele Galeri\, Karşıyaka\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/iki-aknt-arasnda/bef2f9af-1d88-428b-9b4d-e5304cc5fee5
+URL:https://kultursanat.izmir.bel.tr/event/session/iki-aknt-arasnda/bef2f9a
+ f-1d88-428b-9b4d-e5304cc5fee5
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:0509ae0b-abd5-4d84-95e9-d1804bf0708c@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20270116
+SUMMARY:''ROMANTİKA/Bir Ömrün Seyrüseferi'' Nazım Hikmet Sergisi (ücr
+ etsiz)
+LOCATION:Kültürpark Atlas Pavyonu\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/romantikabir-omrun-seyruseferi-nazm-hikmet-sergisi/0509ae0b-abd5-4d8
+ 4-95e9-d1804bf0708c
+URL:https://kultursanat.izmir.bel.tr/event/session/romantikabir-omrun-seyru
+ seferi-nazm-hikmet-sergisi/0509ae0b-abd5-4d84-95e9-d1804bf0708c
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:a03ee7e4-38ac-4bc6-a606-eecf357aa37c@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kültürpark 90 Yaşında (ücretsiz)
+LOCATION:Pakistan Pavyonu\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/kulturpark-90-yasnda/a03ee7e4-38ac-4bc6-a606-eecf357aa37c
+URL:https://kultursanat.izmir.bel.tr/event/session/kulturpark-90-yasnda/a03
+ ee7e4-38ac-4bc6-a606-eecf357aa37c
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:lumina-the-art-of-color-and-light@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270215
+SUMMARY:Lumina: The Art of Color and Light
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Sergi · müze bileti · https://arkassanat.com/product/lumina-
+ the-art-of-color-and-light/
+URL:https://arkassanat.com/product/lumina-the-art-of-color-and-light/
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:0fcc3821-29a8-444b-af23-6d6895ff368f@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261226
+SUMMARY:Bir Aşkın Portresi: İzmir Fotoğraf Sergisi (ücretsiz)
+LOCATION:Vasıf Çınar Meydanı Sergi Alanı\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/bir-askn-portresi-izmir-fotograf-sergisi/0fcc3821-29a8-444b-af23-6d6
+ 895ff368f
+URL:https://kultursanat.izmir.bel.tr/event/session/bir-askn-portresi-izmir-
+ fotograf-sergisi/0fcc3821-29a8-444b-af23-6d6895ff368f
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:3488f85d-879f-475e-9c1a-fcaa790d3698@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261216
+SUMMARY:Endonezya'nın Güzellikleri Fotoğraf Sergisi (ücretsiz)
+LOCATION:Konak Metro Sanat Galerisi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/endonezyann-guzellikleri-fotograf-sergisi/3488f85d-879f-475e-9c1a-fc
+ aa790d3698
+URL:https://kultursanat.izmir.bel.tr/event/session/endonezyann-guzellikleri
+ -fotograf-sergisi/3488f85d-879f-475e-9c1a-fcaa790d3698
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:243666a0-a88d-43b6-a8d8-8597db83a6aa@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261226
+SUMMARY:Artmeet 2026 Görünmez Bağlar Sergisi (ücretsiz)
+LOCATION:Tarihi Bıçakçı Han\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/artmeet-2026-gorunmez-baglar-sergisi/243666a0-a88d-43b6-a8d8-8597db8
+ 3a6aa
+URL:https://kultursanat.izmir.bel.tr/event/session/artmeet-2026-gorunmez-ba
+ glar-sergisi/243666a0-a88d-43b6-a8d8-8597db83a6aa
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:dd34f69a-fcd1-4aec-be92-c5469a0f6c1f@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261216
+SUMMARY:Çelebi'nin Rotası Resim Sergisi (ücretsiz)
+LOCATION:Tarihi Bıçakçı Han\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/celebinin-rotas-resim-sergisi/dd34f69a-fcd1-4aec-be92-c5469a0f6c1f
+URL:https://kultursanat.izmir.bel.tr/event/session/celebinin-rotas-resim-se
+ rgisi/dd34f69a-fcd1-4aec-be92-c5469a0f6c1f
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:9c1c4b37-cfd5-4b33-8d0b-b761c5567c66@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270101
+SUMMARY:Efes'ten Mimas'a Giden Yol Ⅰ Meryem Ana'dan Kolophan'a Fotoğraf 
+ Sergisi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Giriş Kat Doğu Galeri\, Konak\,
+  İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/efesten-mimasa-giden-yol-meryem-anadan-kolophana-fotograf-sergisi/9c
+ 1c4b37-cfd5-4b33-8d0b-b761c5567c66
+URL:https://kultursanat.izmir.bel.tr/event/session/efesten-mimasa-giden-yol
+ -meryem-anadan-kolophana-fotograf-sergisi/9c1c4b37-cfd5-4b33-8d0b-b761c556
+ 7c66
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:54c31069-c77e-4123-b945-3ba9885fb31b@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270101
+SUMMARY:“YÜZEYİN ÖTESİ | BEYOND THE SURFACE” Resim Sergisi (ücrets
+ iz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Alt Kat Galeri\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/yuzeyin-otesi-beyond-the-surface-resim-sergisi/54c31069-c77e-4123-b9
+ 45-3ba9885fb31b
+URL:https://kultursanat.izmir.bel.tr/event/session/yuzeyin-otesi-beyond-the
+ -surface-resim-sergisi/54c31069-c77e-4123-b945-3ba9885fb31b
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:86771b89-1251-43ba-bfda-612c991289e0@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261229
+SUMMARY:3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Serg
+ isi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri\, Konak\, 
+ İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/3-uluslararas-seramigin-genc-izleri-seramik-yarsmas-sergisi/86771b89
+ -1251-43ba-bfda-612c991289e0
+URL:https://kultursanat.izmir.bel.tr/event/session/3-uluslararas-seramigin-
+ genc-izleri-seramik-yarsmas-sergisi/86771b89-1251-43ba-bfda-612c991289e0
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b483db59-7a5c-4239-bc71-924be0262ea9@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20280101
+SUMMARY:Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026 (üc
+ retsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/yeniden-sinematek-sergi-elhamra-100-yasnda-1926-2026/b483db59-7a5c-4
+ 239-bc71-924be0262ea9
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-sergi-
+ elhamra-100-yasnda-1926-2026/b483db59-7a5c-4239-bc71-924be0262ea9
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:232a829d-a956-4a3a-b0c8-b5c835a2b290@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270101
+SUMMARY:‘UNALIGNED’ Karma Sergi (ücretsiz)
+LOCATION:Tarihi Bıçakçı Han\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/unaligned-karma-sergi/232a829d-a956-4a3a-b0c8-b5c835a2b290
+URL:https://kultursanat.izmir.bel.tr/event/session/unaligned-karma-sergi/23
+ 2a829d-a956-4a3a-b0c8-b5c835a2b290
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:88efe4c8-7860-469e-9cfe-38f5ebf706a4@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270201
+SUMMARY:''İzmir'in Bilinmeyen Bir Günü'' Fotoğraf Sergisi (ücretsiz)
+LOCATION:Konak Metro Sanat Galerisi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/izmirin-bilinmeyen-bir-gunu-fotograf-sergisi/88efe4c8-7860-469e-9cfe
+ -38f5ebf706a4
+URL:https://kultursanat.izmir.bel.tr/event/session/izmirin-bilinmeyen-bir-g
+ unu-fotograf-sergisi/88efe4c8-7860-469e-9cfe-38f5ebf706a4
+CATEGORIES:Sergi
+END:VEVENT
+END:VCALENDAR

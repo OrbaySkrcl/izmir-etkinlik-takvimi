@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Söyleşi ve tur
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:arkas:izlenimcilikten-modernizme-turk-resminin-modernlesme-yolculugu@iz
+ mir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261212T110000Z
+DTEND:20261212T114500Z
+SUMMARY:İzlenimcilikten Modernizme: Türk Resminin Modernleşme Yolculuğu
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkinler
+ e yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bileti olan ziya
+ retçiler için ücretsizdir. · https://arkassanat.com/product/izlenimcil
+ ikten-modernizme-turk-resminin-modernlesme-yolculugu/
+URL:https://arkassanat.com/product/izlenimcilikten-modernizme-turk-resminin
+ -modernlesme-yolculugu/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-fovizm-2@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261213T110000Z
+DTEND:20261213T120000Z
+SUMMARY:Aileyle Keşif: Fovizm (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5+ yaş ve üzeri gruba
+  yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/product/
+ aileyle-kesif-fovizm-2/
+URL:https://arkassanat.com/product/aileyle-kesif-fovizm-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:ronesans-tablolarindaki-anadolu-halilari@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261217T140000Z
+DTEND:20261217T144500Z
+SUMMARY:Rönesans Tablolarındaki Anadolu Halıları
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımcılara yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bil
+ eti olan ziyaretçiler için ücretsizdir. · https://arkassanat.com/produ
+ ct/ronesans-tablolarindaki-anadolu-halilari/
+URL:https://arkassanat.com/product/ronesans-tablolarindaki-anadolu-halilari
+ /
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T090000Z
+DTEND:20261218T100000Z
+SUMMARY:Sergi Turu: LUMINA’ya Yakından Bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis-2@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261218T150000Z
+DTEND:20261218T160000Z
+SUMMARY:Sergi Turu: LUMINA’ya yakından bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-2/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-2/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-5@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T100000Z
+DTEND:20261219T110000Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5+ yaş ve üzeri gruba
+  yöneliktir. Ebeveyn katılımlıdır. Giriş ücretlidir. (12 yaş ve ü
+ zeri için giriş ücretlidir.). · https://arkassanat.com/product/aileyle
+ -kesif-rehberli-sergi-turu-5/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-5/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuklarla-lumina-sergi-turu@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T120000Z
+DTEND:20261219T130000Z
+SUMMARY:Çocuklarla LUMINA Sergi Turu (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 7–12 yaş yöneliktir
+ . · https://arkassanat.com/product/cocuklarla-lumina-sergi-turu/
+URL:https://arkassanat.com/product/cocuklarla-lumina-sergi-turu/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-luminaya-yakindan-bakis-3@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261219T140000Z
+DTEND:20261219T150000Z
+SUMMARY:Sergi Turu: LUMINA’ya yakından bakış (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. Giriş ücretlidir. (12 yaş ve üzeri için giriş ücretlidir.). ·
+  https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-3/
+URL:https://arkassanat.com/product/sergi-turu-luminaya-yakindan-bakis-3/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-16@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261220T120000Z
+DTEND:20261220T130000Z
+SUMMARY:Rehberli Sergi Turu
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımcılara yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bil
+ eti olan ziyaretçiler için ücretsizdir. · https://arkassanat.com/produ
+ ct/rehberli-sergi-turu-16/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-16/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-mitlerin-dili-sanatin-izleri@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T140000Z
+DTEND:20261223T150000Z
+SUMMARY:Rehberli Sergi Turu: Mitlerin Dili\, Sanatın İzleri (ücretsiz)
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkinlere yönelikt
+ ir. · https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sa
+ natin-izleri/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sanati
+ n-izleri/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:ressamlarin-gozunden-istanbul@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261223T143000Z
+DTEND:20261223T153000Z
+SUMMARY:Ressamların Gözünden İstanbul
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkinler
+ e yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bileti olan ziya
+ retçiler için ücretsizdir. · https://arkassanat.com/product/ressamlari
+ n-gozunden-istanbul/
+URL:https://arkassanat.com/product/ressamlarin-gozunden-istanbul/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sanat-molasi-rehberli-sergi-turu-15@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261225T093000Z
+DTEND:20261225T103000Z
+SUMMARY:Sanat Molası: Rehberli Sergi Turu
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımlıdır. Rehberli sergi turu\, sergi giriş bileti olan ziyaretçil
+ er için ücretsizdir. · https://arkassanat.com/product/sanat-molasi-rehb
+ erli-sergi-turu-15/
+URL:https://arkassanat.com/product/sanat-molasi-rehberli-sergi-turu-15/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-17@izmir-etkinlik
+DTSTAMP:20261212T105850Z
+DTSTART:20261227T120000Z
+DTEND:20261227T130000Z
+SUMMARY:Rehberli Sergi Turu
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımcılara yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bil
+ eti olan ziyaretçiler için ücretsizdir. · https://arkassanat.com/produ
+ ct/rehberli-sergi-turu-17/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-17/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+END:VCALENDAR
