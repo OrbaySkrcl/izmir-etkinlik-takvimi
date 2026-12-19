@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Söyleşi ve tur
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-16@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261220T120000Z
+DTEND:20261220T130000Z
+SUMMARY:Rehberli Sergi Turu
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımcılara yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bil
+ eti olan ziyaretçiler için ücretsizdir. · https://arkassanat.com/produ
+ ct/rehberli-sergi-turu-16/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-16/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-mitlerin-dili-sanatin-izleri@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261223T140000Z
+DTEND:20261223T150000Z
+SUMMARY:Rehberli Sergi Turu: Mitlerin Dili\, Sanatın İzleri (ücretsiz)
+LOCATION:Arkas Sanat Urla\, Urla\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkinlere yönelikt
+ ir. · https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sa
+ natin-izleri/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-mitlerin-dili-sanati
+ n-izleri/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:ressamlarin-gozunden-istanbul@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261223T143000Z
+DTEND:20261223T153000Z
+SUMMARY:Ressamların Gözünden İstanbul
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkinler
+ e yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bileti olan ziya
+ retçiler için ücretsizdir. · https://arkassanat.com/product/ressamlari
+ n-gozunden-istanbul/
+URL:https://arkassanat.com/product/ressamlarin-gozunden-istanbul/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sanat-molasi-rehberli-sergi-turu-15@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261225T093000Z
+DTEND:20261225T103000Z
+SUMMARY:Sanat Molası: Rehberli Sergi Turu
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımlıdır. Rehberli sergi turu\, sergi giriş bileti olan ziyaretçil
+ er için ücretsizdir. · https://arkassanat.com/product/sanat-molasi-rehb
+ erli-sergi-turu-15/
+URL:https://arkassanat.com/product/sanat-molasi-rehberli-sergi-turu-15/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-18@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261225T140000Z
+DTEND:20261225T144500Z
+SUMMARY:Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin grubuna yöne
+ liktir. · https://arkassanat.com/product/rehberli-sergi-turu-18/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-18/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-6@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261227T110000Z
+DTEND:20261227T120000Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5 yaş ve üzeri çocuk
+ lara yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/prod
+ uct/aileyle-kesif-rehberli-sergi-turu-6/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-6/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-17@izmir-etkinlik
+DTSTAMP:20261219T154945Z
+DTSTART:20261227T120000Z
+DTEND:20261227T130000Z
+SUMMARY:Rehberli Sergi Turu
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ Yetişkin ka
+ tılımcılara yöneliktir. Rehberli sergi turu\, sanat merkezi giriş bil
+ eti olan ziyaretçiler için ücretsizdir. · https://arkassanat.com/produ
+ ct/rehberli-sergi-turu-17/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-17/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+END:VCALENDAR
