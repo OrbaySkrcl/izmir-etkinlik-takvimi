@@ -1,0 +1,1913 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · çocuk ve aile
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bi:77568:202612271100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T080000Z
+DTEND:20261227T100000Z
+SUMMARY:Çocuk Çini Atölyesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/cocuk-cini-atolyesi
+URL:https://biletinial.com/tr-tr/egitim/cocuk-cini-atolyesi
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:65606:202612271200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T090000Z
+DTEND:20261227T110000Z
+SUMMARY:Ayşin Koruk ile Çocuk Çini Etkinliği
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 1.400 ₺ · https://biletinial.com/tr-tr/egit
+ im/aysin-koruk-ile-cocuk-cini-etkinligi
+URL:https://biletinial.com/tr-tr/egitim/aysin-koruk-ile-cocuk-cini-etkinlig
+ i
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76300:202612271300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Fındıkkıran'ın Sihirli Dünyası
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 950 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/findikkiranin-sihirli-dunyasi-istinyeart
+URL:https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi-isti
+ nyeart
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76951:202612271300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Karagöz - Uzay Yolcusu
+LOCATION:Urladam Hangar Sahne\, Urla\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 500 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karagoz-uzay-yolcusu
+URL:https://biletinial.com/tr-tr/tiyatro/karagoz-uzay-yolcusu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73266:202612271300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Oyuncak Hikayesi
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/oyuncak-hikayesi-izmir
+URL:https://biletinial.com/tr-tr/tiyatro/oyuncak-hikayesi-izmir
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77571:202612271300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:Yeni Bir Yıl: Güneş Etrafında Yeni Bir Tur Atölyesi 5-8 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /yeni-bir-yil-gunes-etrafinda-yeni-bir-tur-atolyesi-5-8-yas
+URL:https://biletinial.com/tr-tr/egitim/yeni-bir-yil-gunes-etrafinda-yeni-b
+ ir-tur-atolyesi-5-8-yas
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:29486:202612271330@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T103000Z
+DTEND:20261227T123000Z
+SUMMARY:Noel Babanın Geyikleri
+LOCATION:Boyoz Akademi Sanat Merkezi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-babanin-geyikleri
+URL:https://biletinial.com/tr-tr/tiyatro/noel-babanin-geyikleri
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-6@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T120000Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5 yaş ve üzeri çocuk
+ lara yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/prod
+ uct/aileyle-kesif-rehberli-sergi-turu-6/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-6/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62552:202612271400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:Gümüş Patenler
+LOCATION:Bornova KSM Bozkurt Kuruç Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/gumus-patenler-dt
+URL:https://biletinial.com/tr-tr/tiyatro/gumus-patenler-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:69271:202612271400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:Hayalbazlar Bluey ve Bingo
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/haylabazlar-bluey-ve-bingo
+URL:https://biletinial.com/tr-tr/tiyatro/haylabazlar-bluey-ve-bingo
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76832:202612271400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:Noel Baba - Çocuk Tiyatro Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:32378:202612271400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:Otobüs Durağında Üç Bencil
+LOCATION:Karşıyaka Ragıp Haykır Sahnesi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/otobus-duraginda-uc-bencil-dt
+URL:https://biletinial.com/tr-tr/tiyatro/otobus-duraginda-uc-bencil-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:46845:202612271430@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:Ters Yüz
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ters-yuz-duygular
+URL:https://biletinial.com/tr-tr/tiyatro/ters-yuz-duygular
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76681:202612271445@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T114500Z
+DTEND:20261227T134500Z
+SUMMARY:Şirin Mavişler ‘Zorlu Yarış’
+LOCATION:Boyoz Akademi Sanat Merkezi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sirin-mavisler-zorlu-yaris
+URL:https://biletinial.com/tr-tr/tiyatro/sirin-mavisler-zorlu-yaris
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76300:202612271500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:Fındıkkıran'ın Sihirli Dünyası
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 950 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/findikkiranin-sihirli-dunyasi-istinyeart
+URL:https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi-isti
+ nyeart
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77561:202612271600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Işıklı Takımyıldızı Atölyesi | 9–11 Yaş
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Atölye · en az 500 ₺ · https://biletinial.com/tr-tr/egitim
+ /isikli-takimyildizi-atolyesi-9-11-yas
+URL:https://biletinial.com/tr-tr/egitim/isikli-takimyildizi-atolyesi-9-11-y
+ as
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76832:202612271600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Noel Baba - Çocuk Tiyatro Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:29486:202612271600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Noel Babanın Geyikleri
+LOCATION:Boyoz Akademi Sanat Merkezi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-babanin-geyikleri
+URL:https://biletinial.com/tr-tr/tiyatro/noel-babanin-geyikleri
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60150:202612271600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Paw Patrol - Sürpriz Doğum Günü
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:63135:202612271600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T130000Z
+DTEND:20261227T150000Z
+SUMMARY:Süper Patiler
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/super-patiler
+URL:https://biletinial.com/tr-tr/tiyatro/super-patiler
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:55c4a3eb-3094-4609-81ed-a04a0162342a@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261229T150000Z
+DTEND:20261229T160000Z
+SUMMARY:İzBB Renkli Sesler Çocuk Korosu (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izbb-renkli-sesler-cocuk-korosu/55c4a3eb-3094-4609-81ed-a04a0162342
+ a
+URL:https://kultursanat.izmir.bel.tr/event/session/izbb-renkli-sesler-cocuk
+ -korosu/55c4a3eb-3094-4609-81ed-a04a0162342a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:47532:202701021230@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270102T093000Z
+DTEND:20270102T113000Z
+SUMMARY:Ters Yüz - Müzikli Danslı Çocuk Oyunu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ters-yuz-baykus
+URL:https://biletinial.com/tr-tr/tiyatro/ters-yuz-baykus
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:38753:202701021400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270102T110000Z
+DTEND:20270102T130000Z
+SUMMARY:Karlar Ülkesi (Kar Partisi) - Müzikli Danslı Çocuk Oyunu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-kar-partisi
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-kar-partisi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74046:202701021600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270102T130000Z
+DTEND:20270102T150000Z
+SUMMARY:PAW Patrol Festival Macerası
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-festival-macerasi
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-festival-macerasi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76832:202701021630@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270102T133000Z
+DTEND:20270102T153000Z
+SUMMARY:Noel Baba - Çocuk Tiyatro Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74085:202701031300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T100000Z
+DTEND:20270103T120000Z
+SUMMARY:Kübik Prens
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 700 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kubik-prens
+URL:https://biletinial.com/tr-tr/tiyatro/kubik-prens
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:41090:202701031300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T100000Z
+DTEND:20270103T120000Z
+SUMMARY:Paw Patrol Pati Devriyesi
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-petrol-pati-devriyesi-ict
+URL:https://biletinial.com/tr-tr/tiyatro/paw-petrol-pati-devriyesi-ict
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60625:202701031400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T110000Z
+DTEND:20270103T130000Z
+SUMMARY:Böcek Oteli
+LOCATION:Bornova Bozkurt Kuruç Fuaye Alanı\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/bocek-oteli-dt
+URL:https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60150:202701031430@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:Paw Patrol - Sürpriz Doğum Günü
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74085:202701031500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T120000Z
+DTEND:20270103T140000Z
+SUMMARY:Kübik Prens
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 700 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kubik-prens
+URL:https://biletinial.com/tr-tr/tiyatro/kubik-prens
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76832:202701031500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T120000Z
+DTEND:20270103T140000Z
+SUMMARY:Noel Baba - Çocuk Tiyatro Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/noel-baba-cocuk-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73267:202701031600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270103T130000Z
+DTEND:20270103T150000Z
+SUMMARY:Paw Patrol Kış Festivali
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-kis-festivali
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-kis-festivali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:42748:202701082030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270108T173000Z
+DTEND:20270108T193000Z
+SUMMARY:Gılgamış (Kukla Oyunu)
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 500 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/gilgamis-kukla-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/gilgamis-kukla-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-mevsimlerden-kis@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T080000Z
+DTEND:20270109T090000Z
+SUMMARY:Müzede Öğreniyorum: Mevsimlerden Kış
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 2-3 Yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/muzede-ogreniyor
+ um-mevsimlerden-kis/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-mevsimlerden-kis/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:notan-isik-ve-denge@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T080000Z
+DTEND:20270109T093000Z
+SUMMARY:Notan: Işık ve Denge
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.250 ₺ · ℹ️ 8-12 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/notan-isik-ve-denge/
+URL:https://arkassanat.com/product/notan-isik-ve-denge/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74046:202701091230@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T093000Z
+DTEND:20270109T113000Z
+SUMMARY:PAW Patrol Festival Macerası
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-festival-macerasi
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-festival-macerasi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:37288:202701091300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T100000Z
+DTEND:20270109T120000Z
+SUMMARY:Küçük Prens Müzikli Çocuk Tiyatrosu
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-prens-muzikli-cocuk-tiyatrosu-ant
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-muzikli-cocuk-tiyatros
+ u-ant
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:27102:202701091400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T110000Z
+DTEND:20270109T130000Z
+SUMMARY:Alice Harikalar Diyarında (Müzikli Danslı Çocuk Oyunu)
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/alice-harikalar-diyarinda-muzikli-dans-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/alice-harikalar-diyarinda-muzikli-
+ dans-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:atolyedeki-sanatci-pablo-picasso@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:Atölyedeki Sanatçı: Pablo Picasso
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 6-9 Yaş katılımlıdır. · ht
+ tps://arkassanat.com/product/atolyedeki-sanatci-pablo-picasso/
+URL:https://arkassanat.com/product/atolyedeki-sanatci-pablo-picasso/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:birlikte-katmanlar@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T110000Z
+DTEND:20270109T120000Z
+SUMMARY:Birlikte Katmanlar
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 4-6 yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/birlikte-katmanl
+ ar/
+URL:https://arkassanat.com/product/birlikte-katmanlar/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270109-aklimdan-cizgiler-geciyor-cocuklara-yonelik-yarati@izmir
+ -etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T110000Z
+DTEND:20270109T130000Z
+SUMMARY:“Aklımdan Çizgiler Geçiyor” Çocuklara Yönelik Yaratıcı D
+ rama Atölyesi
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Müzik Kütüphanesi\, Konak\, İ
+ zmir
+DESCRIPTION:Atölye · kayıt: aassm.org.tr · https://www.aassm.org.tr/tr/
+ Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:37288:202701091500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T120000Z
+DTEND:20270109T140000Z
+SUMMARY:Küçük Prens Müzikli Çocuk Tiyatrosu
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-prens-muzikli-cocuk-tiyatrosu-ant
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-muzikli-cocuk-tiyatros
+ u-ant
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:38753:202701091600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T130000Z
+DTEND:20270109T150000Z
+SUMMARY:Karlar Ülkesi (Kar Partisi) - Müzikli Danslı Çocuk Oyunu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-kar-partisi
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-kar-partisi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73481:202701091630@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T133000Z
+DTEND:20270109T153000Z
+SUMMARY:Çilek ve Limon / Müzikli Çocuk Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/cilek-ve-limon-muzikli-cocuk-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/cilek-ve-limon-muzikli-cocuk-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:45190:202701101100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T080000Z
+DTEND:20270110T100000Z
+SUMMARY:KIRMIZI KANATLI BAYKUŞ (Filozof Çocuklar Projesi)
+LOCATION:Karşıyaka Ragıp Haykır Fuaye Alanı\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kirmizi-kanatli-baykus-dt
+URL:https://biletinial.com/tr-tr/tiyatro/kirmizi-kanatli-baykus-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:23823:202701101300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T100000Z
+DTEND:20270110T120000Z
+SUMMARY:Huhu ile Bilim Şov
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 800 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/huhu-ile-bilim-sov
+URL:https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34693:202701101300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T100000Z
+DTEND:20270110T120000Z
+SUMMARY:Karlar Ülkesi Meçhule Doğru
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-mechule-dogru
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-mechule-dogru
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60151:202701101300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T100000Z
+DTEND:20270110T120000Z
+SUMMARY:Minecraft - Kayıp Kod
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/minecraft-kayip-kod
+URL:https://biletinial.com/tr-tr/tiyatro/minecraft-kayip-kod
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-renklerin-sesi-2@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T110000Z
+DTEND:20270110T120000Z
+SUMMARY:Aileyle Keşif: Renklerin Sesi
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · sergi bileti gerekir · ℹ️ 5+ yaş ve üzeri gru
+ ba yöneliktir. Ebeveyn katılımlıdır. Sergi giriş bileti olan ziyaret
+ çiler için ücretsizdir. (12 yaş ve üzeri için giriş ücretlidir.). 
+ · https://arkassanat.com/product/aileyle-kesif-renklerin-sesi-2/
+URL:https://arkassanat.com/product/aileyle-kesif-renklerin-sesi-2/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:62552:202701101400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:Gümüş Patenler
+LOCATION:Bornova KSM Bozkurt Kuruç Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/gumus-patenler-dt
+URL:https://biletinial.com/tr-tr/tiyatro/gumus-patenler-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:45190:202701101400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:KIRMIZI KANATLI BAYKUŞ (Filozof Çocuklar Projesi)
+LOCATION:Karşıyaka Ragıp Haykır Fuaye Alanı\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kirmizi-kanatli-baykus-dt
+URL:https://biletinial.com/tr-tr/tiyatro/kirmizi-kanatli-baykus-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75605:202701101400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:Kaplumbağa ile Tavşan
+LOCATION:Tire Belediyesi Kültür Merkezi\, Tire\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kaplumbaga-ile-tavsan-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/kaplumbaga-ile-tavsan-tiyatro-oyun
+ u
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73265:202701101430@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T113000Z
+DTEND:20270110T133000Z
+SUMMARY:Minyonlar - Kayıp Nezaket Kutusu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/minyonlar-kayip-nezaket-kutusu
+URL:https://biletinial.com/tr-tr/tiyatro/minyonlar-kayip-nezaket-kutusu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75765:202701101430@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T113000Z
+DTEND:20270110T133000Z
+SUMMARY:Oyuncak Hikayesi / Müzikli Çocuk Tiyatrosu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/oyuncak-hikayesi-muzikli-cocuk-tiyatrosu
+URL:https://biletinial.com/tr-tr/tiyatro/oyuncak-hikayesi-muzikli-cocuk-tiy
+ atrosu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:23823:202701101500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:Huhu ile Bilim Şov
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 800 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/huhu-ile-bilim-sov
+URL:https://biletinial.com/tr-tr/tiyatro/huhu-ile-bilim-sov
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34693:202701101500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:Karlar Ülkesi Meçhule Doğru
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-mechule-dogru
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-mechule-dogru
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75605:202701101600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T130000Z
+DTEND:20270110T150000Z
+SUMMARY:Kaplumbağa ile Tavşan
+LOCATION:Tire Belediyesi Kültür Merkezi\, Tire\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kaplumbaga-ile-tavsan-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/kaplumbaga-ile-tavsan-tiyatro-oyun
+ u
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60150:202701101600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T130000Z
+DTEND:20270110T150000Z
+SUMMARY:Paw Patrol - Sürpriz Doğum Günü
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202701111500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270111T120000Z
+DTEND:20270111T140000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202701121100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270112T080000Z
+DTEND:20270112T100000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:71236:202701122000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270112T170000Z
+DTEND:20270112T190000Z
+SUMMARY:İnteraktif Quiz Night (Aile Arasında)
+LOCATION:İstinye Park Teras / İstinye Art Pervasız Sahne\, Balçova\, İ
+ zmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/quiz-night-aile-arasinda
+URL:https://biletinial.com/tr-tr/tiyatro/quiz-night-aile-arasinda
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-kitap-bir-atolye-elmer-2@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T080000Z
+DTEND:20270116T093000Z
+SUMMARY:Bir Kitap Bir Atölye: Elmer
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ 4- 6 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/bir-kitap-bir-atolye-elmer-2/
+URL:https://arkassanat.com/product/bir-kitap-bir-atolye-elmer-2/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-yuvarla-birlestir-sekillendir@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T080000Z
+DTEND:20270116T090000Z
+SUMMARY:Müzede Öğreniyorum: Yuvarla\, Birleştir\, Şekillendir!
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 2–3 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/muzede-ogreniyorum-yuvarla-birlestir-sek
+ illendir/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-yuvarla-birlestir-sek
+ illendir/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:30025:202701161230@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T093000Z
+DTEND:20270116T113000Z
+SUMMARY:Küçük Prens (Müzikli Danslı Çocuk Oyunu)
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-prens-muzikli-dansli-cocuk-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-muzikli-dansli-cocuk-o
+ yunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:41083:202701161300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T100000Z
+DTEND:20270116T120000Z
+SUMMARY:Fındıkkıran'ın Sihirli Dünyası
+LOCATION:Ege Üniversitesi AKM Yunus Emre Salonu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 600 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/findikkiranin-sihirli-dunyasi
+URL:https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72608:202701161300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T100000Z
+DTEND:20270116T120000Z
+SUMMARY:Kar Küresi Müzikali
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 900 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kar-kuresi-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/kar-kuresi-muzikali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:38753:202701161400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T110000Z
+DTEND:20270116T130000Z
+SUMMARY:Karlar Ülkesi (Kar Partisi) - Müzikli Danslı Çocuk Oyunu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-kar-partisi
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-kar-partisi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:35273:202701161400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T110000Z
+DTEND:20270116T130000Z
+SUMMARY:Onur Erol ile Karamela Sepeti
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/o
+ nur-erol-ile-karamela-sepeti
+URL:https://biletinial.com/tr-tr/muzik/onur-erol-ile-karamela-sepeti
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cizgilerin-oyunu-op-art@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T110000Z
+DTEND:20270116T123000Z
+SUMMARY:Çizgilerin Oyunu: Op Art
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.200 ₺ · ℹ️ 8-12 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/cizgilerin-oyunu-op-art/
+URL:https://arkassanat.com/product/cizgilerin-oyunu-op-art/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:41083:202701161500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T120000Z
+DTEND:20270116T140000Z
+SUMMARY:Fındıkkıran'ın Sihirli Dünyası
+LOCATION:Ege Üniversitesi AKM Yunus Emre Salonu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 600 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/findikkiranin-sihirli-dunyasi
+URL:https://biletinial.com/tr-tr/tiyatro/findikkiranin-sihirli-dunyasi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72608:202701161500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T120000Z
+DTEND:20270116T140000Z
+SUMMARY:Kar Küresi Müzikali
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 900 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kar-kuresi-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/kar-kuresi-muzikali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:47532:202701161600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T130000Z
+DTEND:20270116T150000Z
+SUMMARY:Ters Yüz - Müzikli Danslı Çocuk Oyunu
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ters-yuz-baykus
+URL:https://biletinial.com/tr-tr/tiyatro/ters-yuz-baykus
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73497:202701161630@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T133000Z
+DTEND:20270116T153000Z
+SUMMARY:Büyücüler Okulu / Müzikli Çocuk Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/buyuculer-okulu-muzikli-cocuk-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/buyuculer-okulu-muzikli-cocuk-oyun
+ u
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60625:202701171100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T080000Z
+DTEND:20270117T100000Z
+SUMMARY:Böcek Oteli
+LOCATION:Bornova Bozkurt Kuruç Fuaye Alanı\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/bocek-oteli-dt
+URL:https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73415:202701171200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T090000Z
+DTEND:20270117T110000Z
+SUMMARY:Sihirli Kalem
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sihirli-kalem
+URL:https://biletinial.com/tr-tr/tiyatro/sihirli-kalem
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:68938:202701171300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+SUMMARY:Ağustos Böceği ile Karınca Müzikali
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 900 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/agustos-bocegi-ile-karinca-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/agustos-bocegi-ile-karinca-muzikal
+ i
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:53068:202701171300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+SUMMARY:Sonic Mutluluk Peşinde
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sonic-mutluluk-pesinde
+URL:https://biletinial.com/tr-tr/tiyatro/sonic-mutluluk-pesinde
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:53949:202701171300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+SUMMARY:Şubadap
+LOCATION:Karşıyaka Ahmet Priştina Kültür Merkezi\, Karşıyaka\, İzmi
+ r
+DESCRIPTION:Tiyatro ve sahne · en az 800 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/subadap-cocuk
+URL:https://biletinial.com/tr-tr/tiyatro/subadap-cocuk
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:30010:202701171400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T110000Z
+DTEND:20270117T130000Z
+SUMMARY:Burak Onurlu Oyunlu Şarkılar Çocuk Konseri
+LOCATION:Kemeraltı Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 1.150 ₺ · https://biletinial.com/t
+ r-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukkonseri
+URL:https://biletinial.com/tr-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukk
+ onseri
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60625:202701171400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T110000Z
+DTEND:20270117T130000Z
+SUMMARY:Böcek Oteli
+LOCATION:Bornova Bozkurt Kuruç Fuaye Alanı\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/bocek-oteli-dt
+URL:https://biletinial.com/tr-tr/tiyatro/bocek-oteli-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:32378:202701171400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T110000Z
+DTEND:20270117T130000Z
+SUMMARY:Otobüs Durağında Üç Bencil
+LOCATION:Karşıyaka Ragıp Haykır Sahnesi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 145 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/otobus-duraginda-uc-bencil-dt
+URL:https://biletinial.com/tr-tr/tiyatro/otobus-duraginda-uc-bencil-dt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73266:202701171430@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T113000Z
+DTEND:20270117T133000Z
+SUMMARY:Oyuncak Hikayesi
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/oyuncak-hikayesi-izmir
+URL:https://biletinial.com/tr-tr/tiyatro/oyuncak-hikayesi-izmir
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:69956:202701171500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:Arı Vız Vız Müzikli Çocuk Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ari-viz-viz-cocuk-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/ari-viz-viz-cocuk-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:68938:202701171500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:Ağustos Böceği ile Karınca Müzikali
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 900 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/agustos-bocegi-ile-karinca-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/agustos-bocegi-ile-karinca-muzikal
+ i
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74966:202701171500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:Hansel Ve Gretel- İçimizdeki Orman
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+URL:https://biletinial.com/tr-tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73267:202701171600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T130000Z
+DTEND:20270117T150000Z
+SUMMARY:Paw Patrol Kış Festivali
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-kis-festivali
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-kis-festivali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77953:202701231300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T100000Z
+DTEND:20270123T120000Z
+SUMMARY:Kral Şakir: Uzaya Bir Bilet
+LOCATION:Ege Üni. AKM Tiyatro Salonu\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 850 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kral-sakir-uzaya-bir-bilet
+URL:https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:14995:202701231300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T100000Z
+DTEND:20270123T120000Z
+SUMMARY:Küçük Kara Balık
+LOCATION:Nazım Hikmet Kültür Merkezi -Konak Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 550 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-kara-balik-bkt
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77953:202701231301@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T100100Z
+DTEND:20270123T120100Z
+SUMMARY:Kral Şakir: Uzaya Bir Bilet
+LOCATION:Ege Üni. AKM Tiyatro Salonu\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 850 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kral-sakir-uzaya-bir-bilet
+URL:https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77953:202701231500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T120000Z
+DTEND:20270123T140000Z
+SUMMARY:Kral Şakir: Uzaya Bir Bilet
+LOCATION:Ege Üni. AKM Tiyatro Salonu\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 850 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kral-sakir-uzaya-bir-bilet
+URL:https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:14995:202701231500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T120000Z
+DTEND:20270123T140000Z
+SUMMARY:Küçük Kara Balık
+LOCATION:Nazım Hikmet Kültür Merkezi -Konak Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 550 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-kara-balik-bkt
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-kara-balik-bkt
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77953:202701231501@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T120100Z
+DTEND:20270123T140100Z
+SUMMARY:Kral Şakir: Uzaya Bir Bilet
+LOCATION:Ege Üni. AKM Tiyatro Salonu\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 850 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kral-sakir-uzaya-bir-bilet
+URL:https://biletinial.com/tr-tr/tiyatro/kral-sakir-uzaya-bir-bilet
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:15691:202701241300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270124T100000Z
+DTEND:20270124T120000Z
+SUMMARY:Korkusuz Salyangoz
+LOCATION:Nazım Hikmet Kültür Merkezi -Konak Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 550 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/korkusuz-salyangoz
+URL:https://biletinial.com/tr-tr/tiyatro/korkusuz-salyangoz
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:15691:202701241500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270124T120000Z
+DTEND:20270124T140000Z
+SUMMARY:Korkusuz Salyangoz
+LOCATION:Nazım Hikmet Kültür Merkezi -Konak Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 550 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/korkusuz-salyangoz
+URL:https://biletinial.com/tr-tr/tiyatro/korkusuz-salyangoz
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:atolyedeki-sanatci-joan-miro@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T080000Z
+DTEND:20270126T093000Z
+SUMMARY:Atölyedeki Sanatçı: Joan Miró
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 6-8 Yaş yöneliktir. · https:/
+ /arkassanat.com/product/atolyedeki-sanatci-joan-miro/
+URL:https://arkassanat.com/product/atolyedeki-sanatci-joan-miro/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:karakalem-teknigine-giris@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T080000Z
+DTEND:20270126T090000Z
+SUMMARY:Karakalem Tekniğine Giriş
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 2.500 ₺ · ℹ️ 9-12 yaş grubuna yöneliktir. P
+ rogram üç gün sürmektedir. Belirtilen bilet ücreti üç günü de kap
+ samaktadır. · https://arkassanat.com/product/karakalem-teknigine-giris/
+URL:https://arkassanat.com/product/karakalem-teknigine-giris/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:isaac-newton-ile-renk-deneyleri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T110000Z
+DTEND:20270126T120000Z
+SUMMARY:Isaac Newton ile Renk Deneyleri
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 2.500 ₺ · ℹ️ 7-10 yaş grubuna yöneliktir. P
+ rogram üç gün sürmektedir. Belirtilen bilet ücreti üç günü de kap
+ samaktadır. · https://arkassanat.com/product/isaac-newton-ile-renk-deney
+ leri/
+URL:https://arkassanat.com/product/isaac-newton-ile-renk-deneyleri/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-kitap-bir-atolye-ac-tirtil@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T113000Z
+DTEND:20270126T123000Z
+SUMMARY:Bir Kitap Bir Atölye: Aç Tırtıl
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ 4-6 Yaş yöneliktir. · https:/
+ /arkassanat.com/product/bir-kitap-bir-atolye-ac-tirtil/
+URL:https://arkassanat.com/product/bir-kitap-bir-atolye-ac-tirtil/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:mattheys-koskunde-kuslara-acik-bir-yuva@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270127T080000Z
+DTEND:20270127T090000Z
+SUMMARY:Mattheys Köşkü’nde Kuşlara Açık Bir Yuva
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 1.250 ₺ · ℹ️ 6-8 Yaş grubuna yöneliktir. ·
+  https://arkassanat.com/product/mattheys-koskunde-kuslara-acik-bir-yuva/
+URL:https://arkassanat.com/product/mattheys-koskunde-kuslara-acik-bir-yuva/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:diorama-atolyesi@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270127T110000Z
+DTEND:20270127T120000Z
+SUMMARY:Diorama Atölyesi
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 4-6 Yaş grubuna yöneliktir. Eb
+ eveyn katılımlıdır. · https://arkassanat.com/product/diorama-atolyesi
+ /
+URL:https://arkassanat.com/product/diorama-atolyesi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:matematikle-sanat-sekilden-sekle@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270128T080000Z
+DTEND:20270128T090000Z
+SUMMARY:Matematikle Sanat: Şekilden Şekle
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 6-8 Yaş yöneliktir. · https:/
+ /arkassanat.com/product/matematikle-sanat-sekilden-sekle/
+URL:https://arkassanat.com/product/matematikle-sanat-sekilden-sekle/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77256:202701291300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T100000Z
+DTEND:20270129T120000Z
+SUMMARY:Kids Show - Minikler İçin Büyük Eğlence Günü
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 1.070 ₺ · https://biletinial.com/t
+ r-tr/tiyatro/kids-show-minikler-icin-buyuk-eglence-gunu
+URL:https://biletinial.com/tr-tr/tiyatro/kids-show-minikler-icin-buyuk-egle
+ nce-gunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:22654:202701292000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T170000Z
+DTEND:20270129T190000Z
+SUMMARY:The Illusionist - Enver Ertaş
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 600 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/the-ullusionist-enver-ertas
+URL:https://biletinial.com/tr-tr/tiyatro/the-ullusionist-enver-ertas
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:22654:202701301300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T100000Z
+DTEND:20270130T120000Z
+SUMMARY:The Illusionist - Enver Ertaş
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 600 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/the-ullusionist-enver-ertas
+URL:https://biletinial.com/tr-tr/tiyatro/the-ullusionist-enver-ertas
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73571:202701301300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T100000Z
+DTEND:20270130T120000Z
+SUMMARY:Winnie The Pooh Müzikali
+LOCATION:İzmir Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 700 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/winnie-the-pooh-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:22654:202701301500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T120000Z
+DTEND:20270130T140000Z
+SUMMARY:The Illusionist - Enver Ertaş
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 600 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/the-ullusionist-enver-ertas
+URL:https://biletinial.com/tr-tr/tiyatro/the-ullusionist-enver-ertas
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73571:202701301500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T120000Z
+DTEND:20270130T140000Z
+SUMMARY:Winnie The Pooh Müzikali
+LOCATION:İzmir Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 700 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/winnie-the-pooh-muzikali
+URL:https://biletinial.com/tr-tr/tiyatro/winnie-the-pooh-muzikali
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:69956:202701301530@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Arı Vız Vız Müzikli Çocuk Oyunu
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 300 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ari-viz-viz-cocuk-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/ari-viz-viz-cocuk-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:59456:202701311300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270131T100000Z
+DTEND:20270131T120000Z
+SUMMARY:Çizmeli Kedi Müzikali
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 500 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/cizmeli-kedi-muzikali-f-prod
+URL:https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-muzikali-f-prod
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74966:202701311400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270131T110000Z
+DTEND:20270131T130000Z
+SUMMARY:Hansel Ve Gretel- İçimizdeki Orman
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+URL:https://biletinial.com/tr-tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73554:202701311500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270131T120000Z
+DTEND:20270131T140000Z
+SUMMARY:Çatalhöyük Macerası
+LOCATION:Peron Sanat\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 437 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/catalhoyuk-macerasi
+URL:https://biletinial.com/tr-tr/tiyatro/catalhoyuk-macerasi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:59456:202701311500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270131T120000Z
+DTEND:20270131T140000Z
+SUMMARY:Çizmeli Kedi Müzikali
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 500 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/cizmeli-kedi-muzikali-f-prod
+URL:https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-muzikali-f-prod
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:fovist-doga@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270202T080000Z
+DTEND:20270202T093000Z
+SUMMARY:Fovist Doğa
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 7-10 yaş grubuna yöneliktir. 
+ · https://arkassanat.com/product/fovist-doga/
+URL:https://arkassanat.com/product/fovist-doga/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:modern-portreler@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270202T080000Z
+DTEND:20270202T090000Z
+SUMMARY:Modern Portreler
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 10-14 Yaş yöneliktir. Program 
+ iki gün sürmektedir. Belirtilen bilet ücreti iki günü de kapsamaktad
+ ır. · https://arkassanat.com/product/modern-portreler/
+URL:https://arkassanat.com/product/modern-portreler/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:andre-lhote-ile-liman-manzaralari@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270202T110000Z
+DTEND:20270202T120000Z
+SUMMARY:André Lhote ile Liman Manzaraları
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Atölye · 2.500 ₺ · ℹ️ 6-9 Yaş yöneliktir. Program ik
+ i gün sürmektedir. Belirtilen bilet ücreti iki günü de kapsamaktadır
+ . · https://arkassanat.com/product/andre-lhote-ile-liman-manzaralari/
+URL:https://arkassanat.com/product/andre-lhote-ile-liman-manzaralari/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:dogayi-renklendirmek@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270202T110000Z
+DTEND:20270202T120000Z
+SUMMARY:Doğayı Renklendirmek
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 4-6 yaş grubuna yöneliktir. ·
+  https://arkassanat.com/product/dogayi-renklendirmek/
+URL:https://arkassanat.com/product/dogayi-renklendirmek/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:desenlerin-sakli-matematigi@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270203T080000Z
+DTEND:20270203T090000Z
+SUMMARY:Desenlerin Saklı Matematiği
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 2.000 ₺ · ℹ️ 7-10 Yaş grubuna yöneliktir. P
+ rogram iki gün sürmektedir. Belirtilen bilet ücreti her iki günü de k
+ apsamaktadır. · https://arkassanat.com/product/desenlerin-sakli-matemati
+ gi/
+URL:https://arkassanat.com/product/desenlerin-sakli-matematigi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:muzede-ogreniyorum-sekillerden-tacim@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270203T080000Z
+DTEND:20270203T090000Z
+SUMMARY:Müzede Öğreniyorum: Şekillerden Tacım
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 2-3 Yaş yöneliktir. Ebeveyn ka
+ tılımlıdır. · https://arkassanat.com/product/muzede-ogreniyorum-sekil
+ lerden-tacim/
+URL:https://arkassanat.com/product/muzede-ogreniyorum-sekillerden-tacim/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:karistir-boya-oyna@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270203T110000Z
+DTEND:20270203T120000Z
+SUMMARY:Karıştır\, Boya\, Oyna!
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Atölye · 2.000 ₺ · ℹ️ 4-6 Yaş grubuna yöneliktir. Pr
+ ogram iki gün sürmektedir. Belirtilen bilet ücreti her iki günü de ka
+ psamaktadır. · https://arkassanat.com/product/karistir-boya-oyna/
+URL:https://arkassanat.com/product/karistir-boya-oyna/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuklar-icin-rehberli-tur@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270203T110000Z
+DTEND:20270203T120000Z
+SUMMARY:Çocuklar için Rehberli Tur (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 7 yaş ve üzeri yönel
+ iktir. · https://arkassanat.com/product/cocuklar-icin-rehberli-tur/
+URL:https://arkassanat.com/product/cocuklar-icin-rehberli-tur/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:bir-kitap-bir-atolye-kis-macerasi@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270204T080000Z
+DTEND:20270204T090000Z
+SUMMARY:Bir Kitap Bir Atölye: Kış Macerası
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.000 ₺ · ℹ️ 4-6 Yaş yöneliktir. · https:/
+ /arkassanat.com/product/bir-kitap-bir-atolye-kis-macerasi/
+URL:https://arkassanat.com/product/bir-kitap-bir-atolye-kis-macerasi/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:atolyedeki-sanatci-henri-matisse@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270204T113000Z
+DTEND:20270204T130000Z
+SUMMARY:Atölyedeki Sanatçı: Henri Matisse
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 6-9 Yaş yöneliktir. · https:/
+ /arkassanat.com/product/atolyedeki-sanatci-henri-matisse/
+URL:https://arkassanat.com/product/atolyedeki-sanatci-henri-matisse/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:kromatik-ritim@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270205T080000Z
+DTEND:20270205T093000Z
+SUMMARY:Kromatik Ritim
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Atölye · 1.500 ₺ · ℹ️ 8-12 Yaş yöneliktir. · https:
+ //arkassanat.com/product/kromatik-ritim/
+URL:https://arkassanat.com/product/kromatik-ritim/
+CATEGORIES:Atölye
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:63135:202702061350@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T105000Z
+DTEND:20270206T125000Z
+SUMMARY:Süper Patiler
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/super-patiler
+URL:https://biletinial.com/tr-tr/tiyatro/super-patiler
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-7@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T110000Z
+DTEND:20270206T114500Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · sergi bileti gerekir · ℹ️ 5 yaş ve ü
+ zerine yöneliktir. Sergi giriş bileti olan ziyaretçiler için ücretsiz
+ dir. (12 yaş ve üzeri için giriş ücretlidir.). · https://arkassanat.
+ com/product/aileyle-kesif-rehberli-sergi-turu-7/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-7/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60150:202702061400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T110000Z
+DTEND:20270206T130000Z
+SUMMARY:Paw Patrol - Sürpriz Doğum Günü
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+URL:https://biletinial.com/tr-tr/tiyatro/paw-patrol-surpriz-dogum-gunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70290:202702061450@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T115000Z
+DTEND:20270206T135000Z
+SUMMARY:Sonic ve Arı Maya Gizemi
+LOCATION:Boyoz Akademi Sanat Merkezi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sonic-ve-ari-maya-gizemi
+URL:https://biletinial.com/tr-tr/tiyatro/sonic-ve-ari-maya-gizemi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:63135:202702061550@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T125000Z
+DTEND:20270206T145000Z
+SUMMARY:Süper Patiler
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/super-patiler
+URL:https://biletinial.com/tr-tr/tiyatro/super-patiler
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:53068:202702061600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T130000Z
+DTEND:20270206T150000Z
+SUMMARY:Sonic Mutluluk Peşinde
+LOCATION:Alsancak Gazi Ortaokulu Tiyatro Salonu\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 350 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sonic-mutluluk-pesinde
+URL:https://biletinial.com/tr-tr/tiyatro/sonic-mutluluk-pesinde
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73757:202702071300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T100000Z
+DTEND:20270207T120000Z
+SUMMARY:Ceviz Adam Müzikali Yeni Gösteri
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 500 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/ceviz-adam-muzikali-yeni-gosteri
+URL:https://biletinial.com/tr-tr/tiyatro/ceviz-adam-muzikali-yeni-gosteri
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:63135:202702071330@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T103000Z
+DTEND:20270207T123000Z
+SUMMARY:Süper Patiler
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/super-patiler
+URL:https://biletinial.com/tr-tr/tiyatro/super-patiler
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:70290:202702071445@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T114500Z
+DTEND:20270207T134500Z
+SUMMARY:Sonic ve Arı Maya Gizemi
+LOCATION:Boyoz Akademi Sanat Merkezi\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sonic-ve-ari-maya-gizemi
+URL:https://biletinial.com/tr-tr/tiyatro/sonic-ve-ari-maya-gizemi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:63135:202702071600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T130000Z
+DTEND:20270207T150000Z
+SUMMARY:Süper Patiler
+LOCATION:Tiyatro Durağı Kültür ve Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 336 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/super-patiler
+URL:https://biletinial.com/tr-tr/tiyatro/super-patiler
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202702101100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270210T080000Z
+DTEND:20270210T100000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202702121500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270212T120000Z
+DTEND:20270212T140000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:17065:202702131300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270213T100000Z
+DTEND:20270213T120000Z
+SUMMARY:Sermet Erkin ile - Çocuklar için İnteraktif İllüzyon Gösteris
+ i
+LOCATION:Nazım Hikmet Kültür Merkezi Konak Halk Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 800 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sermet-erkin-illuzyon-velox
+URL:https://biletinial.com/tr-tr/tiyatro/sermet-erkin-illuzyon-velox
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:17065:202702131500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270213T120000Z
+DTEND:20270213T140000Z
+SUMMARY:Sermet Erkin ile - Çocuklar için İnteraktif İllüzyon Gösteris
+ i
+LOCATION:Nazım Hikmet Kültür Merkezi Konak Halk Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 800 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/sermet-erkin-illuzyon-velox
+URL:https://biletinial.com/tr-tr/tiyatro/sermet-erkin-illuzyon-velox
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:25918:202702141300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270214T100000Z
+DTEND:20270214T120000Z
+SUMMARY:Yaramazlar Sirki Çocuk Tiyatrosu
+LOCATION:Konak Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+URL:https://biletinial.com/tr-tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:25918:202702141500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270214T120000Z
+DTEND:20270214T140000Z
+SUMMARY:Yaramazlar Sirki Çocuk Tiyatrosu
+LOCATION:Konak Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+URL:https://biletinial.com/tr-tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:25918:202702141700@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270214T140000Z
+DTEND:20270214T160000Z
+SUMMARY:Yaramazlar Sirki Çocuk Tiyatrosu
+LOCATION:Konak Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+URL:https://biletinial.com/tr-tr/tiyatro/yaramaz-sirki-cocuk-tiyatrosu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202702161500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270216T120000Z
+DTEND:20270216T140000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73074:202702171100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270217T080000Z
+DTEND:20270217T100000Z
+SUMMARY:Pamira ve Ağustos Böceği - İzmir DOB
+LOCATION:Bornova KSM Necdet Aydin Sahnesi\, Bornova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 85 ₺ · https://biletinial.com/tr-t
+ r/opera-bale/pamira-ve-agustos-bocegi-izmir-dob
+URL:https://biletinial.com/tr-tr/opera-bale/pamira-ve-agustos-bocegi-izmir-
+ dob
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73778:202702211300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270221T100000Z
+DTEND:20270221T120000Z
+SUMMARY:Uyuyan Güzel Çocuk Balesi
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 750 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/uyuyan-guzel-cocuk-balesi
+URL:https://biletinial.com/tr-tr/tiyatro/uyuyan-guzel-cocuk-balesi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74966:202702211400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270221T110000Z
+DTEND:20270221T130000Z
+SUMMARY:Hansel Ve Gretel- İçimizdeki Orman
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+URL:https://biletinial.com/tr-tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73778:202702211500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270221T120000Z
+DTEND:20270221T140000Z
+SUMMARY:Uyuyan Güzel Çocuk Balesi
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 750 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/uyuyan-guzel-cocuk-balesi
+URL:https://biletinial.com/tr-tr/tiyatro/uyuyan-guzel-cocuk-balesi
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:46447:202702281300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270228T100000Z
+DTEND:20270228T120000Z
+SUMMARY:Küçük Prens
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-prens-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:46447:202702281500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270228T120000Z
+DTEND:20270228T140000Z
+SUMMARY:Küçük Prens
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/kucuk-prens-tiyatro-oyunu
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-tiyatro-oyunu
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74966:202703071400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270307T110000Z
+DTEND:20270307T130000Z
+SUMMARY:Hansel Ve Gretel- İçimizdeki Orman
+LOCATION:Han Tiyatrosu Ünal Gürel Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 400 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+URL:https://biletinial.com/tr-tr/tiyatro/hansel-ve-gretel-icimizdeki-orman
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:19627:202703281400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270328T110000Z
+DTEND:20270328T130000Z
+SUMMARY:Küçük Prens
+LOCATION:Kemeraltı Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 1.000 ₺ · https://biletinial.com/t
+ r-tr/tiyatro/kucuk-prens-kyb
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-kyb
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:19627:202703281600@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270328T130000Z
+DTEND:20270328T150000Z
+SUMMARY:Küçük Prens
+LOCATION:Kemeraltı Nazım Hikmet Kültür Merkezi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 1.000 ₺ · https://biletinial.com/t
+ r-tr/tiyatro/kucuk-prens-kyb
+URL:https://biletinial.com/tr-tr/tiyatro/kucuk-prens-kyb
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:22894:202704181300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270418T100000Z
+DTEND:20270418T120000Z
+SUMMARY:Rapunzel
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/rapunzel
+URL:https://biletinial.com/tr-tr/tiyatro/rapunzel
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:22894:202704181500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270418T120000Z
+DTEND:20270418T140000Z
+SUMMARY:Rapunzel
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/rapunzel
+URL:https://biletinial.com/tr-tr/tiyatro/rapunzel
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34693:202704251300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270425T100000Z
+DTEND:20270425T120000Z
+SUMMARY:Karlar Ülkesi Meçhule Doğru
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-mechule-dogru
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-mechule-dogru
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:34693:202704251500@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270425T120000Z
+DTEND:20270425T140000Z
+SUMMARY:Karlar Ülkesi Meçhule Doğru
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Tiyatro ve sahne · en az 650 ₺ · https://biletinial.com/tr-
+ tr/tiyatro/karlar-ulkesi-mechule-dogru
+URL:https://biletinial.com/tr-tr/tiyatro/karlar-ulkesi-mechule-dogru
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+END:VCALENDAR

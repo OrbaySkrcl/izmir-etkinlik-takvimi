@@ -1,0 +1,264 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Diğer
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bi:76356:202612271930@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Quiz Night
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202612282000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76356:202612302000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+SUMMARY:Quiz Night
+LOCATION:Sosyal Sahne\, Bornova\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 250 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-etkinlik-takvimi-sosyal-sahne-bornova
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-etkinlik-takvimi-sosya
+ l-sahne-bornova
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202701042000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270104T170000Z
+DTEND:20270104T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202701112000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270111T170000Z
+DTEND:20270111T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76292:202701122000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270112T170000Z
+DTEND:20270112T190000Z
+SUMMARY:Quiz Night: 90'lar-2000'ler Türkçe Pop
+LOCATION:Manje Sahne\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 275 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-90lar-2000ler-turkce-pop
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-90lar-2000ler-turkce-p
+ op
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77792:202701172000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - Şarkı Sözlerini Tamamla (Arabes
+ k Şarkılar)
+LOCATION:Avlu Urla\, Urla\, İzmir
+DESCRIPTION:Diğer · en az 400 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/bir-garip-adam-ile-quiz-night-sarki-sozlerini-tamamla-arabesk-sarkilar
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-sar
+ ki-sozlerini-tamamla-arabesk-sarkilar
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202701182000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270118T170000Z
+DTEND:20270118T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270121-10-eflatun-nuri-ulusal-karikatur-yarismasi-odul-to@izmir
+ -etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270121T163000Z
+DTEND:20270121T183000Z
+SUMMARY:10. Eflatun Nuri Ulusal Karikatür Yarışması Ödül Töreni (üc
+ retsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77792:202701232000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - Şarkı Sözlerini Tamamla (Arabes
+ k Şarkılar)
+LOCATION:Avlu Urla\, Urla\, İzmir
+DESCRIPTION:Diğer · en az 400 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/bir-garip-adam-ile-quiz-night-sarki-sozlerini-tamamla-arabesk-sarkilar
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-sar
+ ki-sozlerini-tamamla-arabesk-sarkilar
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270123-kenan-dogulu-symphonity@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:Kenan Doğulu Symphonity
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · bilet: bubilet.com.tr · https://www.aassm.org.tr/tr/
+ Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270124-kenan-dogulu-symphonity@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:Kenan Doğulu Symphonity
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · bilet: bubilet.com.tr · https://www.aassm.org.tr/tr/
+ Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270125-kenan-dogulu-symphonity@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+SUMMARY:Kenan Doğulu Symphonity
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · bilet: bubilet.com.tr · https://www.aassm.org.tr/tr/
+ Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202701252000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76292:202701262000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+SUMMARY:Quiz Night: 90'lar-2000'ler Türkçe Pop
+LOCATION:Manje Sahne\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 275 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/quiz-night-90lar-2000ler-turkce-pop
+URL:https://biletinial.com/tr-tr/etkinlik/quiz-night-90lar-2000ler-turkce-p
+ op
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:78033:202701262000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+SUMMARY:İnteraktif Quiz Night (Genel Kültür)
+LOCATION:İstinye Park Teras / İstinye Art Pervasız Sahne\, Balçova\, İ
+ zmir
+DESCRIPTION:Diğer · en az 350 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/interaktif-quiz-night-genel-kultur
+URL:https://biletinial.com/tr-tr/etkinlik/interaktif-quiz-night-genel-kultu
+ r
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77552:202701282030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270128T173000Z
+DTEND:20270128T193000Z
+SUMMARY:Bir Garip Adam İle Quiz Night - 45'lik Nostalji Şarkılar
+LOCATION:Pub Manje\, Karşıyaka\, İzmir
+DESCRIPTION:Diğer · en az 650 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/bir-garip-adam-ile-quiz-night-45lik-nostalji-sarkilar
+URL:https://biletinial.com/tr-tr/etkinlik/bir-garip-adam-ile-quiz-night-45l
+ ik-nostalji-sarkilar
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75688:202701291930@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T163000Z
+DTEND:20270129T183000Z
+SUMMARY:Napolitan Caz – İtalyan Gecesi ve Yemekleri
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Diğer · en az 2.500 ₺ · https://biletinial.com/tr-tr/etkin
+ lik/napolitan-caz-italyan-gecesi-ve-yemekleri
+URL:https://biletinial.com/tr-tr/etkinlik/napolitan-caz-italyan-gecesi-ve-y
+ emekleri
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202702012000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270201T170000Z
+DTEND:20270201T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74396:202702082000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270208T170000Z
+DTEND:20270208T190000Z
+SUMMARY:Vampir Köylü Oyun Gecesi
+LOCATION:Maske Sanat Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Diğer · en az 270 ₺ · https://biletinial.com/tr-tr/etkinli
+ k/vampir-koylu-oyun-gecesi--
+URL:https://biletinial.com/tr-tr/etkinlik/vampir-koylu-oyun-gecesi--
+CATEGORIES:Diğer
+END:VEVENT
+END:VCALENDAR

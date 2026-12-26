@@ -1,0 +1,1232 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Konser
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:aassm:20261226-izmir-oda-orkestrasi-yeni-yil-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:İzmir Oda Orkestrası Yeni Yıl Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: kultursanat.izmir.bel.tr · https://www.aassm.
+ org.tr/tr/Etkinlikler/Detay/-139690191
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-139690191
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T120000Z
+DTEND:20261227T183000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark Kaskatlı Havuz\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izmir-yeni-yl-festivali/8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:29707:202612272000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
+SUMMARY:Fatih Erkoç & Kerem Görsev Jazz Project
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.300 ₺ · https://biletinial.com/tr-tr/muzik
+ /fatih-erkoc-kerem-gorsev-jazz-project
+URL:https://biletinial.com/tr-tr/muzik/fatih-erkoc-kerem-gorsev-jazz-projec
+ t
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:3af6e976-6657-45c3-9cd7-2b74074753c0@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261228T170000Z
+DTEND:20261228T183000Z
+SUMMARY:AASSM 18. Yıl & Yeni Yıl Konseri “Luz Casal”
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretli · https://kultursanat.izmir.bel.tr/event/se
+ ssion/aassm-18-yil-yeni-yil-konseri-luz-casal/3af6e976-6657-45c3-9cd7-2b74
+ 074753c0
+URL:https://kultursanat.izmir.bel.tr/event/session/aassm-18-yil-yeni-yil-ko
+ nseri-luz-casal/3af6e976-6657-45c3-9cd7-2b74074753c0
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f41d1978-35cb-4e65-9dcd-6b130a56f258@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:55c4a3eb-3094-4609-81ed-a04a0162342a@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261229T150000Z
+DTEND:20261229T160000Z
+SUMMARY:İzBB Renkli Sesler Çocuk Korosu (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izbb-renkli-sesler-cocuk-korosu/55c4a3eb-3094-4609-81ed-a04a0162342
+ a
+URL:https://kultursanat.izmir.bel.tr/event/session/izbb-renkli-sesler-cocuk
+ -korosu/55c4a3eb-3094-4609-81ed-a04a0162342a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5NPC5@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261230T180000Z
+DTEND:20261230T200000Z
+SUMMARY:Kız Kıza Erken Yılbaşı Partisi
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/5NPC5/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5NPC5/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:78045:202612312000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:Hakan Küfündür Yılbaşı Partisi
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 920 ₺ · https://biletinial.com/tr-tr/muzik/h
+ akan-kufundur-yilbasi-partisi
+URL:https://biletinial.com/tr-tr/muzik/hakan-kufundur-yilbasi-partisi
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:5NPC6@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261231T180000Z
+DTEND:20261231T200000Z
+SUMMARY:90lar 2000ler Türkçe Pop Yılbaşı Partisi - DJ Hakan Küfündü
+ r
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/5NPC6/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/5NPC6/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74439:202612312100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261231T180000Z
+DTEND:20261231T200000Z
+SUMMARY:Serdar Ortaç Yılbaşı Özel Yemekli Gala Konseri
+LOCATION:Balçova Termal Otel\, Balçova\, İzmir
+DESCRIPTION:Konser · en az 10.000 ₺ · https://biletinial.com/tr-tr/muzi
+ k/serdar-ortac-yemekli-gala-konseri
+URL:https://biletinial.com/tr-tr/muzik/serdar-ortac-yemekli-gala-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:471bd36b-02ed-452c-96f6-d7f8f053af5a@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:İzmir Oda Orkestrası Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretli · https://kultursanat.izmir.bel.tr/event/se
+ ssion/izmir-oda-orkestras-konseri/471bd36b-02ed-452c-96f6-d7f8f053af5a
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-oda-orkestras-kons
+ eri/471bd36b-02ed-452c-96f6-d7f8f053af5a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270107-vienna-mozart-orchestra-yeni-yil-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Vienna Mozart Orchestra Yeni Yıl Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: biletevo.com · https://www.aassm.org.tr/tr/Et
+ kinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77653:202701082000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
+SUMMARY:08 Ocak Konseri İZDSO
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 215 ₺ · https://biletinial.com/tr-tr/muzik/0
+ 8-ocak-konseri-izdso
+URL:https://biletinial.com/tr-tr/muzik/08-ocak-konseri-izdso
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC3@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270108T173000Z
+DTEND:20270108T193000Z
+SUMMARY:Gökhan Türkmen
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC3/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC3/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76706:202701082100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270108T180000Z
+DTEND:20270108T200000Z
+SUMMARY:Flört
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 865 ₺ · https://biletinial.com/tr-tr/muzik/f
+ lort-festival
+URL:https://biletinial.com/tr-tr/muzik/flort-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6OF00@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+SUMMARY:Lessio & Aslar
+LOCATION:Cliff Venue\, Bornova\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6OF00/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6OF00/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:73122:202701091930@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T163000Z
+DTEND:20270109T183000Z
+SUMMARY:BaşBaşa Band Alaturka – Müzede Fasıl Gecesi
+LOCATION:Bademler Sanat Köyü\, Urla\, İzmir
+DESCRIPTION:Konser · en az 500 ₺ · https://biletinial.com/tr-tr/muzik/b
+ asbasa-band-alaturka-muzede-fasil-gecesi
+URL:https://biletinial.com/tr-tr/muzik/basbasa-band-alaturka-muzede-fasil-g
+ ecesi
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6UVAA@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Fazıl Say: 2027 Beethoven Yılı Konserleri
+LOCATION:Ahmed Adnan Saygun\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6UVAA/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6UVAA/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76707:202701092100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Hey! Douglas
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 865 ₺ · https://biletinial.com/tr-tr/muzik/h
+ ey-dougles-festival
+URL:https://biletinial.com/tr-tr/muzik/hey-dougles-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270110-bektasi-nefesleri-istanbul-anadolu-medeniyetleri-m@izmir
+ -etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:“Bektaşi Nefesleri” İstanbul Anadolu Medeniyetleri Müzik Top
+ luluğu Konseri (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270112-izbb-klasik-turk-muzigi-korosu-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270112T170000Z
+DTEND:20270112T190000Z
+SUMMARY:İzbb Klasik Türk Müziği Korosu Konseri (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270113-candlelight-sezen-aksu-sarkilari-konseri-1900@izmir-etki
+ nlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270113T160000Z
+DTEND:20270113T180000Z
+SUMMARY:Candlelight Sezen Aksu Şarkıları Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Küçük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: feverup.com · https://www.aassm.org.tr/tr/Etk
+ inlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270113-candlelight-sezen-aksu-sarkilari-konseri-2100@izmir-etki
+ nlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270113T180000Z
+DTEND:20270113T200000Z
+SUMMARY:Candlelight Sezen Aksu Şarkıları Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Küçük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: feverup.com · https://www.aassm.org.tr/tr/Etk
+ inlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77655:202701152000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:15 Ocak Konseri İZDSO
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 215 ₺ · https://biletinial.com/tr-tr/muzik/1
+ 5-ocak-konseri-izdso
+URL:https://biletinial.com/tr-tr/muzik/15-ocak-konseri-izdso
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77601:202701152000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:3 Tenor
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 850 ₺ · https://biletinial.com/tr-tr/muzik/3
+ -tenor
+URL:https://biletinial.com/tr-tr/muzik/3-tenor
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC0@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:Ayşegül Aldinç
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC0/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC0/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76708:202701152100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:Touche
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 865 ₺ · https://biletinial.com/tr-tr/muzik/t
+ ouche-festival
+URL:https://biletinial.com/tr-tr/muzik/touche-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:24983:202701152200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270115T190000Z
+DTEND:20270115T210000Z
+SUMMARY:TNK Konseri
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 550 ₺ · https://biletinial.com/tr-tr/muzik/t
+ nk
+URL:https://biletinial.com/tr-tr/muzik/tnk
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:35273:202701161400@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T110000Z
+DTEND:20270116T130000Z
+SUMMARY:Onur Erol ile Karamela Sepeti
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/o
+ nur-erol-ile-karamela-sepeti
+URL:https://biletinial.com/tr-tr/muzik/onur-erol-ile-karamela-sepeti
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:40273:202701162000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Destanların Dansı
+LOCATION:Dokuz Eylül Üniversitesi Sabancı Kültür Sarayı\, Konak\, İz
+ mir
+DESCRIPTION:Konser · en az 1.250 ₺ · https://biletinial.com/tr-tr/muzik
+ /destanlarin-dansi
+URL:https://biletinial.com/tr-tr/muzik/destanlarin-dansi
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:52301:202701162030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T173000Z
+DTEND:20270116T193000Z
+SUMMARY:Demir Demirkan
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 1.000 ₺ · https://biletinial.com/tr-tr/muzik
+ /demir-demirkan
+URL:https://biletinial.com/tr-tr/muzik/demir-demirkan
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76709:202701162100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T180000Z
+DTEND:20270116T200000Z
+SUMMARY:Vega
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.150 ₺ · https://biletinial.com/tr-tr/muzik
+ /vega-festival
+URL:https://biletinial.com/tr-tr/muzik/vega-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6OOT1@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Doksanlar Diskosu
+LOCATION:Hayal Kahvesi İzmir\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6OOT1/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6OOT1/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270118-seda-bagcan-yeni-yil-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270118T170000Z
+DTEND:20270118T190000Z
+SUMMARY:Seda Bağcan Yeni Yıl Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Küçük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: passo.com.tr · https://www.aassm.org.tr/tr/Et
+ kinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77716:202701192100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270119T180000Z
+DTEND:20270119T200000Z
+SUMMARY:Levent Gündüz ve Öğrencileri ile Kırmızı Kurdele Konseri
+LOCATION:İstinyeArt Park Teras / %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Konser · en az 600 ₺ · https://biletinial.com/tr-tr/muzik/l
+ event-gunduz-ve-ogrencileri-ile-kirmizi-kurdele-konseri
+URL:https://biletinial.com/tr-tr/muzik/levent-gunduz-ve-ogrencileri-ile-kir
+ mizi-kurdele-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270120-izmir-oda-orkestrasi-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+SUMMARY:İzmir Oda Orkestrası Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: kultursanat.izmir.bel.tr · https://www.aassm.
+ org.tr/tr/Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:45409:202701212030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270121T173000Z
+DTEND:20270121T193000Z
+SUMMARY:Kasım Taşdoğan
+LOCATION:Kemeraltı Nazım Hikmet Kültür Merkezi - Konak Sahnesi\, Konak\
+ , İzmir
+DESCRIPTION:Konser · en az 500 ₺ · https://biletinial.com/tr-tr/muzik/k
+ asim-tasdogan
+URL:https://biletinial.com/tr-tr/muzik/kasim-tasdogan
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77656:202701222000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270122T170000Z
+DTEND:20270122T190000Z
+SUMMARY:22 Ocak Konseri İZDSO
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 215 ₺ · https://biletinial.com/tr-tr/muzik/2
+ 2-ocak-konseri-izdso
+URL:https://biletinial.com/tr-tr/muzik/22-ocak-konseri-izdso
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC4@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270122T173000Z
+DTEND:20270122T193000Z
+SUMMARY:Emre Aydın
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC4/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC4/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76710:202701222100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270122T180000Z
+DTEND:20270122T200000Z
+SUMMARY:Çelik
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 865 ₺ · https://biletinial.com/tr-tr/muzik/c
+ elik-festival
+URL:https://biletinial.com/tr-tr/muzik/celik-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:72769:202701222200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270122T190000Z
+DTEND:20270122T210000Z
+SUMMARY:Eksi 30 - Büyük Kino Tribute
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 500 ₺ · https://biletinial.com/tr-tr/muzik/b
+ uyuk-kino-tribute
+URL:https://biletinial.com/tr-tr/muzik/buyuk-kino-tribute
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77595:202701222200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270122T190000Z
+DTEND:20270122T210000Z
+SUMMARY:Yener Çevik
+LOCATION:Hayal Kahvesi İzmir\, İzmir
+DESCRIPTION:Konser · en az 500 ₺ · https://biletinial.com/tr-tr/muzik/y
+ ener-cevik-lp
+URL:https://biletinial.com/tr-tr/muzik/yener-cevik-lp
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6DT09@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Kenan Doğulu - Symphonity
+LOCATION:Ahmed Adnan Saygun\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6DT09/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6DT09/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:2234:202701232030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:İlkay Akkaya Konseri
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 1.000 ₺ · https://biletinial.com/tr-tr/muzik
+ /ilkay-akkaya
+URL:https://biletinial.com/tr-tr/muzik/ilkay-akkaya
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:54744:202701232100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T180000Z
+DTEND:20270123T200000Z
+SUMMARY:JAVADOFF - We Don't Say I Love You
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.440 ₺ · https://biletinial.com/tr-tr/muzik
+ /javadoff-ilk-kez-turkiyede-we-dont-say
+URL:https://biletinial.com/tr-tr/muzik/javadoff-ilk-kez-turkiyede-we-dont-s
+ ay
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:24112:202701232200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:Arctic Monkeys Tribute
+LOCATION:Cliff Venue\, Bornova\, İzmir
+DESCRIPTION:Konser · en az 450 ₺ · https://biletinial.com/tr-tr/muzik/a
+ rctic-monkeys-tribute-if
+URL:https://biletinial.com/tr-tr/muzik/arctic-monkeys-tribute-if
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6DT10@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270124T173000Z
+DTEND:20270124T193000Z
+SUMMARY:Kenan Doğulu - Symphonity
+LOCATION:Ahmed Adnan Saygun\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6DT10/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6DT10/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6DT11@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270125T173000Z
+DTEND:20270125T193000Z
+SUMMARY:Kenan Doğulu - Symphonity
+LOCATION:Ahmed Adnan Saygun\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6DT11/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6DT11/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:67174:202701272000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270127T170000Z
+DTEND:20270127T190000Z
+SUMMARY:Colemêrg Collective
+LOCATION:Defxane Sahne\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.012 ₺ · https://biletinial.com/tr-tr/muzik
+ /colemerg-collective
+URL:https://biletinial.com/tr-tr/muzik/colemerg-collective
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270127-candles-and-echos-sezen-aksu-sarkilari-konseri@izmir-etk
+ inlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270127T173000Z
+DTEND:20270127T193000Z
+SUMMARY:Candles and Echos: Sezen Aksu Şarkıları Konseri
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · bilet: bubilet.com.tr · https://www.aassm.org.tr/tr/
+ Etkinlikler/Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77657:202701292000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T170000Z
+DTEND:20270129T190000Z
+SUMMARY:29 Ocak Konseri İZDSO
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 215 ₺ · https://biletinial.com/tr-tr/muzik/2
+ 9-ocak-konseri-izdso
+URL:https://biletinial.com/tr-tr/muzik/29-ocak-konseri-izdso
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:41852:202701292100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T180000Z
+DTEND:20270129T200000Z
+SUMMARY:Bajar Konseri
+LOCATION:Defxane Sahne\, Konak\, İzmir
+DESCRIPTION:Konser · en az 950 ₺ · https://biletinial.com/tr-tr/muzik/b
+ ajar-konseri
+URL:https://biletinial.com/tr-tr/muzik/bajar-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6LP01@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T180000Z
+DTEND:20270129T200000Z
+SUMMARY:Daft Punk Tribute
+LOCATION:Kalt\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6LP01/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6LP01/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:23308:202701292100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T180000Z
+DTEND:20270129T200000Z
+SUMMARY:Feridun Düzağaç
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.150 ₺ · https://biletinial.com/tr-tr/muzik
+ /feridun-duzagac-konseri
+URL:https://biletinial.com/tr-tr/muzik/feridun-duzagac-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:68023:202701292200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+SUMMARY:Başar Keklik
+LOCATION:Hayal Kahvesi İzmir\, İzmir
+DESCRIPTION:Konser · en az 499 ₺ · https://biletinial.com/tr-tr/muzik/b
+ asar-keklik
+URL:https://biletinial.com/tr-tr/muzik/basar-keklik
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:55383:202701292200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+SUMMARY:Bülent Ortaçgil - Kadın Sesi Değmiş Şarkılar
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 1.499 ₺ · https://biletinial.com/tr-tr/muzik
+ /bulent-ortacgil-kadin-sesi-degmis-sarkilar-vigor
+URL:https://biletinial.com/tr-tr/muzik/bulent-ortacgil-kadin-sesi-degmis-sa
+ rkilar-vigor
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77592:202701292200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+SUMMARY:Daft Punk Tribute
+LOCATION:Kalt İzmir\, Bornova\, İzmir
+DESCRIPTION:Konser · en az 300 ₺ · https://biletinial.com/tr-tr/muzik/d
+ aft-punk-tribute
+URL:https://biletinial.com/tr-tr/muzik/daft-punk-tribute
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:33494:202701292200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+SUMMARY:Yavuzcan Çetin İle Yavuz Çetin Tribute
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 400 ₺ · https://biletinial.com/tr-tr/muzik/y
+ avuz-cetin-tribute-byyavuzcan-cetin
+URL:https://biletinial.com/tr-tr/muzik/yavuz-cetin-tribute-byyavuzcan-cetin
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77435:202701302030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:Bir Ege Hikayesi- Evrim Ateşler
+LOCATION:İstinye Park Teras / İstinye Art Pervasız Sahne\, Balçova\, İ
+ zmir
+DESCRIPTION:Konser · en az 1.500 ₺ · https://biletinial.com/tr-tr/muzik
+ /bir-ege-hikayesi-evrim-atesler
+URL:https://biletinial.com/tr-tr/muzik/bir-ege-hikayesi-evrim-atesler
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:50878:202702052030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270205T173000Z
+DTEND:20270205T193000Z
+SUMMARY:Hüseyin Korkankorkmaz Konseri
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/h
+ useyin-korkankorkmaz-konseri
+URL:https://biletinial.com/tr-tr/muzik/huseyin-korkankorkmaz-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC5@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270205T173000Z
+DTEND:20270205T193000Z
+SUMMARY:Soner Sarıkabadayı
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC5/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC5/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6LP02@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270205T180000Z
+DTEND:20270205T200000Z
+SUMMARY:Yener Çevik
+LOCATION:Hayal Kahvesi İzmir\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6LP02/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6LP02/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ee6aec83-da89-4e58-9e58-1a1d8a87b7e8@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T120000Z
+DTEND:20270206T183000Z
+SUMMARY:Ulusal Genç Solist Yarışması 2027 (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/ulusal-genc-solist-yarsmas-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e
+ 8
+URL:https://kultursanat.izmir.bel.tr/event/session/ulusal-genc-solist-yarsm
+ as-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e8
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77074:202702062000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T170000Z
+DTEND:20270206T190000Z
+SUMMARY:Teyfik Rodos ile "3 Diva'ya Saygı" Sezen Aksu\,Ajda Pekkan ve Nil
+ üfer Şarkıları Konseri
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/t
+ eyfik-rodos-ile-3-divaya-saygi-sezen-aksu-ajda-pekkan-ve-nilufer-sarkilari
+ -konseri
+URL:https://biletinial.com/tr-tr/muzik/teyfik-rodos-ile-3-divaya-saygi-seze
+ n-aksu-ajda-pekkan-ve-nilufer-sarkilari-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76711:202702062100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:Gökhan Türkmen
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.725 ₺ · https://biletinial.com/tr-tr/muzik
+ /gokhan-turkmen-festival
+URL:https://biletinial.com/tr-tr/muzik/gokhan-turkmen-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:2385:202702062300@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T200000Z
+DTEND:20270206T220000Z
+SUMMARY:Burak Yeter
+LOCATION:İstinyeArt %100 Performans Arena\, Balçova\, İzmir
+DESCRIPTION:Konser · en az 1.000 ₺ · https://biletinial.com/tr-tr/muzik
+ /burak-yeter
+URL:https://biletinial.com/tr-tr/muzik/burak-yeter
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74632:202702072000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T170000Z
+DTEND:20270207T190000Z
+SUMMARY:Prime Orchestra Rock Sympho Show
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.730 ₺ · https://biletinial.com/tr-tr/muzik
+ /prime-orchestra-rock-sympho-show
+URL:https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC6@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270212T173000Z
+DTEND:20270212T193000Z
+SUMMARY:Kalben - Sevgililer Günü Özel
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC6/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC6/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:45329:202702122030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270212T173000Z
+DTEND:20270212T193000Z
+SUMMARY:Sabahat Akkiraz
+LOCATION:Bostanlı Suat Taşer Salonu\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · en az 1.100 ₺ · https://biletinial.com/tr-tr/muzik
+ /sabahat-akkiraz
+URL:https://biletinial.com/tr-tr/muzik/sabahat-akkiraz
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76749:202702132100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270213T180000Z
+DTEND:20270213T200000Z
+SUMMARY:Brazzaville: Love is the Answer
+LOCATION:Skaff PSM\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.450 ₺ · https://biletinial.com/tr-tr/muzik
+ /brazzaville-love-is-the-answer
+URL:https://biletinial.com/tr-tr/muzik/brazzaville-love-is-the-answer
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:17289:202702132100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270213T180000Z
+DTEND:20270213T200000Z
+SUMMARY:Redd Konseri
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.035 ₺ · https://biletinial.com/tr-tr/muzik
+ /redd-konseri
+URL:https://biletinial.com/tr-tr/muzik/redd-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76763:202702142100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270214T180000Z
+DTEND:20270214T200000Z
+SUMMARY:Fatih Erkoç - Sevgililer Günü Özel
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 2.300 ₺ · https://biletinial.com/tr-tr/muzik
+ /fatih-erkoc-sevgililer-gunu-ozel
+URL:https://biletinial.com/tr-tr/muzik/fatih-erkoc-sevgililer-gunu-ozel
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:74262:202702192030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270219T173000Z
+DTEND:20270219T193000Z
+SUMMARY:Özge Arslan Solo Konser
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/o
+ zge-arslan-solo-konser
+URL:https://biletinial.com/tr-tr/muzik/ozge-arslan-solo-konser
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC1@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270219T180000Z
+DTEND:20270219T200000Z
+SUMMARY:Ogün Sanlısoy
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC1/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC1/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76712:202702192100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270219T180000Z
+DTEND:20270219T200000Z
+SUMMARY:Zakkum
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.035 ₺ · https://biletinial.com/tr-tr/muzik
+ /zakkum-festival
+URL:https://biletinial.com/tr-tr/muzik/zakkum-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:61265:202702192200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270219T190000Z
+DTEND:20270219T210000Z
+SUMMARY:Onur Özdemir Sakin Tribute
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 900 ₺ · https://biletinial.com/tr-tr/muzik/o
+ nur-ozdemir-sakin-tribute
+URL:https://biletinial.com/tr-tr/muzik/onur-ozdemir-sakin-tribute
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:1621:202702202100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270220T180000Z
+DTEND:20270220T200000Z
+SUMMARY:Levent Yüksel
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.725 ₺ · https://biletinial.com/tr-tr/muzik
+ /levent-yuksel
+URL:https://biletinial.com/tr-tr/muzik/levent-yuksel
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:60739:202702202130@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270220T183000Z
+DTEND:20270220T203000Z
+SUMMARY:Floydian Night (Pink Floyd Experience)
+LOCATION:Cliff Venue\, Bornova\, İzmir
+DESCRIPTION:Konser · en az 650 ₺ · https://biletinial.com/tr-tr/muzik/f
+ loydian-night-a-tribute-to-pink-floyd-pm
+URL:https://biletinial.com/tr-tr/muzik/floydian-night-a-tribute-to-pink-flo
+ yd-pm
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6MO12@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270224T173000Z
+DTEND:20270224T193000Z
+SUMMARY:HiraiZerdüş
+LOCATION:Bostanlı Suat Taşer Tiy.\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6MO12/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6MO12/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:75188:202702262030@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270226T173000Z
+DTEND:20270226T193000Z
+SUMMARY:Candle Of Love
+LOCATION:Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi\, Karşıyaka
+ \, İzmir
+DESCRIPTION:Konser · en az 800 ₺ · https://biletinial.com/tr-tr/muzik/c
+ andle-of-love
+URL:https://biletinial.com/tr-tr/muzik/candle-of-love
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC2@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270226T180000Z
+DTEND:20270226T200000Z
+SUMMARY:Demir Demirkan
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC2/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC2/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6RG21@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270226T180000Z
+DTEND:20270226T200000Z
+SUMMARY:Soft Analog
+LOCATION:The Factory PSM\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6RG21/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6RG21/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:59328:202702262200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270226T190000Z
+DTEND:20270226T210000Z
+SUMMARY:Depeche Mode Party
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 600 ₺ · https://biletinial.com/tr-tr/muzik/d
+ epeche-mode-party
+URL:https://biletinial.com/tr-tr/muzik/depeche-mode-party
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:40273:202702272000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270227T170000Z
+DTEND:20270227T190000Z
+SUMMARY:Destanların Dansı
+LOCATION:Dokuz Eylül Üniversitesi Sabancı Kültür Sarayı\, Konak\, İz
+ mir
+DESCRIPTION:Konser · en az 1.250 ₺ · https://biletinial.com/tr-tr/muzik
+ /destanlarin-dansi
+URL:https://biletinial.com/tr-tr/muzik/destanlarin-dansi
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:45133:202702272100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270227T180000Z
+DTEND:20270227T200000Z
+SUMMARY:Cem Adrian Konseri
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.725 ₺ · https://biletinial.com/tr-tr/muzik
+ /cem-adrian-konseri
+URL:https://biletinial.com/tr-tr/muzik/cem-adrian-konseri
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6NPC7@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270305T173000Z
+DTEND:20270305T193000Z
+SUMMARY:Can Gox
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6NPC7/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6NPC7/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:78043:202703122100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270312T180000Z
+DTEND:20270312T200000Z
+SUMMARY:Can Bonomo
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.725 ₺ · https://biletinial.com/tr-tr/muzik
+ /can-bonomo-konser
+URL:https://biletinial.com/tr-tr/muzik/can-bonomo-konser
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:2029:202703132100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+SUMMARY:Gripin
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 1.380 ₺ · https://biletinial.com/tr-tr/muzik
+ /gripin
+URL:https://biletinial.com/tr-tr/muzik/gripin
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:77860:202703132100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270313T180000Z
+DTEND:20270313T200000Z
+SUMMARY:Zeynep Casalini
+LOCATION:Hayal Kahvesi İzmir\, İzmir
+DESCRIPTION:Konser · en az 338 ₺ · https://biletinial.com/tr-tr/muzik/z
+ eynep-casalini
+URL:https://biletinial.com/tr-tr/muzik/zeynep-casalini
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76713:202703192100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270319T180000Z
+DTEND:20270319T200000Z
+SUMMARY:Emre Aydın
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 920 ₺ · https://biletinial.com/tr-tr/muzik/e
+ mre-aydin-festival
+URL:https://biletinial.com/tr-tr/muzik/emre-aydin-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:40273:202703202000@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
+SUMMARY:Destanların Dansı
+LOCATION:Dokuz Eylül Üniversitesi Sabancı Kültür Sarayı\, Konak\, İz
+ mir
+DESCRIPTION:Konser · en az 1.250 ₺ · https://biletinial.com/tr-tr/muzik
+ /destanlarin-dansi
+URL:https://biletinial.com/tr-tr/muzik/destanlarin-dansi
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:76714:202703202100@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270320T180000Z
+DTEND:20270320T200000Z
+SUMMARY:Seksendört
+LOCATION:The Factory Psm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 805 ₺ · https://biletinial.com/tr-tr/muzik/s
+ eksendort-festival
+URL:https://biletinial.com/tr-tr/muzik/seksendort-festival
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6PSL0@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270326T180000Z
+DTEND:20270326T200000Z
+SUMMARY:Madrigal
+LOCATION:The Factory PSM\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6PSL0/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6PSL0/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6SO08@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270327T183000Z
+DTEND:20270327T203000Z
+SUMMARY:Pinhani
+LOCATION:The Factory PSM\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6SO08/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6SO08/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bi:42545:202704162200@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270416T190000Z
+DTEND:20270416T210000Z
+SUMMARY:Onurr "Methiyeler"
+LOCATION:Skaffpsm\, Konak\, İzmir
+DESCRIPTION:Konser · en az 450 ₺ · https://biletinial.com/tr-tr/muzik/o
+ nurr-methiyeler
+URL:https://biletinial.com/tr-tr/muzik/onurr-methiyeler
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6RG03@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270513T180000Z
+DTEND:20270513T200000Z
+SUMMARY:Antimatter
+LOCATION:SoldOut Performance Hall\, Karşıyaka\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6RG03/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6RG03/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6JB12@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270526T180000Z
+DTEND:20270526T200000Z
+SUMMARY:Tan Taşçı - TACHO
+LOCATION:Aşık Veysel Açıkhava Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6JB12/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6JB12/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6JB13@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270527T180000Z
+DTEND:20270527T200000Z
+SUMMARY:Tan Taşçı - TACHO
+LOCATION:Aşık Veysel Açıkhava Tiyatrosu\, Bornova\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6JB13/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6JB13/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:bx:6EP03@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270619T183000Z
+DTEND:20270619T203000Z
+SUMMARY:Modundayız Sunar: Beirut
+LOCATION:Tarihi Havagazı Fabrikası\, Konak\, İzmir
+DESCRIPTION:Konser · fiyat bilet sayfasında · https://www.biletix.com/et
+ kinlik/6EP03/TURKIYE/tr
+URL:https://www.biletix.com/etkinlik/6EP03/TURKIYE/tr
+CATEGORIES:Konser
+END:VEVENT
+END:VCALENDAR

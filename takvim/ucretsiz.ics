@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · ücretsiz
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:arkas:aileyle-kesif-rehberli-sergi-turu-6@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T110000Z
+DTEND:20261227T120000Z
+SUMMARY:Aileyle Keşif: Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 5 yaş ve üzeri çocuk
+ lara yöneliktir. Ebeveyn katılımlıdır. · https://arkassanat.com/prod
+ uct/aileyle-kesif-rehberli-sergi-turu-6/
+URL:https://arkassanat.com/product/aileyle-kesif-rehberli-sergi-turu-6/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T120000Z
+DTEND:20261227T183000Z
+SUMMARY:İzmir Yeni Yıl Festivali (ücretsiz)
+LOCATION:Kültürpark Kaskatlı Havuz\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izmir-yeni-yl-festivali/8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-yeni-yl-festivali/
+ 8ec3115e-adf3-4aeb-9ec9-0b3dc082a08c
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:e67c56f7-5800-4c33-b739-0af3084c4d3b@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261227T170000Z
+DTEND:20261227T181000Z
+SUMMARY:İzmir Tiyatro Günleri/Faldaki Cinayet (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Tiyatro ve sahne · Ücretsiz · https://kultursanat.izmir.bel.
+ tr/event/session/izmir-tiyatro-gunlerifaldaki-cinayet/e67c56f7-5800-4c33-b
+ 739-0af3084c4d3b
+URL:https://kultursanat.izmir.bel.tr/event/session/izmir-tiyatro-gunlerifal
+ daki-cinayet/e67c56f7-5800-4c33-b739-0af3084c4d3b
+CATEGORIES:Tiyatro ve sahne
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f41d1978-35cb-4e65-9dcd-6b130a56f258@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
+SUMMARY:Aziz Vukolos'ta Akustik Günler (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/aziz-vukolosta-akustik-gunler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+URL:https://kultursanat.izmir.bel.tr/event/session/aziz-vukolosta-akustik-g
+ unler/f41d1978-35cb-4e65-9dcd-6b130a56f258
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:55c4a3eb-3094-4609-81ed-a04a0162342a@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20261229T150000Z
+DTEND:20261229T160000Z
+SUMMARY:İzBB Renkli Sesler Çocuk Korosu (ücretsiz)
+LOCATION:Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)\, Konak
+ \, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/izbb-renkli-sesler-cocuk-korosu/55c4a3eb-3094-4609-81ed-a04a0162342
+ a
+URL:https://kultursanat.izmir.bel.tr/event/session/izbb-renkli-sesler-cocuk
+ -korosu/55c4a3eb-3094-4609-81ed-a04a0162342a
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:6291bb7a-2e40-4713-a006-2ab130d22d57@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270107T163000Z
+DTEND:20270107T200000Z
+SUMMARY:YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - Başkanın B
+ ütün Adamları (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-ocak-2027-vicdann-sesi-baskann-butun-adamlar/6291
+ bb7a-2e40-4713-a006-2ab130d22d57
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-ocak-2
+ 027-vicdann-sesi-baskann-butun-adamlar/6291bb7a-2e40-4713-a006-2ab130d22d5
+ 7
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270110-bektasi-nefesleri-istanbul-anadolu-medeniyetleri-m@izmir
+ -etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:“Bektaşi Nefesleri” İstanbul Anadolu Medeniyetleri Müzik Top
+ luluğu Konseri (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270112-izbb-klasik-turk-muzigi-korosu-konseri@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270112T170000Z
+DTEND:20270112T190000Z
+SUMMARY:İzbb Klasik Türk Müziği Korosu Konseri (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:rehberli-sergi-turu-19@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270113T140000Z
+DTEND:20270113T144500Z
+SUMMARY:Rehberli Sergi Turu (ücretsiz)
+LOCATION:Arkas Sanat Bornova\, Bornova\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin katılımlıd
+ ır. · https://arkassanat.com/product/rehberli-sergi-turu-19/
+URL:https://arkassanat.com/product/rehberli-sergi-turu-19/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:a704e0ca-ae16-4f76-a019-8985cef44357@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270114T163000Z
+DTEND:20270114T193000Z
+SUMMARY:YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - Demir Dev (
+ ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-ocak-2027-vicdann-sesi-demir-dev/a704e0ca-ae16-4f
+ 76-a019-8985cef44357
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-ocak-2
+ 027-vicdann-sesi-demir-dev/a704e0ca-ae16-4f76-a019-8985cef44357
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:18cdf1bc-2e42-42ac-ae09-9cf301b3164e@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T070000Z
+DTEND:20270117T143000Z
+SUMMARY:45.Uluslararası Efes Selçuk Deve Güreşleri Festivali (ücretsiz
+ )
+LOCATION:Pamucak Efes Selçuk\, Selçuk\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/45uluslararas-efes-selcuk-deve-guresleri-festivali/18cdf1bc-2e42-
+ 42ac-ae09-9cf301b3164e
+URL:https://kultursanat.izmir.bel.tr/event/session/45uluslararas-efes-selcu
+ k-deve-guresleri-festivali/18cdf1bc-2e42-42ac-ae09-9cf301b3164e
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b5618f8f-4991-4628-b20c-989ee106f7ba@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270117T205900Z
+DTEND:20270117T225900Z
+SUMMARY:2027 İzmir Uluslararası Çoksesli Korolar Festivali (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Festival · Ücretsiz · https://kultursanat.izmir.bel.tr/event
+ /session/2027-izmir-uluslararasi-coksesli-korolar-festivali/b5618f8f-4991-
+ 4628-b20c-989ee106f7ba
+URL:https://kultursanat.izmir.bel.tr/event/session/2027-izmir-uluslararasi-
+ coksesli-korolar-festivali/b5618f8f-4991-4628-b20c-989ee106f7ba
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270121-10-eflatun-nuri-ulusal-karikatur-yarismasi-odul-to@izmir
+ -etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270121T163000Z
+DTEND:20270121T183000Z
+SUMMARY:10. Eflatun Nuri Ulusal Karikatür Yarışması Ödül Töreni (üc
+ retsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Büyük Salon\, Konak\, İzmir
+DESCRIPTION:Diğer · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/
+ Detay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Diğer
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ae784da1-5517-4515-acdd-b49f15392836@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270121T163000Z
+DTEND:20270121T190900Z
+SUMMARY:YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - Her Devrin A
+ damı (ücretsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-ocak-2027-vicdann-sesi-her-devrin-adam/ae784da1-5
+ 517-4515-acdd-b49f15392836
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-ocak-2
+ 027-vicdann-sesi-her-devrin-adam/ae784da1-5517-4515-acdd-b49f15392836
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:47917ca2-3db4-491b-a63f-ae8ac80fc975@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270128T163000Z
+DTEND:20270128T191400Z
+SUMMARY:YENİDEN SİNEMATEK OCAK 2027 / “Vicdanın Sesi” - NAZA (ücret
+ siz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sinema · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/yeniden-sinematek-ocak-2027-vicdann-sesi-naza/47917ca2-3db4-491b-a6
+ 3f-ae8ac80fc975
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-ocak-2
+ 027-vicdann-sesi-naza/47917ca2-3db4-491b-a63f-ae8ac80fc975
+CATEGORIES:Sinema
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:cocuklar-icin-rehberli-tur@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270203T110000Z
+DTEND:20270203T120000Z
+SUMMARY:Çocuklar için Rehberli Tur (ücretsiz)
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ 7 yaş ve üzeri yönel
+ iktir. · https://arkassanat.com/product/cocuklar-icin-rehberli-tur/
+URL:https://arkassanat.com/product/cocuklar-icin-rehberli-tur/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:ee6aec83-da89-4e58-9e58-1a1d8a87b7e8@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270206T120000Z
+DTEND:20270206T183000Z
+SUMMARY:Ulusal Genç Solist Yarışması 2027 (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Konser · Ücretsiz · https://kultursanat.izmir.bel.tr/event/s
+ ession/ulusal-genc-solist-yarsmas-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e
+ 8
+URL:https://kultursanat.izmir.bel.tr/event/session/ulusal-genc-solist-yarsm
+ as-2027/ee6aec83-da89-4e58-9e58-1a1d8a87b7e8
+CATEGORIES:Konser
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:sergi-turu-arkas-koleksiyonunda-turk-ressamlar@izmir-etkinlik
+DTSTAMP:20261226T194037Z
+DTSTART:20270207T120000Z
+DTEND:20270207T130000Z
+SUMMARY:Sergi Turu: Arkas Koleksiyonunda Türk Ressamlar (ücretsiz)
+LOCATION:Arkas Sanat Göztepe\, Konak\, İzmir
+DESCRIPTION:Söyleşi ve tur · Ücretsiz · ℹ️ Yetişkin yöneliktir. 
+ · https://arkassanat.com/product/sergi-turu-arkas-koleksiyonunda-turk-res
+ samlar/
+URL:https://arkassanat.com/product/sergi-turu-arkas-koleksiyonunda-turk-res
+ samlar/
+CATEGORIES:Söyleşi ve tur
+END:VEVENT
+END:VCALENDAR
