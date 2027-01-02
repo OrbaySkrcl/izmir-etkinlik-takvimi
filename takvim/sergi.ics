@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//izmir-ucretsiz-etkinlik//takvim//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İzmir · Sergi
+X-WR-TIMEZONE:Europe/Istanbul
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:arkas:claire-arkas-seeing-comes-before-words@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20270104
+SUMMARY:Claire Arkas: “Seeing Comes Before Words”
+LOCATION:Arkas Sanat Alaçatı\, Çeşme\, İzmir
+DESCRIPTION:Sergi · müze bileti · https://arkassanat.com/product/claire-
+ arkas-seeing-comes-before-words/
+URL:https://arkassanat.com/product/claire-arkas-seeing-comes-before-words/
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:0509ae0b-abd5-4d84-95e9-d1804bf0708c@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20270116
+SUMMARY:''ROMANTİKA/Bir Ömrün Seyrüseferi'' Nazım Hikmet Sergisi (ücr
+ etsiz)
+LOCATION:Kültürpark Atlas Pavyonu\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/romantikabir-omrun-seyruseferi-nazm-hikmet-sergisi/0509ae0b-abd5-4d8
+ 4-95e9-d1804bf0708c
+URL:https://kultursanat.izmir.bel.tr/event/session/romantikabir-omrun-seyru
+ seferi-nazm-hikmet-sergisi/0509ae0b-abd5-4d84-95e9-d1804bf0708c
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:arkas:lumina-the-art-of-color-and-light@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270215
+SUMMARY:Lumina: The Art of Color and Light
+LOCATION:Lucien Arkas Sanat Merkezi\, Konak\, İzmir
+DESCRIPTION:Sergi · müze bileti · https://arkassanat.com/product/lumina-
+ the-art-of-color-and-light/
+URL:https://arkassanat.com/product/lumina-the-art-of-color-and-light/
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:b483db59-7a5c-4239-bc71-924be0262ea9@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20280101
+SUMMARY:Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026 (üc
+ retsiz)
+LOCATION:Elhamra Sahnesi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/yeniden-sinematek-sergi-elhamra-100-yasnda-1926-2026/b483db59-7a5c-4
+ 239-bc71-924be0262ea9
+URL:https://kultursanat.izmir.bel.tr/event/session/yeniden-sinematek-sergi-
+ elhamra-100-yasnda-1926-2026/b483db59-7a5c-4239-bc71-924be0262ea9
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:88efe4c8-7860-469e-9cfe-38f5ebf706a4@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270201
+SUMMARY:''İzmir'in Bilinmeyen Bir Günü'' Fotoğraf Sergisi (ücretsiz)
+LOCATION:Konak Metro Sanat Galerisi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/izmirin-bilinmeyen-bir-gunu-fotograf-sergisi/88efe4c8-7860-469e-9cfe
+ -38f5ebf706a4
+URL:https://kultursanat.izmir.bel.tr/event/session/izmirin-bilinmeyen-bir-g
+ unu-fotograf-sergisi/88efe4c8-7860-469e-9cfe-38f5ebf706a4
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:1297407d-159a-4ea8-a24c-cc1f4edfc1ff@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270116
+SUMMARY:“TÜRKİYE JOKEY KULÜBÜ 13. Resim Yarışması ” Sergisi (üc
+ retsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Giriş Kat Doğu Galeri\, Konak\,
+  İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/turkiye-jokey-kulubu-13-resim-yarsmas-sergisi/1297407d-159a-4ea8-a24
+ c-cc1f4edfc1ff
+URL:https://kultursanat.izmir.bel.tr/event/session/turkiye-jokey-kulubu-13-
+ resim-yarsmas-sergisi/1297407d-159a-4ea8-a24c-cc1f4edfc1ff
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:4ac1c540-9adb-4a4c-9a11-5b99165ff902@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270127
+SUMMARY:Geçmişten Bugüne Resim Sergisi (ücretsiz)
+LOCATION:Pakistan Pavyonu\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/gecmisten-bugune-resim-sergisi/4ac1c540-9adb-4a4c-9a11-5b99165ff902
+URL:https://kultursanat.izmir.bel.tr/event/session/gecmisten-bugune-resim-s
+ ergisi/4ac1c540-9adb-4a4c-9a11-5b99165ff902
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:c2e0747b-17bf-404b-b5bc-8cf7deb1e4e7@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270130
+SUMMARY:''Halikarnas Balıkçısı Cevat Şakir Kabaağaçlı MERHABA'' Res
+ im Sergisi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu Galeri\, Konak\, 
+ İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/halikarnas-balkcs-cevat-sakir-kabaagacl-merhaba-resim-sergisi/c2e074
+ 7b-17bf-404b-b5bc-8cf7deb1e4e7
+URL:https://kultursanat.izmir.bel.tr/event/session/halikarnas-balkcs-cevat-
+ sakir-kabaagacl-merhaba-resim-sergisi/c2e0747b-17bf-404b-b5bc-8cf7deb1e4e7
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:e1944661-8d73-4764-a909-4e3f2f283979@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270126
+SUMMARY:Yıldız Şima'ya Saygı Seramik Sergisi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Alt Kat Galeri\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/yildiz-simaya-saygi-seramik-sergisi/e1944661-8d73-4764-a909-4e3f2f28
+ 3979
+URL:https://kultursanat.izmir.bel.tr/event/session/yildiz-simaya-saygi-sera
+ mik-sergisi/e1944661-8d73-4764-a909-4e3f2f283979
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:28fee8a1-af69-4928-94a5-071d5e665189@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270130
+SUMMARY:Yüzler ve Kökler Omo Vadisi Fotoğraf Sergisi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Üst Kat Batı Galeri\, Konak\, 
+ İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/yuzler-ve-kokler-omo-vadisi-fotograf-sergisi/28fee8a1-af69-4928-94a5
+ -071d5e665189
+URL:https://kultursanat.izmir.bel.tr/event/session/yuzler-ve-kokler-omo-vad
+ isi-fotograf-sergisi/28fee8a1-af69-4928-94a5-071d5e665189
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:ks:f1319ae4-a1bb-4d41-90f0-6c66400b6c9f@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270301
+SUMMARY:BEDRİ KARAYAĞMURLAR- Mekanın Çoğul Kurgusu Karma Sergi (ücret
+ siz)
+LOCATION:Mehmet Tüzüm Kızılcan Sanat Galerisi\, Konak\, İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://kultursanat.izmir.bel.tr/event/se
+ ssion/bedri-karayagmurlar-mekann-cogul-kurgusu-karma-sergi/f1319ae4-a1bb-4
+ d41-90f0-6c66400b6c9f
+URL:https://kultursanat.izmir.bel.tr/event/session/bedri-karayagmurlar-meka
+ nn-cogul-kurgusu-karma-sergi/f1319ae4-a1bb-4d41-90f0-6c66400b6c9f
+CATEGORIES:Sergi
+END:VEVENT
+BEGIN:VEVENT
+UID:aassm:20270119-tuketmeden-fotograf-sergisi@izmir-etkinlik
+DTSTAMP:20270102T101154Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270130
+SUMMARY:Tüketmeden Fotoğraf Sergisi (ücretsiz)
+LOCATION:Ahmed Adnan Saygun Sanat Merkezi Giriş Kat Doğu Galeri\, Konak\,
+  İzmir
+DESCRIPTION:Sergi · Ücretsiz · https://www.aassm.org.tr/tr/Etkinlikler/D
+ etay/-58431259
+URL:https://www.aassm.org.tr/tr/Etkinlikler/Detay/-58431259
+CATEGORIES:Sergi
+END:VEVENT
+END:VCALENDAR
